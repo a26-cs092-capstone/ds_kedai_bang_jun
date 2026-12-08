@@ -17,8 +17,8 @@ ground_truth_revisi.csv
 - image_id      : menghubungkan baris dengan foto (lihat indeks_foto_revisi.csv).
 - baris         : urutan barang pada satu nota (mulai dari 1).
 - nama_di_nota  : tulisan barang persis seperti pada nota, termasuk singkatan dan typo.
-- nama_standar  : nama baku sesuai master_bahan.csv. Kosong bila belum bisa dipastikan.
-- kategori      : kategori dari master_bahan.csv. Bernilai "Belum terklasifikasi" bila nama_standar kosong.
+- nama_standar  : nama baku sesuai master_bahan_revisi.csv. Kosong bila belum bisa dipastikan.
+- kategori      : kategori dari master_bahan_revisi.csv. Bernilai "Belum terklasifikasi" bila nama_standar kosong.
 - qty           : jumlah sesuai tulisan pada nota.
 - satuan        : satuan sesuai tulisan pada nota. Kosong bila nota tidak menuliskan satuan.
 - status_label  : tingkat kepastian baris (lihat bagian STATUS LABEL).
@@ -43,4 +43,3 @@ Cara membaca:
 
 Catatan:
 - "Royco" dipetakan ke "Kaldu ayam".
-- Foto dan anotasi perlu pemeriksaan akhir sebelum dipakai sebagai label evaluasi.
