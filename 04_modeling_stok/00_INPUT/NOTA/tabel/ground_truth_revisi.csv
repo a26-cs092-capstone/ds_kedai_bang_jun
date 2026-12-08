@@ -1,1231 +1,1231 @@
-﻿image_id;baris;nama_di_nota;nama_standar;kategori;qty;satuan;status_label
-IMG001;1;Dada ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG001;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG001;3;Minyak goreng;Minyak goreng;Bahan pelengkap;4.0;liter;Anotasi sebelumnya
-IMG001;4;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG001;5;Cabe rawit;Cabai rawit;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG001;6;Telor ayam;Telur ayam;Protein hewani;2.0;tray;Anotasi sebelumnya
-IMG001;7;Soos sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3.0;botol;Anotasi sebelumnya
-IMG001;8;Mayonaise;Mayones;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG001;9;Kol;Kol;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG001;10;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG001;11;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG002;1;Filet ayam;Ayam fillet;Protein hewani;3.0;kg;Anotasi sebelumnya
-IMG002;2;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG002;3;Bawang putih;Bawang putih;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG002;4;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG002;5;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG002;6;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG002;7;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG003;1;Ayam fillet;Ayam fillet;Protein hewani;9.0;kg;Anotasi sebelumnya
-IMG003;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG003;3;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG003;4;Tepung bumbu serbaguna;Tepung bumbu serbaguna;Karbohidrat dan tepung;1.0;kg;Anotasi sebelumnya
-IMG003;5;Kol;Kol;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG003;6;Daun bawang;Daun bawang;Sayuran dan buah;8.0;ikat;Anotasi sebelumnya
-IMG003;7;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;500.0;gram;Anotasi sebelumnya
-IMG003;8;Es batu;Es batu;Minuman;1.0;kantong;Anotasi sebelumnya
-IMG004;1;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG004;2;Sawi hijau;Sawi hijau;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG004;3;Wortel;Wortel;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG004;4;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG004;5;Bawang putih;Bawang putih;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG004;6;Garam;Garam;Bumbu dan rempah;1.0;pak;Anotasi sebelumnya
-IMG004;7;Kaldu ayam bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG004;8;Sedotan;Sedotan;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG005;1;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG005;2;Minyak goreng;Minyak goreng;Bahan pelengkap;4.0;liter;Anotasi sebelumnya
-IMG005;3;Tepung roti;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG005;4;Ayam suwir;Ayam suwir;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG005;5;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG005;6;Cabe rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG005;7;Saus tiram;Saus tiram;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG005;8;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG008;1;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG008;2;Cabe merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG008;3;Bawang bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG008;4;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG008;5;Kecap manis;Kecap manis;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG008;6;Tepung maizena;Tepung maizena;Karbohidrat dan tepung;1.0;kg;Anotasi sebelumnya
-IMG008;7;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG010;1;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG010;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG010;3;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG010;4;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG010;5;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG010;6;Saus lada hitam;Saus lada hitam;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG010;7;Kecap asin;Kecap asin;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG010;8;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG011;1;Ikan teri;Ikan teri;Protein hewani;0.5;kg;Anotasi sebelumnya
-IMG011;2;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG011;3;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG011;4;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;250.0;gram;Anotasi sebelumnya
-IMG011;5;Terasi belacan;Terasi belacan;Bumbu dan rempah;1.0;bungkus;Anotasi sebelumnya
-IMG011;6;Gula;Gula pasir;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG011;7;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.0;kg;Anotasi sebelumnya
-IMG011;8;Emping;Emping;Bumbu dan pelengkap;1.0;kg;Anotasi sebelumnya
-IMG012;1;Ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG012;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG012;3;Kol;Kol;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG012;4;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG012;5;Selada;Selada;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG012;6;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG012;7;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3.0;botol;Anotasi sebelumnya
-IMG012;8;Es batu;Es batu;Minuman;5.0;kantong;Anotasi sebelumnya
-IMG013;1;Mi Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2.0;dus;Anotasi sebelumnya
-IMG013;2;Mi Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG013;3;Bakso;Bakso;Protein hewani;1.0;kg;Anotasi sebelumnya
-IMG013;4;Sosis ayam;Sosis ayam;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG013;5;Nugget ayam;Nugget ayam;Protein hewani;1.0;pak;Anotasi sebelumnya
-IMG013;6;Margarin;Margarin/mentega;Bahan pelengkap;2.0;pcs;Anotasi sebelumnya
-IMG013;7;Kopi bubuk;Kopi bubuk;Minuman;1.0;pak;Anotasi sebelumnya
-IMG013;8;Cappuccino sachet;Cappuccino sachet;Minuman;1.0;dus;Anotasi sebelumnya
-IMG014;1;Dada ayam fillet;Ayam fillet;Protein hewani;9.0;kg;Anotasi sebelumnya
-IMG014;2;Bawang putih;Bawang putih;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG014;3;Bawang bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG014;4;Tepung bumbu;Tepung bumbu serbaguna;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG014;5;Kaldu bubuk ayam;Kaldu ayam bubuk;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG014;6;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG014;7;Mayones;Mayones;Saus dan bumbu cair;1.0;pouch;Anotasi sebelumnya
-IMG014;8;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG015;1;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG015;2;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG015;3;Ayam suwir;Ayam suwir;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG015;4;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG015;5;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG015;6;Daun bawang;Daun bawang;Sayuran dan buah;5.0;ikat;Anotasi sebelumnya
-IMG015;7;Sawi hijau;Sawi hijau;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG015;8;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG016;1;Kulit ayam;Kulit ayam;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG016;2;Tepung maizena;Tepung maizena;Karbohidrat dan tepung;1.0;kg;Anotasi sebelumnya
-IMG016;3;Tepung roti;Tepung roti;Karbohidrat dan tepung;1.0;kg;Anotasi sebelumnya
-IMG016;4;Bawang putih;Bawang putih;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG016;5;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG016;6;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG016;7;Sedotan;Sedotan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG017;1;Ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG017;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG017;3;Wortel;Wortel;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG017;4;Kol;Kol;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG017;5;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG017;6;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG017;7;Garam;Garam;Bumbu dan rempah;1.0;pak;Anotasi sebelumnya
-IMG017;8;Kaldu ayam bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG018;1;Telur ayam;Telur ayam;Protein hewani;2.0;tray;Anotasi sebelumnya
-IMG018;2;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG018;3;Bawang putih;Bawang putih;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG018;4;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG018;5;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG018;6;Terasi belacan;Terasi belacan;Bumbu dan rempah;1.0;bungkus;Anotasi sebelumnya
-IMG018;7;Jeruk manis;Jeruk manis;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG018;8;Nutrisari;Nutrisari;Minuman;1.0;dus;Anotasi sebelumnya
-IMG019;1;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG019;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG019;3;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG019;4;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG019;5;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG019;6;Mayones;Mayones;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG019;7;Saus BBQ;Saus BBQ;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG019;8;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG020;1;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG020;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG020;3;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG020;4;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG020;5;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG020;6;Mayones;Mayones;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG020;7;Saus BBQ;Saus BBQ;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG020;8;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG021;1;Mi goreng Indomie;Mi instan Indomie goreng;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG021;2;Mi kuah Indomie;Mi instan Indomie kuah;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG021;3;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG021;4;Sawi hijau;Sawi hijau;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG021;5;Bakso;Bakso;Protein hewani;1.0;kg;Anotasi sebelumnya
-IMG021;6;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;250.0;gram;Anotasi sebelumnya
-IMG021;7;Aqua botol;Air mineral Aqua;Minuman;2.0;dus;Anotasi sebelumnya
-IMG021;8;Es batu;Es batu;Minuman;4.0;kantong;Anotasi sebelumnya
-IMG022;1;Ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG022;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG022;3;Minyak goreng;Minyak goreng;Bahan pelengkap;4.0;liter;Anotasi sebelumnya
-IMG022;4;Gula pasir;Gula pasir;Bumbu dan rempah;2.0;kg;Anotasi sebelumnya
-IMG022;5;Susu kental manis;Susu kental manis;Minuman;2.0;sachet;Anotasi sebelumnya
-IMG022;6;Bubuk coklat;Bubuk coklat;Minuman;1.0;pak;Anotasi sebelumnya
-IMG022;7;Milo;Milo;Minuman;1.0;pak;Anotasi sebelumnya
-IMG022;8;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG023;1;Ayam suwir;Ayam suwir;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG023;2;Petai;Petai;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG023;3;Ikan teri;Ikan teri;Protein hewani;0.5;kg;Anotasi sebelumnya
-IMG023;4;Bawang merah;Bawang merah;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG023;5;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG023;6;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG023;7;Kecap manis;Kecap manis;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG023;8;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG024;1;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG024;2;Kol;Kol;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG024;3;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG024;4;Selada;Selada;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG024;5;Wortel;Wortel;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG024;6;Daun bawang;Daun bawang;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG024;7;Saus lada hitam;Saus lada hitam;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG024;8;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG025;1;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG025;2;Tepung bumbu serbaguna;Tepung bumbu serbaguna;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG025;3;Tepung roti kasar;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG025;4;Minyak goreng;Minyak goreng;Bahan pelengkap;4.0;liter;Anotasi sebelumnya
-IMG025;5;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG025;6;Margarin;Margarin/mentega;Bahan pelengkap;2.0;pcs;Anotasi sebelumnya
-IMG025;7;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.0;kg;Anotasi sebelumnya
-IMG026;1;Ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG026;2;Bawang putih;Bawang putih;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG026;3;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG026;4;Merica/lada bubuk;Merica/lada bubuk;Bumbu dan rempah;1.0;pak;Anotasi sebelumnya
-IMG026;5;Penyedap rasa;Penyedap rasa;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG026;6;Saus tiram;Saus tiram;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG026;7;Mayones;Mayones;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG026;8;Sedotan;Sedotan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG027;1;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG027;2;Sosis ayam;Sosis ayam;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG027;3;Nugget ayam;Nugget ayam;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG027;4;Bakso;Bakso;Protein hewani;1.0;kg;Anotasi sebelumnya
-IMG027;5;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG027;6;Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG027;7;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG027;8;Aqua botol;Air mineral Aqua;Minuman;1.0;dus;Anotasi sebelumnya
-IMG028;1;Dada fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG028;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG028;3;Minyak goreng;Minyak goreng;Bahan pelengkap;2.0;liter;Anotasi sebelumnya
-IMG028;4;Cabe merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG028;5;Cabe rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG028;6;Bawang bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG028;7;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG028;8;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG029;1;Mi Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;1.0;dus;Anotasi sebelumnya
-IMG029;2;Gula pasir;Gula pasir;Bumbu dan rempah;2.0;kg;Anotasi sebelumnya
-IMG029;3;Kopi bubuk;Kopi bubuk;Minuman;1.0;pak;Anotasi sebelumnya
-IMG029;4;Cappuccino sachet;Cappuccino sachet;Minuman;1.0;dus;Anotasi sebelumnya
-IMG029;5;Nutrisari;Nutrisari;Minuman;1.0;dus;Anotasi sebelumnya
-IMG029;6;Jeruk manis;Jeruk manis;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG029;7;Es batu;Es batu;Minuman;5.0;kantong;Anotasi sebelumnya
-IMG029;8;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG030;1;Ayam fillet;Ayam fillet;Protein hewani;9.0;kg;Anotasi sebelumnya
-IMG030;2;Beras;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG030;3;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG030;4;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG030;5;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG030;6;Mayones;Mayones;Saus dan bumbu cair;1.0;pouch;Anotasi sebelumnya
-IMG030;7;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG030;8;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG031;1;Ayam fillet;Ayam fillet;Protein hewani;5.0;kg;Anotasi sebelumnya
-IMG031;2;Kulit ayam;Kulit ayam;Protein hewani;1.0;kg;Anotasi sebelumnya
-IMG031;3;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;250.0;gram;Anotasi sebelumnya
-IMG031;4;Kol;Kol;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG031;5;Timun;Timun;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG031;6;Sawi hijau;Sawi hijau;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG031;7;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG031;8;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG032;1;Cup plastik;Gelas plastik;Kemasan dan perlengkapan;100.0;pcs;Anotasi sebelumnya
-IMG032;2;Cabe keriting;Cabai merah keriting;Bumbu dan rempah;0.25;kg;Anotasi sebelumnya
-IMG032;3;Aqua;Air mineral Aqua;Minuman;1.0;dus;Anotasi sebelumnya
-IMG032;4;Sambal matah;Sambal matah;Sambal dan olahan;0.5;kg;Anotasi sebelumnya
-IMG032;5;Kopi cappuccino;Cappuccino sachet;Minuman;2.0;pak;Anotasi sebelumnya
-IMG032;6;Bawang putih;Bawang putih;Bumbu dan rempah;0.75;kg;Anotasi sebelumnya
-IMG032;7;Sambal mentah;Sambal mentah;Sambal dan olahan;0.5;kg;Anotasi sebelumnya
-IMG032;8;Tomat;Tomat;Sayuran dan buah;3.0;kg;Anotasi sebelumnya
-IMG032;9;T. Terigu;Tepung terigu;Karbohidrat dan tepung;2.5;kg;Anotasi sebelumnya
-IMG032;10;Suwir ayam;Ayam suwir;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG032;11;Keju;Keju;Bahan pelengkap;2.0;pack;Anotasi sebelumnya
-IMG033;1;Sambal mentah;Sambal mentah;Sambal dan olahan;1.0;kg;Anotasi sebelumnya
-IMG033;2;Petai;Petai;Sayuran dan buah;0.5;kg;Anotasi sebelumnya
-IMG033;3;Es batu;Es batu;Minuman;3.0;kantong;Anotasi sebelumnya
-IMG033;4;B. Merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG033;5;Saus BBQ;Saus BBQ;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG033;6;Cabe rawit;Cabai rawit;Bumbu dan rempah;0.75;kg;Anotasi sebelumnya
-IMG033;7;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG033;8;Timun;Timun;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG033;9;Kerupuk;Kerupuk;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG033;10;Sambal matah;Sambal matah;Sambal dan olahan;2.0;kg;Anotasi sebelumnya
-IMG034;1;Telur;Telur ayam;Protein hewani;2.0;piring;Anotasi sebelumnya
-IMG034;2;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG034;3;Kecap asin;Kecap asin;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG034;5;Sedotan;Sedotan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG034;6;Daun bawang;Daun bawang;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG034;7;Wortel;Wortel;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG034;8;Cabe keriting;Cabai merah keriting;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG034;9;Bakso;Bakso;Protein hewani;1.0;bungkus;Anotasi sebelumnya
-IMG035;1;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;3.0;pak;Anotasi sebelumnya
-IMG035;2;Telur;Telur ayam;Protein hewani;3.0;piring;Anotasi sebelumnya
-IMG035;3;Daun bawang;Daun bawang;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG035;4;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG035;5;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2.0;dus;Anotasi sebelumnya
-IMG035;6;Dada ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG035;7;Jeruk;Jeruk;Sayuran dan buah;2.5;kg;Perlu cek
-IMG036;1;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.25;kg;Anotasi sebelumnya
-IMG036;2;Emping;Emping;Bumbu dan pelengkap;1.25;kg;Anotasi sebelumnya
-IMG036;3;Box makan;Kotak makan;Kemasan dan perlengkapan;60.0;pcs;Anotasi sebelumnya
-IMG036;4;Nugget;Nugget ayam;Protein hewani;1.0;bks;Anotasi sebelumnya
-IMG036;5;Kecap;Kecap;Saus dan bumbu cair;3.0;btl;Perlu cek
-IMG036;6;Sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;btl;Anotasi sebelumnya
-IMG036;7;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.25;kg;Anotasi sebelumnya
-IMG036;8;Sawi;Sawi hijau;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG036;9;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;1.0;btl;Anotasi sebelumnya
-IMG036;10;Plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;2.0;bks;Anotasi sebelumnya
-IMG036;11;Telur asin;Telur asin;Protein hewani;10.0;;Perlu cek
-IMG037;1;Timun;Timun;Sayuran dan buah;2.5;kg;Anotasi sebelumnya
-IMG037;2;Telur;Telur ayam;Protein hewani;2.0;piring;Anotasi sebelumnya
-IMG037;3;Es batu;Es batu;Minuman;2.0;kantong;Anotasi sebelumnya
-IMG037;4;Sedotan;Sedotan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG037;5;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG037;6;Saus tiram;Saus tiram;Saus dan bumbu cair;2.0;btl;Anotasi sebelumnya
-IMG037;7;Daun bawang;Daun bawang;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG037;8;Minyak;Minyak goreng;Bahan pelengkap;3.0;jerigen;Anotasi sebelumnya
-IMG037;9;Emping;Emping;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG037;10;Cappuccino;Cappuccino sachet;Minuman;2.0;pack;Anotasi sebelumnya
-IMG037;11;B. Putih;Bawang putih;Bumbu dan rempah;1.75;kg;Anotasi sebelumnya
-IMG037;12;Petai;Petai;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG037;13;Jeruk nipis;Jeruk nipis;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG038;1;Saus tiram;Saus tiram;Saus dan bumbu cair;1.0;btl;Anotasi sebelumnya
-IMG038;2;Daun bawang;Daun bawang;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG038;3;Wortel;Wortel;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG038;4;Sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;btl;Anotasi sebelumnya
-IMG038;5;Jeruk;Jeruk;Sayuran dan buah;2.75;kg;Perlu cek
-IMG038;6;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.0;bks;Anotasi sebelumnya
-IMG038;7;Plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;pack;Anotasi sebelumnya
-IMG039;1;Kol;Kol;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG039;2;Bawang putih;Bawang putih;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG039;3;Coklat bubuk;Bubuk coklat;Minuman;0.75;kg;Anotasi sebelumnya
-IMG039;4;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.75;kg;Anotasi sebelumnya
-IMG039;5;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;75.0;pcs;Anotasi sebelumnya
-IMG039;6;Daun bawang;Daun bawang;Sayuran dan buah;1.2;kg;Anotasi sebelumnya
-IMG039;7;Es batu;Es batu;Minuman;3.0;kantong;Anotasi sebelumnya
-IMG039;8;Sedotan;Sedotan;Kemasan dan perlengkapan;100.0;pcs;Anotasi sebelumnya
-IMG039;9;Pete;Petai;Sayuran dan buah;0.5;kg;Anotasi sebelumnya
-IMG039;10;Sambal matah;Sambal matah;Sambal dan olahan;1.25;kg;Anotasi sebelumnya
-IMG040;1;Kubis;Kol;Sayuran dan buah;3.0;buah;Anotasi sebelumnya
-IMG040;2;Daun bawang;Daun bawang;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG040;3;Tepung roti;Tepung roti;Karbohidrat dan tepung;1.5;kg;Anotasi sebelumnya
-IMG040;4;Rawit;Cabai rawit;Bumbu dan rempah;0.75;kg;Anotasi sebelumnya
-IMG040;5;Kotak makan;Kotak makan;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG040;6;Cup plastik;Gelas plastik;Kemasan dan perlengkapan;50.0;pcs;Anotasi sebelumnya
-IMG040;7;Sambal matah siap pakai;Sambal matah;Sambal dan olahan;1.0;wadah;Anotasi sebelumnya
-IMG041;1;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG041;2;Kubis;Kol;Sayuran dan buah;1.0;buah;Anotasi sebelumnya
-IMG041;3;Saus cabe ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG041;4;Jeruk manis;Jeruk manis;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG041;5;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;3.0;pak;Anotasi sebelumnya
-IMG041;6;Kulit ayam;Kulit ayam;Protein hewani;3.0;kg;Anotasi sebelumnya
-IMG041;7;Tepung serbaguna;Tepung bumbu serbaguna;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG042;1;Mayo;Mayones;Saus dan bumbu cair;2.0;pouch;Anotasi sebelumnya
-IMG042;2;Jeruk manis;Jeruk manis;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG042;3;Kol;Kol;Sayuran dan buah;1.0;buah;Anotasi sebelumnya
-IMG042;4;Kantong plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;2.0;bungkus;Anotasi sebelumnya
-IMG042;5;Air mineral Aqua;Air mineral Aqua;Minuman;36.0;botol;Anotasi sebelumnya
-IMG042;6;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG042;7;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;3.0;pak;Anotasi sebelumnya
-IMG042;8;Penyedap rasa;Penyedap rasa;Bumbu dan pelengkap;1.0;bungkus;Anotasi sebelumnya
-IMG042;9;Beras;Beras;Karbohidrat dan tepung;2.0;karung;Anotasi sebelumnya
-IMG042;10;Kulit ayam potong;Kulit ayam;Protein hewani;1.5;kg;Anotasi sebelumnya
-IMG042;11;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;3.0;botol;Anotasi sebelumnya
-IMG042;12;Petai;Petai;Sayuran dan buah;0.25;kg;Anotasi sebelumnya
-IMG042;13;Sambal matah siap pakai;Sambal matah;Sambal dan olahan;1.25;kg;Anotasi sebelumnya
-IMG043;1;Bawang merah;Bawang merah;Bumbu dan rempah;1.25;kg;Anotasi sebelumnya
-IMG043;2;Emping melinjo;Emping;Bumbu dan pelengkap;1.5;kg;Anotasi sebelumnya
-IMG043;3;Sambal matah siap pakai;Sambal matah;Sambal dan olahan;1.0;kg;Anotasi sebelumnya
-IMG043;4;Gula pasir;Gula pasir;Bumbu dan rempah;2.0;kg;Anotasi sebelumnya
-IMG043;5;Ayam fillet;Ayam fillet;Protein hewani;4.0;kg;Anotasi sebelumnya
-IMG043;6;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.75;kg;Anotasi sebelumnya
-IMG043;7;Teh celup;Teh celup;Minuman;3.0;kotak;Anotasi sebelumnya
-IMG043;8;Bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG043;9;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;3.0;pak;Anotasi sebelumnya
-IMG044;1;Sambal matah siap saji;Sambal matah;Sambal dan olahan;1.0;wadah;Anotasi sebelumnya
-IMG044;2;Telur ayam;Telur ayam;Protein hewani;60.0;butir;Anotasi sebelumnya
-IMG044;3;Rawit;Cabai rawit;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG044;4;Aqua botol;Air mineral Aqua;Minuman;36.0;botol;Anotasi sebelumnya
-IMG044;5;Ayam fillet;Ayam fillet;Protein hewani;1.0;pak;Anotasi sebelumnya
-IMG044;6;Tomat;Tomat;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG044;7;Timun;Timun;Sayuran dan buah;2.75;kg;Anotasi sebelumnya
-IMG044;8;BBQ sauce;Saus BBQ;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG044;9;Daun selada;Selada;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG044;10;Sambal matah siap saji;Sambal matah;Sambal dan olahan;3.0;wadah;Anotasi sebelumnya
-IMG045;1;Sosis;Sosis ayam;Protein hewani;1.0;pak;Anotasi sebelumnya
-IMG045;2;Kerupuk;Kerupuk;Bumbu dan pelengkap;3.0;bungkus;Anotasi sebelumnya
-IMG045;3;Telur asin;Telur asin;Protein hewani;6.0;butir;Anotasi sebelumnya
-IMG045;4;Selada;Selada;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG045;5;Kaldu bubuk ayam;Kaldu ayam bubuk;Bumbu dan pelengkap;0.75;kg;Anotasi sebelumnya
-IMG045;6;Jeruk manis;Jeruk manis;Sayuran dan buah;2.25;kg;Anotasi sebelumnya
-IMG045;7;Nugget;Nugget ayam;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG045;8;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3.0;botol;Anotasi sebelumnya
-IMG045;9;Tepung;Tepung;Karbohidrat dan tepung;2.5;kg;Perlu cek
-IMG046;1;Sosis ayam;Sosis ayam;Protein hewani;20.0;pcs;Anotasi sebelumnya
-IMG046;2;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.5;kg;Anotasi sebelumnya
-IMG046;3;Mi Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;30.0;pcs;Anotasi sebelumnya
-IMG046;4;Kertas bungkus nasi;Kertas nasi;Kemasan dan perlengkapan;1.0;pak;Anotasi sebelumnya
-IMG046;5;Tomat;Tomat;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG046;6;Bawang merah;Bawang merah;Bumbu dan rempah;2.0;kg;Anotasi sebelumnya
-IMG046;7;Margarin;Margarin/mentega;Bahan pelengkap;1.0;pcs;Anotasi sebelumnya
-IMG046;8;Dada fillet;Ayam fillet;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG046;9;Kol;Kol;Sayuran dan buah;2.0;buah;Anotasi sebelumnya
-IMG046;10;Es batu;Es batu;Minuman;5.25;kg;Anotasi sebelumnya
-IMG047;1;BBQ sauce;Saus BBQ;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG047;2;Telur asin;Telur asin;Protein hewani;12.0;pcs;Anotasi sebelumnya
-IMG047;3;Fillet ayam;Ayam fillet;Protein hewani;3.75;kg;Anotasi sebelumnya
-IMG047;4;Petai;Petai;Sayuran dan buah;3.0;pak;Anotasi sebelumnya
-IMG047;5;Sambal matah;Sambal matah;Sambal dan olahan;1.25;kg;Anotasi sebelumnya
-IMG047;6;Bawang putih;Bawang putih;Bumbu dan rempah;0.75;kg;Anotasi sebelumnya
-IMG047;7;Wortel;Wortel;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG047;8;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3.0;pouch;Anotasi sebelumnya
-IMG048;1;Daun selada;Selada;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG048;2;Mentimun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG048;3;Jeruk;Jeruk;Sayuran dan buah;3.0;kg;Perlu cek
-IMG048;4;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;3.0;bungkus;Anotasi sebelumnya
-IMG048;5;Kertas bungkus nasi;Kertas nasi;Kemasan dan perlengkapan;150.0;lembar;Anotasi sebelumnya
-IMG048;6;Air mineral Aqua;Air mineral Aqua;Minuman;3.0;dus;Anotasi sebelumnya
-IMG048;7;Nutrisari;Nutrisari;Minuman;10.0;sachet;Anotasi sebelumnya
-IMG048;8;Ayam suwir;Ayam suwir;Protein hewani;1.0;kg;Anotasi sebelumnya
-IMG049;1;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG049;2;Kol;Kol;Sayuran dan buah;1.25;kg;Anotasi sebelumnya
-IMG049;3;Teriyaki sauce;Saus teriyaki;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG049;4;Aqua botol;Air mineral Aqua;Minuman;12.0;botol;Anotasi sebelumnya
-IMG049;5;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG049;6;Telur ayam;Telur ayam;Protein hewani;2.0;tray;Anotasi sebelumnya
-IMG049;7;Box makan;Kotak makan;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG049;8;Kaldu bubuk ayam;Kaldu ayam bubuk;Bumbu dan pelengkap;0.25;kg;Anotasi sebelumnya
-IMG049;9;Keju;Keju;Bahan pelengkap;0.5;kg;Anotasi sebelumnya
-IMG049;10;Kecap;Kecap;Saus dan bumbu cair;1.0;ml;Perlu cek
-IMG050;1;Susu kental;Susu kental manis;Minuman;1.0;kaleng;Anotasi sebelumnya
-IMG050;2;Telur ayam;Telur ayam;Protein hewani;1.0;tray;Anotasi sebelumnya
-IMG050;3;Batu es;Es batu;Minuman;2.0;kantong;Anotasi sebelumnya
-IMG050;4;Tepung serbaguna;Tepung bumbu serbaguna;Karbohidrat dan tepung;1.0;kg;Anotasi sebelumnya
-IMG050;5;Daun bawang;Daun bawang;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG050;6;Kulit ayam potong;Kulit ayam;Protein hewani;2.25;kg;Anotasi sebelumnya
-IMG050;7;Dada fillet;Ayam fillet;Protein hewani;1.0;pak;Anotasi sebelumnya
-IMG050;8;Bawang merah;Bawang merah;Bumbu dan rempah;2.0;kg;Anotasi sebelumnya
-IMG051;1;Telur negeri;Telur ayam;Protein hewani;60.0;butir;Anotasi sebelumnya
-IMG051;2;Ayam fillet;Ayam fillet;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG051;3;Kubis;Kol;Sayuran dan buah;3.0;buah;Anotasi sebelumnya
-IMG051;4;Cup plastik;Gelas plastik;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG051;5;Jeruk nipis;Jeruk nipis;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG051;6;Selada;Selada;Sayuran dan buah;0.5;kg;Anotasi sebelumnya
-IMG051;7;Kaldu bubuk ayam;Kaldu ayam bubuk;Bumbu dan pelengkap;0.25;kg;Anotasi sebelumnya
-IMG052;1;Kaldu bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;3.0;bks;Anotasi sebelumnya
-IMG052;2;Sendok plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1.0;pack;Anotasi sebelumnya
-IMG052;3;B. Merah;Bawang merah;Bumbu dan rempah;1.75;kg;Anotasi sebelumnya
-IMG052;4;Tomat;Tomat;Sayuran dan buah;2.5;kg;Anotasi sebelumnya
-IMG052;5;Mayones;Mayones;Saus dan bumbu cair;1.0;bks;Anotasi sebelumnya
-IMG052;6;Selada;Selada;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG052;7;Mi kuah Indomie;Mi instan Indomie kuah;Karbohidrat dan tepung;2.0;dus;Anotasi sebelumnya
-IMG053;1;Mi goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2.0;dus;Anotasi sebelumnya
-IMG053;2;Dada fillet;Ayam fillet;Protein hewani;2.0;kg;Anotasi sebelumnya
-IMG053;3;Keju;Keju;Bahan pelengkap;1.0;pack;Anotasi sebelumnya
-IMG053;4;Cabai keriting;Cabai merah keriting;Bumbu dan rempah;0.75;kg;Perlu cek
-IMG053;5;Daun bawang;Daun bawang;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG053;6;Garam;Garam;Bumbu dan rempah;3.0;bks;Anotasi sebelumnya
-IMG053;7;Es batu;Es batu;Minuman;2.0;kantong;Anotasi sebelumnya
-IMG054;1;Keju balok;Keju;Bahan pelengkap;2.0;pack;Anotasi sebelumnya
-IMG054;2;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;2.0;btl;Anotasi sebelumnya
-IMG054;3;Telur ayam;Telur ayam;Protein hewani;3.0;tray;Anotasi sebelumnya
-IMG054;4;Jeruk nipis;Jeruk nipis;Sayuran dan buah;0.5;kg;Anotasi sebelumnya
-IMG054;5;Ikan teri;Ikan teri;Protein hewani;0.5;kg;Anotasi sebelumnya
-IMG054;6;Timun;Timun;Sayuran dan buah;2.25;kg;Anotasi sebelumnya
-IMG054;7;Sambal matah;Sambal matah;Sambal dan olahan;1.25;kg;Anotasi sebelumnya
-IMG054;8;Sawi;Sawi hijau;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG055;1;Selada;Selada;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG055;2;Sedotan;Sedotan;Kemasan dan perlengkapan;3.0;pack;Anotasi sebelumnya
-IMG055;3;Telur;Telur ayam;Protein hewani;3.0;piring;Anotasi sebelumnya
-IMG055;4;Sendok;Sendok garpu plastik;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG055;5;Daun bawang;Daun bawang;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG055;6;Sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2.0;pack;Anotasi sebelumnya
-IMG055;7;Bombay;Bawang bombay;Bumbu dan rempah;1.25;kg;Anotasi sebelumnya
-IMG055;8;Susu kental manis;Susu kental manis;Minuman;2.0;kaleng;Anotasi sebelumnya
-IMG055;9;Tomat;Tomat;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG055;10;Minyak;Minyak goreng;Bahan pelengkap;3.0;liter;Anotasi sebelumnya
-IMG055;11;Es batu;Es batu;Minuman;4.0;kantong;Anotasi sebelumnya
-IMG056;1;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.75;kg;Anotasi sebelumnya
-IMG056;2;Bawang merah;Bawang merah;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG056;3;Es batu;Es batu;Minuman;4.75;kg;Anotasi sebelumnya
-IMG056;4;Bawang putih;Bawang putih;Bumbu dan rempah;1.75;kg;Anotasi sebelumnya
-IMG056;5;Kerupuk;Kerupuk;Bumbu dan pelengkap;1.0;bungkus;Anotasi sebelumnya
-IMG056;6;Fillet ayam;Ayam fillet;Protein hewani;3.0;pak;Anotasi sebelumnya
-IMG056;7;Sambal matah siap saji;Sambal matah;Sambal dan olahan;0.75;kg;Anotasi sebelumnya
-IMG056;8;Jeruk manis;Jeruk manis;Sayuran dan buah;1.75;kg;Anotasi sebelumnya
-IMG056;9;Daun bawang;Daun bawang;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG056;10;Bombay;Bawang bombay;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG057;1;Sambal matah;Sambal matah;Sambal dan olahan;1.25;kg;Anotasi sebelumnya
-IMG057;2;Kubis;Kol;Sayuran dan buah;2.75;kg;Anotasi sebelumnya
-IMG057;3;Daun selada;Selada;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG057;4;Dada ayam fillet;Ayam fillet;Protein hewani;2.0;pak;Anotasi sebelumnya
-IMG057;5;Minyak goreng;Minyak goreng;Bahan pelengkap;3.25;liter;Anotasi sebelumnya
-IMG057;6;Emping melinjo;Emping;Bumbu dan pelengkap;1.25;kg;Anotasi sebelumnya
-IMG057;7;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG057;8;Terigu;Tepung terigu;Karbohidrat dan tepung;3.0;kg;Anotasi sebelumnya
-IMG057;9;Kaldu bubuk ayam;Kaldu ayam bubuk;Bumbu dan pelengkap;0.5;kg;Anotasi sebelumnya
-IMG057;10;Gula pasir;Gula pasir;Bumbu dan rempah;3.0;kg;Anotasi sebelumnya
-IMG057;11;Bawang putih;Bawang putih;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG057;12;Wortel;Wortel;Sayuran dan buah;1.25;kg;Anotasi sebelumnya
-IMG057;13;Jeruk;Jeruk;Sayuran dan buah;1.25;kg;Perlu cek
-IMG057;14;Air mineral Aqua;Air mineral Aqua;Minuman;12.0;botol;Anotasi sebelumnya
-IMG057;15;Es batu;Es batu;Minuman;3.75;kg;Anotasi sebelumnya
-IMG058;1;Kantong plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG058;2;Kubis;Kol;Sayuran dan buah;2.0;buah;Anotasi sebelumnya
-IMG058;3;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;3.0;kg;Anotasi sebelumnya
-IMG058;4;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.0;pak;Anotasi sebelumnya
-IMG058;5;Mentimun;Timun;Sayuran dan buah;2.25;kg;Anotasi sebelumnya
-IMG058;6;Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;1.0;dus;Perlu cek
-IMG058;7;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;1.0;botol;Anotasi sebelumnya
-IMG058;8;Minyak goreng;Minyak goreng;Bahan pelengkap;4.75;liter;Anotasi sebelumnya
-IMG058;9;Dada ayam fillet;Ayam fillet;Protein hewani;4.5;kg;Anotasi sebelumnya
-IMG058;10;Jeruk manis;Jeruk manis;Sayuran dan buah;2.75;kg;Anotasi sebelumnya
-IMG059;1;Es batu;Es batu;Minuman;4.5;kg;Anotasi sebelumnya
-IMG059;2;Air mineral Aqua;Air mineral Aqua;Minuman;24.0;botol;Anotasi sebelumnya
-IMG059;3;Timun;Timun;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG059;4;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG059;5;Sawi;Sawi hijau;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG059;6;Wortel;Wortel;Sayuran dan buah;2.75;kg;Anotasi sebelumnya
-IMG059;7;Kotak makan;Kotak makan;Kemasan dan perlengkapan;3.0;pak;Anotasi sebelumnya
-IMG060;1;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3.0;pouch;Anotasi sebelumnya
-IMG060;2;Kotak makan;Kotak makan;Kemasan dan perlengkapan;2.0;pak;Anotasi sebelumnya
-IMG060;3;Nugget ayam;Nugget ayam;Protein hewani;1.0;pak;Anotasi sebelumnya
-IMG060;4;Daun bawang;Daun bawang;Sayuran dan buah;0.75;kg;Anotasi sebelumnya
-IMG060;5;Telur ayam;Telur ayam;Protein hewani;90.0;butir;Anotasi sebelumnya
-IMG060;6;Bakso;Bakso;Protein hewani;12.0;pcs;Anotasi sebelumnya
-IMG060;7;Mayo;Mayones;Saus dan bumbu cair;1.25;kg;Anotasi sebelumnya
-IMG060;8;Bawang merah;Bawang merah;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG060;9;Kubis;Kol;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG060;10;Petai;Petai;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG060;11;Dada fillet;Ayam fillet;Protein hewani;2.5;kg;Anotasi sebelumnya
-IMG061;1;Teh;Teh;Minuman;3.0;kotak;Anotasi sebelumnya
-IMG061;2;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.0;bungkus;Anotasi sebelumnya
-IMG061;3;Wortel;Wortel;Sayuran dan buah;1.75;kg;Anotasi sebelumnya
-IMG061;4;Batu es;Es batu;Minuman;3.0;kantong;Anotasi sebelumnya
-IMG061;5;Aqua botol;Air mineral Aqua;Minuman;12.0;botol;Anotasi sebelumnya
-IMG061;6;Jeruk manis;Jeruk manis;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG061;7;Margarin/mentega;Margarin/mentega;Bahan pelengkap;1.0;pcs;Anotasi sebelumnya
-IMG061;8;Tomat;Tomat;Sayuran dan buah;2.75;kg;Anotasi sebelumnya
-IMG061;9;Timun;Timun;Sayuran dan buah;1.0;kg;Anotasi sebelumnya
-IMG061;10;Tepung bumbu;Tepung bumbu serbaguna;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG062;1;Ayam suwir;Ayam suwir;Protein hewani;1.75;kg;Anotasi sebelumnya
-IMG062;2;Timun;Timun;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG062;3;Kol;Kol;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG062;4;Kertas bungkus nasi;Kertas nasi;Kemasan dan perlengkapan;100.0;lembar;Anotasi sebelumnya
-IMG062;5;Bawang putih;Bawang putih;Bumbu dan rempah;1.25;kg;Anotasi sebelumnya
-IMG062;6;Terigu;Tepung terigu;Karbohidrat dan tepung;2.25;kg;Anotasi sebelumnya
-IMG062;7;Daun bawang;Daun bawang;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG062;8;Tepung bumbu;Tepung bumbu serbaguna;Karbohidrat dan tepung;1.5;kg;Anotasi sebelumnya
-IMG062;9;Jeruk kecil;Jeruk kecil;Sayuran dan buah;1.5;kg;Perlu cek
-IMG062;10;Sambal matah siap pakai;Sambal matah;Sambal dan olahan;0.75;kg;Anotasi sebelumnya
-IMG063;1;Dada ayam fillet;Ayam fillet;Protein hewani;3.0;pak;Anotasi sebelumnya
-IMG063;2;Batu es;Es batu;Minuman;2.0;kantong;Anotasi sebelumnya
-IMG063;3;Telur negeri;Telur ayam;Protein hewani;30.0;butir;Anotasi sebelumnya
-IMG063;4;Beras putih;Beras;Karbohidrat dan tepung;1.0;karung;Anotasi sebelumnya
-IMG063;5;Terasi;Terasi belacan;Bumbu dan rempah;0.25;kg;Anotasi sebelumnya
-IMG063;6;Mentimun;Timun;Sayuran dan buah;3.0;kg;Anotasi sebelumnya
-IMG063;7;Penyedap rasa;Penyedap rasa;Bumbu dan pelengkap;3.0;bungkus;Anotasi sebelumnya
-IMG063;8;Cabe rawit;Cabai rawit;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG063;9;Selada;Selada;Sayuran dan buah;1.0;ikat;Anotasi sebelumnya
-IMG063;10;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;3.0;pouch;Anotasi sebelumnya
-IMG063;11;Minyak sayur;Minyak goreng;Bahan pelengkap;3.0;liter;Anotasi sebelumnya
-IMG064;1;Daun bawang;Daun bawang;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG064;2;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;1.75;kg;Anotasi sebelumnya
-IMG064;3;Susu kental;Susu kental manis;Minuman;5.0;ml;Anotasi sebelumnya
-IMG064;4;Nutrisari;Nutrisari;Minuman;25.0;sachet;Anotasi sebelumnya
-IMG064;5;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG064;6;Sedotan;Sedotan;Kemasan dan perlengkapan;100.0;pcs;Anotasi sebelumnya
-IMG064;7;Sawi hijau;Sawi hijau;Sayuran dan buah;1.25;kg;Anotasi sebelumnya
-IMG064;8;Daun selada;Selada;Sayuran dan buah;3.0;ikat;Anotasi sebelumnya
-IMG064;9;Pete;Petai;Sayuran dan buah;0.5;kg;Anotasi sebelumnya
-IMG064;10;Tomat;Tomat;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG065;1;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.5;kg;Anotasi sebelumnya
-IMG065;2;Kaldu ayam;Kaldu ayam;Bumbu dan rempah;3.0;tray;Perlu cek
-IMG065;3;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.0;kg;Anotasi sebelumnya
-IMG065;4;Sambal mentah;Sambal mentah;Sambal dan olahan;3.0;wadah;Anotasi sebelumnya
-IMG065;5;Rawit;Cabai rawit;Bumbu dan rempah;0.5;kg;Anotasi sebelumnya
-IMG065;6;Kerupuk;Kerupuk;Bumbu dan pelengkap;1.0;pak;Anotasi sebelumnya
-IMG065;7;Ayam fillet;Ayam fillet;Protein hewani;3.5;kg;Anotasi sebelumnya
-IMG065;8;Susu kental manis;Susu kental manis;Minuman;6.0;ml;Anotasi sebelumnya
-IMG065;9;Maizena;Tepung maizena;Karbohidrat dan tepung;1.5;kg;Anotasi sebelumnya
-IMG066;1;Sambal mentah siap saji;Sambal mentah;Sambal dan olahan;2.0;wadah;Anotasi sebelumnya
-IMG066;2;Kaldu ayam bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;0.75;kg;Anotasi sebelumnya
-IMG066;3;Wortel;Wortel;Sayuran dan buah;3.0;kg;Anotasi sebelumnya
-IMG066;4;Timun;Timun;Sayuran dan buah;1.75;kg;Anotasi sebelumnya
-IMG066;5;Ayam fillet;Ayam fillet;Protein hewani;2.25;kg;Anotasi sebelumnya
-IMG066;6;Kecap asin;Kecap asin;Saus dan bumbu cair;2.0;botol;Anotasi sebelumnya
-IMG066;7;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.25;kg;Anotasi sebelumnya
-IMG066;8;Bawang bombay;Bawang bombay;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG066;9;Batu es;Es batu;Minuman;3.0;kantong;Anotasi sebelumnya
-IMG066;10;Kubis;Kol;Sayuran dan buah;3.0;buah;Anotasi sebelumnya
-IMG067;1;Cabai rawit;Cabai rawit;Bumbu dan rempah;1.0;kg;Anotasi sebelumnya
-IMG067;2;Es batu;Es batu;Minuman;1.0;kantong;Anotasi sebelumnya
-IMG067;3;Kulit ayam potong;Kulit ayam;Protein hewani;1.5;kg;Anotasi sebelumnya
-IMG067;4;Sedotan;Sedotan;Kemasan dan perlengkapan;50.0;pcs;Anotasi sebelumnya
-IMG067;5;Sawi hijau;Sawi hijau;Sayuran dan buah;1.25;kg;Anotasi sebelumnya
-IMG067;6;Sambal matah siap pakai;Sambal matah;Sambal dan olahan;1.0;kg;Anotasi sebelumnya
-IMG067;7;Kol;Kol;Sayuran dan buah;2.0;buah;Anotasi sebelumnya
-IMG068;1;Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;15.0;pcs;Anotasi sebelumnya
-IMG068;2;Es batu;Es batu;Minuman;4.25;kg;Anotasi sebelumnya
-IMG068;3;Garam dapur;Garam;Bumbu dan rempah;1.75;kg;Anotasi sebelumnya
-IMG068;4;Bawang merah;Bawang merah;Bumbu dan rempah;1.75;kg;Anotasi sebelumnya
-IMG068;5;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1.0;bungkus;Anotasi sebelumnya
-IMG068;6;Sawi hijau;Sawi hijau;Sayuran dan buah;2.0;ikat;Anotasi sebelumnya
-IMG068;7;Nugget;Nugget ayam;Protein hewani;30.0;pcs;Anotasi sebelumnya
-IMG068;8;Kubis;Kol;Sayuran dan buah;1.0;buah;Anotasi sebelumnya
-IMG068;9;Telur ayam;Telur ayam;Protein hewani;90.0;butir;Anotasi sebelumnya
-IMG068;10;Timun;Timun;Sayuran dan buah;2.0;kg;Anotasi sebelumnya
-IMG006;1;Nugget ayam;Nugget ayam;Protein hewani;2;pak;Perlu cek ulang
-IMG006;2;Sosis ayam;Sosis ayam;Protein hewani;2;pak;Perlu cek ulang
-IMG006;3;Bakso;Bakso;Protein hewani;1;kg;Perlu cek ulang
-IMG006;4;Mie Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;1;dus;Perlu cek ulang
-IMG006;5;Gula pasir;Gula pasir;Bumbu dan rempah;2;kg;Perlu cek ulang
-IMG006;6;Milo;Milo;Minuman;1;pak;Perlu cek ulang
-IMG006;7;Susu kental manis;Susu kental manis;Minuman;2;botol;Perlu cek ulang
-IMG007;1;Dada fillet;Ayam fillet;Protein hewani;5;kg;Perlu cek ulang
-IMG007;2;Telor ayam;Telur ayam;Protein hewani;2;tray;Perlu cek ulang
-IMG007;3;Kol;Kol;Sayuran dan buah;2;kg;Perlu cek ulang
-IMG007;4;Tomat;Tomat;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG007;5;Cabe rawit;Cabai rawit;Bumbu dan rempah;1;kg;Perlu cek ulang
-IMG007;6;Mayones;Mayones;Saus dan bumbu cair;2;pouch;Perlu cek ulang
-IMG007;7;Saus BBQ;Saus BBQ;Saus dan bumbu cair;1;botol;Perlu cek ulang
-IMG007;8;Kantong plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;2;pak;Perlu cek ulang
-IMG009;1;Bawang putih;Bawang putih;Bumbu dan rempah;1;kg;Perlu cek ulang
-IMG009;2;Bawang merah;Bawang merah;Bumbu dan rempah;1;kg;Perlu cek ulang
-IMG009;3;Merica bubuk;Merica/lada bubuk;Bumbu dan rempah;1;pak;Perlu cek ulang
-IMG009;4;Penyedap rasa;Penyedap rasa;Bumbu dan pelengkap;1;pak;Perlu cek ulang
-IMG009;5;Terasi belacan;Terasi belacan;Bumbu dan rempah;2;bungkus;Perlu cek ulang
-IMG009;6;Petai;Petai;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG009;7;Tepung roti;Tepung roti;Karbohidrat dan tepung;0.5;kg;Perlu cek ulang
-IMG009;8;Plastik kemasan;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG069;1;Selada;Selada;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG069;2;Es batu;Es batu;Bahan pendukung operasional;1;kaleng;Perlu cek ulang
-IMG069;3;Keju;Keju;Bahan pelengkap;2;pack;Perlu cek ulang
-IMG069;4;Fillet ayam;Ayam fillet;Protein hewani;3.5;kg;Perlu cek ulang
-IMG069;5;B. Merah;Bawang merah;Bumbu dan rempah;1.25;kg;Perlu cek ulang
-IMG069;6;BBQ Sauce;Saus BBQ;Saus dan bumbu cair;2;btl;Perlu cek ulang
-IMG069;7;Kerupuk;Kerupuk;Bumbu dan pelengkap;2;bungkus;Perlu cek ulang
-IMG070;1;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2;dus;Perlu cek ulang
-IMG070;2;Seledri;Seledri;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG070;3;Sambal matah;Sambal matah;Sambal dan olahan;1;bks;Perlu cek ulang
-IMG070;4;Fillet ayam;Ayam fillet;Protein hewani;2;kg;Perlu cek ulang
-IMG070;5;Nutrisari;Nutrisari;Minuman;1;renteng;Perlu cek ulang
-IMG070;6;Batu es;Es batu;Bahan pendukung operasional;1;kantong;Perlu cek ulang
-IMG070;7;Timun;Timun;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG071;1;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;1;pack;Perlu cek ulang
-IMG071;2;Plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG071;3;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.25;kg;Perlu cek ulang
-IMG071;4;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1;pack;Perlu cek ulang
-IMG071;5;Kol;Kol;Sayuran dan buah;3;kg;Perlu cek ulang
-IMG071;6;Ayam fillet;Ayam fillet;Protein hewani;2.75;kg;Perlu cek ulang
-IMG071;7;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;1;dus;Perlu cek ulang
-IMG071;8;Aqua;Air mineral Aqua;Minuman;1;dus;Perlu cek ulang
-IMG071;9;Daun bawang;Daun bawang;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG072;1;Bawang merah;Bawang merah;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG072;2;Kulit ayam;Kulit ayam;Protein hewani;2.25;kg;Perlu cek ulang
-IMG072;3;Ayam suwir;Ayam suwir;Protein hewani;1;kg;Perlu cek ulang
-IMG072;4;Tomat;Tomat;Sayuran dan buah;1.5;kg;Perlu cek ulang
-IMG072;5;Daun bawang;Daun bawang;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG072;6;Mentimun;Timun;Sayuran dan buah;1.75;kg;Perlu cek ulang
-IMG072;7;Kantong plastik;Kantong plastik/plastik kemasan;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG072;8;Daun selada;Selada;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG072;9;Batu es;Es batu;Bahan pendukung operasional;2;kantong;Perlu cek ulang
-IMG072;10;Penyedap rasa;Penyedap rasa;Bumbu dan pelengkap;0.25;kg;Perlu cek ulang
-IMG072;11;Dada ayam fillet;Ayam fillet;Protein hewani;3.75;kg;Perlu cek ulang
-IMG072;12;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;1;pouch;Perlu cek ulang
-IMG072;13;Sawi;Sawi hijau;Sayuran dan buah;0.25;kg;Perlu cek ulang
-IMG072;14;Telur ayam;Telur ayam;Protein hewani;30;butir;Perlu cek ulang
-IMG072;15;Mie Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;15;pcs;Perlu cek ulang
-IMG073;1;Selada;Selada;Sayuran dan buah;1.5;kg;Perlu cek ulang
-IMG073;2;Timun;Timun;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG073;3;Nugget ayam;Nugget ayam;Protein hewani;15;pcs;Perlu cek ulang
-IMG073;4;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG073;5;Tepung panir;Tepung roti;Karbohidrat dan tepung;2;kg;Perlu cek ulang
-IMG073;6;Kulit ayam potong;Kulit ayam;Protein hewani;2.25;kg;Perlu cek ulang
-IMG073;7;Bakso;Bakso;Protein hewani;30;pcs;Perlu cek ulang
-IMG074;1;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG074;2;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;50;pcs;Perlu cek ulang
-IMG074;3;Kerupuk;Kerupuk;Bumbu dan pelengkap;1.75;kg;Perlu cek ulang
-IMG074;4;Mentimun;Timun;Sayuran dan buah;1.25;kg;Perlu cek ulang
-IMG074;5;Telur asin;Telur asin;Protein hewani;12;butir;Perlu cek ulang
-IMG074;6;Gelas plastik;Gelas plastik;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG074;7;Daun selada;Selada;Sayuran dan buah;1.5;kg;Perlu cek ulang
-IMG074;8;Bawang putih;Bawang putih;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG074;9;Kulit ayam;Kulit ayam;Protein hewani;3;kg;Perlu cek ulang
-IMG074;10;Telur negeri;Telur ayam;Protein hewani;30;butir;Perlu cek ulang
-IMG074;11;Merica lada bubuk;Merica/lada bubuk;Bumbu dan rempah;2;bungkus;Perlu cek ulang
-IMG074;12;Daun bawang;Daun bawang;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG075;1;Sawi;Sawi hijau;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG075;2;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;3;pak;Perlu cek ulang
-IMG075;3;Maizena;Tepung maizena;Karbohidrat dan tepung;1;kg;Perlu cek ulang
-IMG075;4;Tepung roti;Tepung roti;Karbohidrat dan tepung;2.25;kg;Perlu cek ulang
-IMG075;5;Bawang merah;Bawang merah;Bumbu dan rempah;1.5;kg;Perlu cek ulang
-IMG075;6;Bawang putih;Bawang putih;Bumbu dan rempah;1;kg;Perlu cek ulang
-IMG075;7;Cabai rawit;Cabai rawit;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG075;8;Es batu;Es batu;Bahan pendukung operasional;1;kantong;Perlu cek ulang
-IMG075;9;Cup plastik;Gelas plastik;Kemasan dan perlengkapan;50;pcs;Perlu cek ulang
-IMG075;10;Kotak makan;Kotak makan;Kemasan dan perlengkapan;3;pak;Perlu cek ulang
-IMG075;11;Kopi cappuccino;Cappuccino sachet;Minuman;2;pack;Perlu cek ulang
-IMG075;12;Daun selada;Selada;Sayuran dan buah;0.5;kg;Perlu cek ulang
-IMG075;13;Gula putih;Gula pasir;Bumbu dan rempah;2.25;kg;Perlu cek ulang
-IMG075;14;Kubis;Kol;Sayuran dan buah;3;kg;Perlu cek ulang
-IMG075;15;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.5;kg;Perlu cek ulang
-IMG076;1;Bawang putih;Bawang putih;Bumbu dan rempah;1.25;kg;Perlu cek ulang
-IMG076;2;Bawang merah;Bawang merah;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG076;3;BBQ Sauce;Saus BBQ;Saus dan bumbu cair;3;botol;Perlu cek ulang
-IMG076;4;Kertas bungkus nasi;Kertas nasi;Kemasan dan perlengkapan;150;lembar;Perlu cek ulang
-IMG076;5;Kol;Kol;Sayuran dan buah;2.75;kg;Perlu cek ulang
-IMG076;6;Telur ayam;Telur ayam;Protein hewani;2;tray;Perlu cek ulang
-IMG076;7;Kaldu ayam bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;3;bungkus;Perlu cek ulang
-IMG077;1;Cup plastik;Gelas plastik;Kemasan dan perlengkapan;60;pcs;Perlu cek ulang
-IMG077;2;Wortel;Wortel;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG077;3;Sambal mentah;Sambal mentah;Sambal dan olahan;1;kg;Perlu cek ulang
-IMG077;4;Petai;Petai;Sayuran dan buah;0.75;kg;Perlu cek ulang
-IMG077;5;Selada;Selada;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG077;6;Sambal matah;Sambal matah;Sambal dan olahan;0.5;kg;Perlu cek ulang
-IMG077;7;Daun bawang;Daun bawang;Sayuran dan buah;0.75;kg;Perlu cek ulang
-IMG077;8;Bakso kemasan;Bakso;Protein hewani;30;pcs;Perlu cek ulang
-IMG077;9;Bawang merah;Bawang merah;Bumbu dan rempah;2;kg;Perlu cek ulang
-IMG078;1;Kerupuk mentah;Kerupuk;Bumbu dan pelengkap;1.75;kg;Perlu cek ulang
-IMG078;2;Garam;Garam;Bumbu dan rempah;1.75;kg;Perlu cek ulang
-IMG078;3;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG078;4;Timun;Timun;Sayuran dan buah;2.75;kg;Perlu cek ulang
-IMG078;5;Batu es;Es batu;Bahan pendukung operasional;5;kantong;Perlu cek ulang
-IMG078;6;Bawang putih;Bawang putih;Bumbu dan rempah;1.5;kg;Perlu cek ulang
-IMG078;7;Sambal matah segar;Sambal matah;Sambal dan olahan;0.75;kg;Perlu cek ulang
-IMG078;8;Sawi;Sawi hijau;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG078;9;Nutrisari;Nutrisari;Minuman;3;pak;Perlu cek ulang
-IMG078;10;Petai;Petai;Sayuran dan buah;1.25;kg;Perlu cek ulang
-IMG078;11;Dada fillet;Ayam fillet;Protein hewani;2.5;kg;Perlu cek ulang
-IMG079;1;Beras;Beras;Karbohidrat dan tepung;3.5;kg;Perlu cek ulang
-IMG079;2;Kecap;Kecap;Saus dan bumbu cair;1;botol;Perlu cek ulang
-IMG079;3;Selada;Selada;Sayuran dan buah;1;pak;Perlu cek ulang
-IMG079;4;Saus ABC;Saus ABC;Saus dan bumbu cair;3;botol;Perlu cek ulang
-IMG079;5;Batu es;Es batu;Bahan pendukung operasional;2;kantong;Perlu cek ulang
-IMG079;6;Telur asin;Telur asin;Protein hewani;2;piring;Perlu cek ulang
-IMG079;7;Ayam suwir;Ayam suwir;Protein hewani;1;kg;Perlu cek ulang
-IMG079;8;Emping;Emping;Bumbu dan pelengkap;0.5;kg;Perlu cek ulang
-IMG079;9;Mentimun;Timun;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG080;1;Bawang merah;Bawang merah;Bumbu dan rempah;1;kg;Perlu cek ulang
-IMG080;2;Garam;Garam;Bumbu dan rempah;2;bungkus;Perlu cek ulang
-IMG080;3;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;2;botol;Perlu cek ulang
-IMG080;4;Bakso;Bakso;Protein hewani;3;bungkus;Perlu cek ulang
-IMG080;5;Saus tomat ABC;Saus tomat ABC;Saus dan bumbu cair;3;botol;Perlu cek ulang
-IMG080;6;Sawi;Sawi hijau;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG080;7;Telor;Telur ayam;Protein hewani;3;piring;Perlu cek ulang
-IMG080;8;Saus tiram;Saus tiram;Saus dan bumbu cair;2;botol;Perlu cek ulang
-IMG080;9;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;2.25;kg;Perlu cek ulang
-IMG080;10;Saus sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2;botol;Perlu cek ulang
-IMG080;11;Sendok;Sendok plastik;Kemasan dan perlengkapan;3;pak;Perlu cek ulang
-IMG080;12;Timun;Timun;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG080;13;Daun bawang;Daun bawang;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG080;14;Bombay;Bawang bombay;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG081;1;Kopi cappucino;Cappuccino sachet;Minuman;2;pak;Perlu cek ulang
-IMG081;2;Telor asin;Telur asin;Protein hewani;1;piring;Perlu cek ulang
-IMG081;3;Dada ayam;Ayam fillet;Protein hewani;3;kg;Perlu cek ulang
-IMG081;4;Sambal matah;Sambal matah;Sambal dan olahan;3;pak;Perlu cek ulang
-IMG081;5;Tepung panir;Tepung roti;Karbohidrat dan tepung;2.5;kg;Perlu cek ulang
-IMG081;6;Seledri;Seledri;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG081;7;Telor;Telur ayam;Protein hewani;3;piring;Perlu cek ulang
-IMG081;8;Kol;Kol;Sayuran dan buah;2;kg;Perlu cek ulang
-IMG081;9;Daun bawang;Daun bawang;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG082;1;Telur;Telur ayam;Protein hewani;3;piring;Perlu cek ulang
-IMG082;2;Wortel;Wortel;Sayuran dan buah;2.5;kg;Perlu cek ulang
-IMG082;3;Sambal matah;Sambal matah;Sambal dan olahan;1;kg;Perlu cek ulang
-IMG082;4;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;1;dus;Perlu cek ulang
-IMG082;5;Nugget;Nugget ayam;Protein hewani;2;pak;Perlu cek ulang
-IMG082;6;Kerupuk;Kerupuk;Bumbu dan pelengkap;3;bks;Perlu cek ulang
-IMG082;7;Suwir ayam;Ayam suwir;Protein hewani;1.75;kg;Perlu cek ulang
-IMG082;8;Terasi;Terasi belacan;Bumbu dan rempah;1;pak;Perlu cek ulang
-IMG082;9;Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;2;dus;Perlu cek ulang
-IMG083;1;Sawi;Sawi hijau;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG083;2;Tomat;Tomat;Sayuran dan buah;3.75;kg;Perlu cek ulang
-IMG083;3;Minyak;Minyak goreng;Bahan pelengkap;1;jerigen;Perlu cek ulang
-IMG083;4;Wortel;Wortel;Sayuran dan buah;1.75;kg;Perlu cek ulang
-IMG083;5;Ayam fillet;Ayam fillet;Protein hewani;3.5;kg;Perlu cek ulang
-IMG083;6;Es batu;Es batu;Bahan pendukung operasional;5;kantong;Perlu cek ulang
-IMG083;7;Beras;Beras;Karbohidrat dan tepung;1;karung;Perlu cek ulang
-IMG083;8;Bawang merah;Bawang merah;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG083;9;Bawang bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG083;10;Kol;Kol;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG083;11;Tepung panir;Tepung roti;Karbohidrat dan tepung;1.5;kg;Perlu cek ulang
-IMG083;12;Telur;Telur ayam;Protein hewani;2;piring;Perlu cek ulang
-IMG084;1;Royco;Kaldu ayam;Bumbu dan rempah;1;bks;Perlu cek ulang
-IMG084;2;Cup;Gelas plastik;Kemasan dan perlengkapan;5;pkt;Perlu cek ulang
-IMG084;3;Sambal matah;Sambal matah;Sambal dan olahan;2;wadah;Perlu cek ulang
-IMG084;4;Kulit ayam;Kulit ayam;Protein hewani;1.25;kg;Perlu cek ulang
-IMG084;5;Emping;Emping;Bumbu dan pelengkap;0.75;kg;Perlu cek ulang
-IMG084;6;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;1;pack;Perlu cek ulang
-IMG084;7;Es batu;Es batu;Bahan pendukung operasional;1;kantong;Perlu cek ulang
-IMG084;8;Seledri;Seledri;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG084;9;Ayam fillet;Ayam fillet;Protein hewani;3;kg;Perlu cek ulang
-IMG085;1;Sawi;Sawi hijau;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG085;2;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2;dus;Perlu cek ulang
-IMG085;3;Sambal mentah;Sambal mentah;Sambal dan olahan;1;kg;Perlu cek ulang
-IMG085;4;Ayam suwir;Ayam suwir;Protein hewani;2.75;kg;Perlu cek ulang
-IMG085;5;Daun bawang;Daun bawang;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG085;6;Batu es;Es batu;Bahan pendukung operasional;4;kantong;Perlu cek ulang
-IMG085;7;Kol;Kol;Sayuran dan buah;1.75;kg;Perlu cek ulang
-IMG085;8;Bawang bombay;Bawang bombay;Bumbu dan rempah;0.25;kg;Perlu cek ulang
-IMG086;1;Emping;Emping;Bumbu dan pelengkap;0.75;kg;Perlu cek ulang
-IMG086;2;Dada fillet;Ayam fillet;Protein hewani;2;kg;Perlu cek ulang
-IMG086;3;Telur;Telur ayam;Protein hewani;3;piring;Perlu cek ulang
-IMG086;4;Daun bawang;Daun bawang;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG086;5;Milo;Milo;Minuman;1;pak;Perlu cek ulang
-IMG086;6;Bombay;Bawang bombay;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG086;7;Es batu;Es batu;Bahan pendukung operasional;2;kantong;Perlu cek ulang
-IMG086;8;Bawang merah;Bawang merah;Bumbu dan rempah;1.25;kg;Perlu cek ulang
-IMG086;9;Cabai keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG087;1;Kerupuk;Kerupuk;Bumbu dan pelengkap;2;bks;Perlu cek ulang
-IMG087;2;Keju;Keju;Bahan pelengkap;3;balang;Perlu cek ulang
-IMG087;3;Cabai keriting;Cabai merah keriting;Bumbu dan rempah;0.75;kg;Perlu cek ulang
-IMG087;4;Wortel;Wortel;Sayuran dan buah;2;kg;Perlu cek ulang
-IMG087;5;Tepung bumbu serbaguna;Tepung bumbu serbaguna;Karbohidrat dan tepung;1;bungkus;Perlu cek ulang
-IMG087;6;Es batu;Es batu;Bahan pendukung operasional;2;kantong;Perlu cek ulang
-IMG087;7;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.25;kg;Perlu cek ulang
-IMG087;8;Cup;Gelas plastik;Kemasan dan perlengkapan;2;pak;Perlu cek ulang
-IMG087;9;Minyak;Minyak goreng;Bahan pelengkap;1;jerigen;Perlu cek ulang
-IMG087;10;Sawi;Sawi hijau;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG088;1;Telur;Telur ayam;Protein hewani;2;piring;Perlu cek ulang
-IMG088;2;Seledri;Seledri;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG088;3;Nutrisari;Nutrisari;Minuman;7;pak;Perlu cek ulang
-IMG088;4;Coklat;Coklat;Minuman;1;pak;Perlu cek ulang
-IMG088;5;Daun bawang;Daun bawang;Sayuran dan buah;2;ikat;Perlu cek ulang
-IMG088;6;Ayam fillet;Ayam fillet;Protein hewani;3.25;kg;Perlu cek ulang
-IMG088;7;Ayam suwir;Ayam suwir;Protein hewani;1.75;kg;Perlu cek ulang
-IMG088;8;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;3;pack;Perlu cek ulang
-IMG088;9;Kulit ayam;Kulit ayam;Protein hewani;2.5;kg;Perlu cek ulang
-IMG089;1;Beras;Beras;Karbohidrat dan tepung;1;karung;Perlu cek ulang
-IMG089;2;Indomie goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2;dus;Perlu cek ulang
-IMG089;3;Es batu;Es batu;Bahan pendukung operasional;3;kantong;Perlu cek ulang
-IMG089;4;Kertas nasi;Kertas nasi;Kemasan dan perlengkapan;2;pak;Perlu cek ulang
-IMG089;5;Petai;Petai;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG089;6;Indomie kuah;Mi instan Indomie kuah;Karbohidrat dan tepung;1;dus;Perlu cek ulang
-IMG089;7;Ayam fillet;Ayam fillet;Protein hewani;3.75;kg;Perlu cek ulang
-IMG089;8;Kol;Kol;Sayuran dan buah;2.75;kg;Perlu cek ulang
-IMG089;9;Sambal matah;Sambal matah;Sambal dan olahan;2;wadah;Perlu cek ulang
-IMG090;1;Jeruk kecil;Jeruk kecil;Sayuran dan buah;1.5;kg;Perlu cek ulang
-IMG090;2;Aqua botol;Air mineral Aqua;Minuman;1;dus;Perlu cek ulang
-IMG090;3;Kerupuk;Kerupuk;Bumbu dan pelengkap;2.75;kg;Perlu cek ulang
-IMG090;4;Saus tiram;Saus tiram;Saus dan bumbu cair;1;kaleng;Perlu cek ulang
-IMG090;5;Petai;Petai;Sayuran dan buah;1;kg;Perlu cek ulang
-IMG090;6;Kol;Kol;Sayuran dan buah;1;buah;Perlu cek ulang
-IMG090;7;Cappuccino sachet;Cappuccino sachet;Minuman;2;pak;Perlu cek ulang
-IMG090;8;Tepung;Tepung;Karbohidrat dan tepung;1.75;kg;Perlu cek ulang
-IMG091;1;Tomat;Tomat;Sayuran dan buah;1.75;kg;Perlu cek ulang
-IMG091;2;Es batu;Es batu;Bahan pendukung operasional;3.75;kg;Perlu cek ulang
-IMG091;3;Selada;Selada;Sayuran dan buah;1;ikat;Perlu cek ulang
-IMG091;4;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;3;botol;Perlu cek ulang
-IMG091;5;Sendok garpu plastik;Sendok garpu plastik;Kemasan dan perlengkapan;1;pak;Perlu cek ulang
-IMG091;6;Sambal matah;Sambal matah;Sambal dan olahan;0.75;kg;Perlu cek ulang
-IMG091;7;Telur asin;Telur asin;Protein hewani;10;butir;Perlu cek ulang
-IMG091;8;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.75;kg;Perlu cek ulang
-IMG091;9;Kopi bubuk;Kopi bubuk;Minuman;1.75;kg;Perlu cek ulang
-IMG091;10;Kol;Kol;Sayuran dan buah;1.5;buah;Perlu cek ulang
-IMG092;1;Saus teriyaki;Saus teriyaki;Saus dan bumbu cair;2;botol;Perlu cek ulang
-IMG092;2;Sambal matah;Sambal matah;Sambal dan olahan;0.75;kg;Perlu cek ulang
-IMG092;3;Kertas bungkus nasi;Kertas nasi;Kemasan dan perlengkapan;3;bungkus;Perlu cek ulang
-IMG092;4;Bawang goreng;Bawang goreng;Bumbu dan pelengkap;0.5;kg;Perlu cek ulang
-IMG092;5;Daun bawang;Daun bawang;Sayuran dan buah;3;ikat;Perlu cek ulang
-IMG092;6;Es batu;Es batu;Bahan pendukung operasional;3;kantong;Perlu cek ulang
-IMG092;7;Tepung terigu;Tepung terigu;Karbohidrat dan tepung;1.5;kg;Perlu cek ulang
-IMG092;8;Jeruk manis;Jeruk manis;Sayuran dan buah;1.25;kg;Perlu cek ulang
-IMG092;9;Cabai merah keriting;Cabai merah keriting;Bumbu dan rempah;0.5;kg;Perlu cek ulang
-IMG075;16;Sachet;;Belum terklasifikasi;;;Perlu cek ulang
-IMG093;1;Ayam Fillet Dada;Ayam fillet;Protein hewani;3.5;kg;Anotasi sebelumnya
-IMG093;2;Bawang Merah Kupas;Bawang merah;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG093;3;Bawang Putih Kating;Bawang putih;Bumbu dan rempah;1;kg;Anotasi sebelumnya
-IMG093;4;Cabai Rawit Merah;Cabai rawit;Bumbu dan rempah;500;gr;Anotasi sebelumnya
-IMG093;5;Daun Bawang;Daun bawang;Sayuran dan buah;3;ikat;Anotasi sebelumnya
-IMG094;1;Daging Sapi Giling;Daging sapi giling;Protein hewani;2;kg;Anotasi sebelumnya
-IMG094;2;Udang Kupas Ukuran Sedang;Udang;Protein hewani;1.5;kg;Anotasi sebelumnya
-IMG094;3;Telur Ayam Negeri;Telur ayam;Protein hewani;2;piring;Anotasi sebelumnya
-IMG094;4;Jeruk Nipis;Jeruk nipis;Sayuran dan buah;500;gr;Anotasi sebelumnya
-IMG095;1;Wortel Brastagi;Wortel;Sayuran dan buah;2;kg;Anotasi sebelumnya
-IMG095;2;Kol Putih;Kol;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG095;3;Kentang Dieng;Kentang;Sayuran dan buah;3;kg;Anotasi sebelumnya
-IMG095;4;Tomat Merah;Tomat;Sayuran dan buah;1;kg;Anotasi sebelumnya
-IMG095;5;Seledri;Seledri;Sayuran dan buah;2;ikat;Anotasi sebelumnya
-IMG096;1;Ayam Utuh Potong 8;Ayam utuh potong;Protein hewani;5;ekor;Anotasi sebelumnya
-IMG096;2;Ati Ampela Bersih;Ati ampela ayam;Protein hewani;10;pasang;Anotasi sebelumnya
-IMG096;3;Ceker Ayam;Ceker ayam;Protein hewani;2;kg;Anotasi sebelumnya
-IMG097;1;Alpukat Mentega;Alpukat;Sayuran dan buah;4;kg;Anotasi sebelumnya
-IMG097;2;Pisang Kepok Kuning;Pisang;Sayuran dan buah;3;sisir;Anotasi sebelumnya
-IMG097;3;Lemon Lokal;Lemon;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG097;4;Daun Pandan;Daun pandan;Bumbu dan rempah;2;ikat;Anotasi sebelumnya
-IMG098;1;Beras Pandan Wangi;Beras;Karbohidrat dan tepung;1;karung(25 kg);Anotasi sebelumnya
-IMG098;2;Minyak Goreng Sawit;Minyak goreng;Bahan pelengkap;2;jerigen(5 ltr);Anotasi sebelumnya
-IMG098;3;Gula Pasir Putih;Gula pasir;Bumbu dan rempah;5;kg;Anotasi sebelumnya
-IMG098;4;Tepung Terigu Segitiga;Tepung terigu;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG098;5;Garam Dapur Halus;Garam;Bumbu dan rempah;4;bungkus;Anotasi sebelumnya
-IMG099;1;Tepung Maizena;Tepung maizena;Karbohidrat dan tepung;2;kotak;Anotasi sebelumnya
-IMG099;2;Tepung Tapioka;Tepung tapioka;Karbohidrat dan tepung;2;kg;Anotasi sebelumnya
-IMG099;3;Mentega Tawar (Unsalted);Margarin/mentega;Bahan pelengkap;3;pack;Anotasi sebelumnya
-IMG099;4;Keju Cheddar Blok;Keju cheddar;Bahan pelengkap;4;dus;Anotasi sebelumnya
-IMG099;5;Ragi Instan;Ragi instan;Bahan pelengkap;1;box;Anotasi sebelumnya
-IMG100;1;Mie Telur Kering;Mi telur;Karbohidrat dan tepung;10;bungkus;Anotasi sebelumnya
-IMG100;2;Bihun Jagung;Bihun;Karbohidrat dan tepung;5;pack;Anotasi sebelumnya
-IMG100;3;Kecap Manis Refill;Kecap manis;Saus dan bumbu cair;3;pouch(550 ml);Anotasi sebelumnya
-IMG100;4;Saus Sambal Botol;Saus sambal;Saus dan bumbu cair;4;botol;Anotasi sebelumnya
-IMG100;5;Saus Tiram;Saus tiram;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG101;1;Minyak Goreng Pouch;Minyak goreng;Bahan pelengkap;6;liter;Anotasi sebelumnya
-IMG101;2;Gula Aren Cetak;Gula aren;Bumbu dan rempah;2.5;kg;Anotasi sebelumnya
-IMG101;3;Santan Instan Cair;Santan;Bahan pelengkap;12;pcs;Anotasi sebelumnya
-IMG101;4;Kaldu Ayam Bubuk;Kaldu ayam bubuk;Bumbu dan pelengkap;2;pack;Anotasi sebelumnya
-IMG101;5;Lada Putih Bubuk;Merica/lada bubuk;Bumbu dan rempah;1;renceng;Anotasi sebelumnya
-IMG102;1;Kacang Tanah Kupas;Kacang tanah;Bumbu dan pelengkap;2;kg;Anotasi sebelumnya
-IMG102;2;Bawang Goreng Siap Pakai;Bawang goreng;Bumbu dan pelengkap;500;gr;Anotasi sebelumnya
-IMG102;3;Kerupuk Udang Mentah;Kerupuk;Bumbu dan pelengkap;3;kg;Anotasi sebelumnya
-IMG102;4;Bihun Beras;Bihun;Karbohidrat dan tepung;4;bungkus;Anotasi sebelumnya
-IMG103;1;Susu UHT Full Cream;Susu UHT full cream;Minuman;1;karton(12 ltr);Anotasi sebelumnya
-IMG103;2;Susu Kental Manis Putih;Susu kental manis;Minuman;6;kaleng;Anotasi sebelumnya
-IMG103;3;Krimer Nabati Bubuk;Krimer;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG103;4;Es Batu Kristal;Es batu;Bahan pendukung operasional;3;ball;Anotasi sebelumnya
-IMG104;1;Biji Kopi House Blend;Biji kopi;Minuman;2;kg;Anotasi sebelumnya
-IMG104;2;Teh Hitam Tubruk;Teh hitam;Minuman;4;pack;Anotasi sebelumnya
-IMG104;3;Bubuk Matcha Murni;Bubuk matcha;Minuman;500;gr;Anotasi sebelumnya
-IMG104;4;Sirup Gula Cair (Simple Syrup);Sirup gula cair;Minuman;2;jerigen;Anotasi sebelumnya
-IMG105;1;Sirup Vanilla;Sirup vanilla;Minuman;2;botol;Anotasi sebelumnya
-IMG105;2;Sirup Caramel;Sirup caramel;Minuman;1;botol;Anotasi sebelumnya
-IMG105;3;Bubuk Cokelat (Cocoa);Bubuk coklat;Minuman;1.5;kg;Anotasi sebelumnya
-IMG105;4;Tapioca Pearl (Boba);Tapioca pearl;Bahan pelengkap;3;pack;Anotasi sebelumnya
-IMG106;1;Air Mineral Galon Isi Ulang;Air mineral galon;Minuman;5;galon;Anotasi sebelumnya
-IMG106;2;Es Batu Kristal;Es batu;Bahan pendukung operasional;4;kantong;Anotasi sebelumnya
-IMG106;3;Cup Plastik 16 oz + Tutup;Gelas plastik;Kemasan dan perlengkapan;2;slop;Anotasi sebelumnya
-IMG106;4;Sedotan Steril Hitam;Sedotan;Kemasan dan perlengkapan;1;pack;Anotasi sebelumnya
-IMG107;1;Susu Evaporasi;Susu evaporasi;Minuman;4;kaleng;Anotasi sebelumnya
-IMG107;2;Keju Mozzarella;Keju mozzarella;Bahan pelengkap;1;kg;Anotasi sebelumnya
-IMG107;3;Sosis Sapi;Sosis sapi;Protein hewani;2;pack;Anotasi sebelumnya
-IMG107;4;Roti Tawar Kupas;Roti tawar;Karbohidrat dan tepung;3;bungkus;Anotasi sebelumnya
-IMG107;5;Selai Cokelat;Selai coklat;Bahan pelengkap;1;toples;Anotasi sebelumnya
-IMG108;1;Sania;Minyak goreng;Bahan pelengkap;4;pouch(2 ltr);Perlu cek
-IMG108;2;Rose Brand;Tepung tapioka;Karbohidrat dan tepung;3;kg;Perlu cek
-IMG108;3;Segitiga Biru;Tepung terigu;Karbohidrat dan tepung;2;kg;Perlu cek
-IMG108;4;Refina;Garam;Bumbu dan rempah;5;bungkus;Perlu cek
-IMG109;1;Filma;Minyak goreng;Bahan pelengkap;2;jerigen(5 ltr);Perlu cek
-IMG109;2;Gulaku Kuning;Gula pasir;Bumbu dan rempah;6;kg;Perlu cek
-IMG109;3;Fortune;Minyak goreng;Bahan pelengkap;3;pouch;Perlu cek
-IMG109;4;Kencana;Minyak goreng;Bahan pelengkap;2;dus;Perlu cek
-IMG110;1;Frisian Flag Full Cream;Susu UHT full cream;Minuman;1;karton;Perlu cek
-IMG110;2;Indomilk Kental Manis;Susu kental manis;Minuman;8;kaleng;Anotasi sebelumnya
-IMG110;3;Rich's Non-Dairy Creamer;Krimer;Bahan pelengkap;2;pack;Anotasi sebelumnya
-IMG110;4;Diamond UHT;Susu UHT;Minuman;6;liter;Anotasi sebelumnya
-IMG111;1;Bango;Kecap manis;Saus dan bumbu cair;4;pouch;Perlu cek
-IMG111;2;ABC Sambal;Saus sambal ABC;Saus dan bumbu cair;5;botol;Anotasi sebelumnya
-IMG111;3;Royco Ayam;Kaldu ayam;Bumbu dan rempah;3;pack;Perlu cek
-IMG111;4;Masako Sapi;Penyedap rasa;Bumbu dan pelengkap;2;renceng;Perlu cek
-IMG112;1;Cakra Kembar;Tepung terigu;Karbohidrat dan tepung;4;kg;Perlu cek
-IMG112;2;Maizenaku;Tepung maizena;Karbohidrat dan tepung;3;kotak;Perlu cek
-IMG112;3;Blue Band;Margarin/mentega;Bahan pelengkap;5;kaleng;Perlu cek
-IMG112;4;Anchor Butter;Margarin/mentega;Bahan pelengkap;2;pack;Perlu cek
-IMG113;1;Torani Vanilla;Sirup vanilla;Minuman;2;botol;Anotasi sebelumnya
-IMG113;2;Marjan Cocopandan;Sirup cocopandan;Minuman;3;botol;Anotasi sebelumnya
-IMG113;3;Bensdorp;Bubuk coklat;Minuman;1;kg;Perlu cek
-IMG113;4;SariWangi;Teh celup;Minuman;6;pack;Perlu cek
-IMG114;1;Indomie Goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2;dus;Anotasi sebelumnya
-IMG114;2;Burung Dara;Mi telur;Karbohidrat dan tepung;10;bungkus;Perlu cek
-IMG114;3;Menjangan;Mi telur;Karbohidrat dan tepung;4;pack;Perlu cek
-IMG114;4;Delmonte Chili Sc;Saus sambal;Saus dan bumbu cair;2;jerigen;Perlu cek
-IMG115;1;Kraft Cheddar;Keju cheddar;Bahan pelengkap;6;dus;Anotasi sebelumnya
-IMG115;2;Anchor Mozzarella;Keju mozzarella;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG115;3;So Good Chicken Nugget;Nugget ayam;Protein hewani;3;pack;Anotasi sebelumnya
-IMG115;4;Kanzler Beef Cocktail;Sosis sapi;Protein hewani;4;pack;Perlu cek
-IMG116;1;Sunpride;Pisang;Sayuran dan buah;4;sisir;Perlu cek
-IMG116;2;Sunkist;Jeruk;Sayuran dan buah;3;kg;Perlu cek
-IMG116;3;Aqua Galon;Air mineral galon;Minuman;6;galon;Anotasi sebelumnya
-IMG116;4;Crystaline;Air mineral;Minuman;4;dus;Perlu cek
-IMG117;1;Tropical;Minyak goreng;Bahan pelengkap;2;pouch;Perlu cek
-IMG117;2;Kapal Api Special;Kopi bubuk;Minuman;5;pack;Perlu cek
-IMG117;3;Nutrijell Coklat;Jeli bubuk;Bahan pelengkap;12;sachet;Perlu cek
-IMG117;4;Saori Saus Tiram;Saus tiram;Saus dan bumbu cair;3;botol;Anotasi sebelumnya
-IMG118;1;Bimoli;Minyak goreng;Bahan pelengkap;3;pouch(2 liter);Perlu cek
-IMG118;2;Bogasari Lencana Merah;Tepung terigu;Karbohidrat dan tepung;5;kg;Perlu cek
-IMG118;3;Gulaku Hijau;Gula pasir;Bumbu dan rempah;4;kg;Perlu cek
-IMG118;4;Refina;Garam;Bumbu dan rempah;6;bungkus;Perlu cek
-IMG119;1;SunCo;Minyak goreng;Bahan pelengkap;2;jerigen(5 ltr);Perlu cek
-IMG119;2;Tepung Sasa;Tepung bumbu serbaguna;Karbohidrat dan tepung;4;pack;Perlu cek
-IMG119;3;Rose Brand Ketan;Tepung ketan;Karbohidrat dan tepung;2;kg;Perlu cek
-IMG119;4;Kapal Api Silver;Kopi bubuk;Minuman;3;pack;Perlu cek
-IMG120;1;Segitiga Biru;Tepung terigu;Karbohidrat dan tepung;6;kg;Perlu cek
-IMG120;2;Fermipan;Ragi instan;Bahan pelengkap;2;box;Perlu cek
-IMG120;3;Royal Palmia;Margarin/mentega;Bahan pelengkap;4;pack;Perlu cek
-IMG120;4;Gula Halus Claris;Gula halus;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG121;1;Fortune;Minyak goreng;Bahan pelengkap;5;pouch;Perlu cek
-IMG121;2;Cakra Kembar Emas;Tepung terigu;Karbohidrat dan tepung;3;kg;Perlu cek
-IMG121;3;Indomie Soto;Mi instan Indomie soto;Karbohidrat dan tepung;1;dus;Anotasi sebelumnya
-IMG121;4;Ajinomoto;Penyedap rasa;Bumbu dan pelengkap;4;pack;Perlu cek
-IMG122;1;Maizenaku;Tepung maizena;Karbohidrat dan tepung;5;kotak;Perlu cek
-IMG122;2;Haan;Wippy cream;Bahan pelengkap;3;pack;Perlu cek
-IMG122;3;Sania Royale;Minyak goreng;Bahan pelengkap;4;kaleng;Perlu cek
-IMG122;4;Koko Crunch;Bubuk coklat;Minuman;2;pack;Perlu cek
-IMG123;1;Topi Koki;Beras;Karbohidrat dan tepung;1;karung(25 kg);Perlu cek
-IMG123;2;Raja Platinum;Beras;Karbohidrat dan tepung;2;karung(10 kg);Perlu cek
-IMG123;3;Kacang Hijau Rose Brand;Kacang hijau;Bumbu dan pelengkap;3;kg;Anotasi sebelumnya
-IMG123;4;Wijen Putih;Wijen;Bumbu dan rempah;500;gr;Anotasi sebelumnya
-IMG124;1;Filma Margarine;Margarin/mentega;Bahan pelengkap;3;dus;Anotasi sebelumnya
-IMG124;2;Sasa Santan Cair;Santan;Bahan pelengkap;10;pcs;Anotasi sebelumnya
-IMG124;3;Bango;Kecap manis;Saus dan bumbu cair;2;botol(600 ml);Perlu cek
-IMG124;4;Masako Ayam;Penyedap rasa;Bumbu dan pelengkap;3;pack;Perlu cek
-IMG125;1;Greenfields Fresh Milk;Susu segar;Minuman;6;l;Anotasi sebelumnya
-IMG125;2;Carnation Evaporated;Susu evaporasi;Minuman;5;kaleng;Anotasi sebelumnya
-IMG125;3;Anchor Butter;Margarin/mentega;Bahan pelengkap;3;pack;Perlu cek
-IMG125;4;Prochiz Gold;Keju cheddar;Bahan pelengkap;4;dus;Perlu cek
-IMG126;1;Monin Hazelnut;Sirup hazelnut;Minuman;2;btl;Anotasi sebelumnya
-IMG126;2;Oatside Barista Blend;Susu oat;Minuman;1;karton;Anotasi sebelumnya
-IMG126;3;Nescafe Classic;Kopi instan;Minuman;2;pouch;Anotasi sebelumnya
-IMG126;4;FiberCreme;Krimer;Bahan pelengkap;3;kg;Perlu cek
-IMG127;1;Marjan Melon;Sirup melon;Minuman;4;btl;Anotasi sebelumnya
-IMG127;2;ABC Squash Orange;Sirup jeruk;Minuman;3;btl;Anotasi sebelumnya
-IMG127;3;Nutrijell Lychee;Jeli bubuk;Bahan pelengkap;10;sachet;Perlu cek
-IMG127;4;Teh Botol Sosro;Teh botol;Minuman;2;dus;Anotasi sebelumnya
-IMG128;1;Indomilk UHT Coklat;Susu UHT coklat;Minuman;1;karton;Anotasi sebelumnya
-IMG128;2;Frisian Flag Kental Manis;Susu kental manis;Minuman;6;kaleng;Anotasi sebelumnya
-IMG128;3;Rich's Whip Topping;Whipping cream;Bahan pelengkap;2;pack;Anotasi sebelumnya
-IMG128;4;Milo Activ-Go;Milo;Minuman;1.5;kg;Anotasi sebelumnya
-IMG129;1;Kraft Singles;Keju slice;Bahan pelengkap;5;pack;Anotasi sebelumnya
-IMG129;2;Yummy Mozzarella;Keju mozzarella;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG129;3;Elle & Vire Cream Cheese;Cream cheese;Bahan pelengkap;1;kg;Anotasi sebelumnya
-IMG129;4;Meiji;Susu segar;Minuman;3;dus;Perlu cek
-IMG130;1;Sosro Celup;Teh celup;Minuman;8;pack;Anotasi sebelumnya
-IMG130;2;Tong Tji Melati;Teh melati;Minuman;4;pack;Perlu cek
-IMG130;3;Chocolatos Drink;Minuman serbuk;Minuman;3;pack;Perlu cek
-IMG130;4;Pop Ice;Minuman serbuk;Minuman;2;renceng;Perlu cek
-IMG131;1;Torani Caramel;Sirup caramel;Minuman;1;botol;Anotasi sebelumnya
-IMG131;2;Le Minerale Galon;Air mineral galon;Minuman;4;galon;Anotasi sebelumnya
-IMG131;3;Cleo;Air mineral;Minuman;3;dus(240 ml);Perlu cek
-IMG131;4;Inaco Nata De Coco;Nata de coco;Bahan pelengkap;2;jerigen;Anotasi sebelumnya
-IMG132;1;Good Day Cappuccino;Cappuccino sachet;Minuman;4;renceng;Anotasi sebelumnya
-IMG132;2;Van Houten Cocoa;Bubuk coklat;Minuman;1;kg;Anotasi sebelumnya
-IMG132;3;Delfi;Bubuk coklat;Minuman;2;kg;Perlu cek
-IMG132;4;Ovaltine;Bubuk coklat;Minuman;3;toples;Perlu cek
-IMG133;1;Diamond Full Cream;Susu UHT full cream;Minuman;8;liter;Perlu cek
-IMG133;2;Sunpride;Pisang;Sayuran dan buah;3;sisir;Perlu cek
-IMG133;3;MyJelly;Jeli bubuk;Bahan pelengkap;6;sachet;Perlu cek
-IMG134;1;Indofood Sambal Extra Pedas;Saus sambal;Saus dan bumbu cair;4;botol;Anotasi sebelumnya
-IMG134;2;Kewpie;Mayones;Saus dan bumbu cair;2;botol;Perlu cek
-IMG134;3;Kikkoman Soy Sauce;Kecap asin;Saus dan bumbu cair;1;botol;Perlu cek
-IMG134;4;Royco Sapi;Kaldu sapi bubuk;Bumbu dan pelengkap;3;pack;Perlu cek
-IMG135;1;Fiesta Chicken Nugget;Nugget ayam;Protein hewani;3;pack;Anotasi sebelumnya
-IMG135;2;Belfoods Sosis Ayam;Sosis ayam;Protein hewani;4;pack;Anotasi sebelumnya
-IMG135;3;Champ Bakso Sapi;Bakso;Protein hewani;2;pack;Anotasi sebelumnya
-IMG135;4;Bernardi;Sosis sapi;Protein hewani;2;pack;Perlu cek
-IMG136;1;Lee Kum Kee Oyster Sauce;Saus tiram;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG136;2;ABC Kecap Asin;Kecap asin;Saus dan bumbu cair;3;botol;Anotasi sebelumnya
-IMG136;3;Sasa Tepung Bumbu;Tepung bumbu serbaguna;Karbohidrat dan tepung;5;pack;Anotasi sebelumnya
-IMG136;4;Lada Cap Kapal;Merica/lada bubuk;Bumbu dan rempah;2;renceng;Anotasi sebelumnya
-IMG137;1;Bimoli;Minyak goreng;Bahan pelengkap;2;jerigen;Perlu cek
-IMG137;2;Sedaap Goreng;Mi instan Mie Sedaap goreng;Karbohidrat dan tepung;1;dus;Perlu cek
-IMG137;3;Kecap Bango;Kecap manis;Saus dan bumbu cair;3;;Perlu cek
-IMG137;4;Sajiku;Tepung bumbu serbaguna;Karbohidrat dan tepung;6;;Perlu cek
-IMG138;1;Palmvita;Margarin/mentega;Bahan pelengkap;2;;Perlu cek
-IMG138;2;Tulip Dark Compound;Coklat compound;Bahan pelengkap;3;kg;Anotasi sebelumnya
-IMG138;3;Haan;Wippy cream;Bahan pelengkap;2;;Perlu cek
-IMG138;4;Anchor;Margarin/mentega;Bahan pelengkap;4;;Perlu cek
-IMG139;1;Delmonte Tomato;Saus tomat;Saus dan bumbu cair;3;;Perlu cek
-IMG139;2;McLewis;Saus sambal;Saus dan bumbu cair;2;;Perlu cek
-IMG139;3;Mayonnaise;Mayones;Saus dan bumbu cair;2;;Perlu cek
-IMG139;4;Saori Saus Tiram;Saus tiram;Saus dan bumbu cair;4;;Perlu cek
-IMG140;1;Nugget;Nugget ayam;Protein hewani;3;;Perlu cek
-IMG140;2;Rose Brand;Tepung tapioka;Karbohidrat dan tepung;5;kg;Perlu cek
-IMG140;3;Filma;Minyak goreng;Bahan pelengkap;3;;Perlu cek
-IMG140;4;Gula Pasir;Gula pasir;Bumbu dan rempah;3;kg;Anotasi sebelumnya
-IMG141;1;Tepung Kentucky;Tepung bumbu serbaguna;Karbohidrat dan tepung;4;;Perlu cek
-IMG141;2;MamaSuka;Mayones;Saus dan bumbu cair;2;;Perlu cek
-IMG141;3;Bango;Kecap manis;Saus dan bumbu cair;2;;Perlu cek
-IMG141;4;Royco Ayam;Kaldu ayam;Bumbu dan rempah;2;;Perlu cek
-IMG142;1;Tropical;Minyak goreng;Bahan pelengkap;4;;Perlu cek
-IMG142;2;Segitiga Biru;Tepung terigu;Karbohidrat dan tepung;2;kg;Perlu cek
-IMG142;3;Frisian Flag;Susu kental manis;Minuman;4;kaleng;Perlu cek
-IMG142;4;Kraft Cheddar;Keju cheddar;Bahan pelengkap;3;;Perlu cek
-IMG143;1;Minyak Goreng Bimoli;Minyak goreng;Bahan pelengkap;3;;Perlu cek
-IMG143;2;Terigu Segitiga Biru;Tepung terigu;Karbohidrat dan tepung;5;kg;Anotasi sebelumnya
-IMG143;3;Gula Pasir;Gula pasir;Bumbu dan rempah;4;kg;Anotasi sebelumnya
-IMG143;4;Garam Halus;Garam;Bumbu dan rempah;5;;Perlu cek
-IMG144;1;Beras;Beras;Karbohidrat dan tepung;1;karung;Anotasi sebelumnya
-IMG144;2;Minyak SunCo;Minyak goreng;Bahan pelengkap;2;jerigen;Anotasi sebelumnya
-IMG144;3;Kecap Bango;Kecap manis;Saus dan bumbu cair;3;;Perlu cek
-IMG144;4;Kaldu Ayam Royco;Kaldu ayam;Bumbu dan rempah;2;pack;Anotasi sebelumnya
-IMG145;1;Tepung Tapioka;Tepung tapioka;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG145;2;Tepung Maizena;Tepung maizena;Karbohidrat dan tepung;4;kotak;Anotasi sebelumnya
-IMG145;3;Saus Sambal;Saus sambal;Saus dan bumbu cair;5;botol;Anotasi sebelumnya
-IMG145;4;Masako Sapi;Penyedap rasa;Bumbu dan pelengkap;3;renceng;Perlu cek
-IMG146;1;Minyak Goreng Sania;Minyak goreng;Bahan pelengkap;4;ltr;Anotasi sebelumnya
-IMG146;2;Tepung Terigu;Tepung terigu;Karbohidrat dan tepung;4;kg;Anotasi sebelumnya
-IMG146;3;Santan Cair;Santan;Bahan pelengkap;12;pcs;Anotasi sebelumnya
-IMG146;4;Saus Tiram;Saus tiram;Saus dan bumbu cair;3;botol;Anotasi sebelumnya
-IMG147;1;Beras;Beras;Karbohidrat dan tepung;2;karung;Anotasi sebelumnya
-IMG147;2;Gula Aren;Gula aren;Bumbu dan rempah;3;kg;Anotasi sebelumnya
-IMG147;3;Lada Putih Bubuk;Merica/lada bubuk;Bumbu dan rempah;2;renceng;Anotasi sebelumnya
-IMG148;1;Minyak Goreng;Minyak goreng;Bahan pelengkap;3;pouch;Anotasi sebelumnya
-IMG148;2;Gula Pasir;Gula pasir;Bumbu dan rempah;5;kg;Anotasi sebelumnya
-IMG148;3;Indomie Goreng;Mi instan Indomie goreng;Karbohidrat dan tepung;2;dus;Anotasi sebelumnya
-IMG148;4;Kecap Manis;Kecap manis;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG149;1;Blue Band;Margarin/mentega;Bahan pelengkap;4;kaleng;Perlu cek
-IMG149;2;Terigu;Tepung terigu;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG149;3;Bawang Goreng;Bawang goreng;Bumbu dan pelengkap;500;gr;Anotasi sebelumnya
-IMG149;4;Saus Tomat;Saus tomat;Saus dan bumbu cair;3;botol;Anotasi sebelumnya
-IMG150;1;Minyak Goreng Filma;Minyak goreng;Bahan pelengkap;2;jerigen;Anotasi sebelumnya
-IMG150;2;Bihun Jagung;Bihun;Karbohidrat dan tepung;6;pack;Anotasi sebelumnya
-IMG150;3;Mayonnaise Maestro;Mayones;Saus dan bumbu cair;2;pouch;Anotasi sebelumnya
-IMG150;4;Kaldu Jamur;Kaldu jamur;Bumbu dan pelengkap;2;pack;Anotasi sebelumnya
-IMG151;1;Beras Pandan Wangi;Beras;Karbohidrat dan tepung;1;karung;Anotasi sebelumnya
-IMG151;2;Gula Halus Claris;Gula halus;Bumbu dan rempah;2;kg;Anotasi sebelumnya
-IMG151;3;Tepung Ketan Rose Brand;Tepung ketan;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG151;4;Ragi Instan Fermipan;Ragi instan;Bahan pelengkap;2;box;Anotasi sebelumnya
-IMG152;1;Saus Sambal Indofood;Saus sambal;Saus dan bumbu cair;4;btl;Anotasi sebelumnya
-IMG152;2;Mayonnaise Kewpie;Mayones;Saus dan bumbu cair;2;btl;Anotasi sebelumnya
-IMG152;3;Kecap Manis Sedaap;Kecap manis;Saus dan bumbu cair;3;pouch;Anotasi sebelumnya
-IMG152;4;Tepung Bumbu Kobe;Tepung bumbu serbaguna;Karbohidrat dan tepung;5;pack;Anotasi sebelumnya
-IMG153;1;Minyak Goreng Tropical;Minyak goreng;Bahan pelengkap;5;pouch;Anotasi sebelumnya
-IMG153;2;Gula Pasir Gulaku Kuning;Gula pasir;Bumbu dan rempah;6;kg;Anotasi sebelumnya
-IMG153;3;Mie Telur Burung Dara;Mi telur;Karbohidrat dan tepung;8;bks;Anotasi sebelumnya
-IMG153;4;Garam Dapur;Garam;Bumbu dan rempah;4;bks;Anotasi sebelumnya
-IMG154;1;Tepung Terigu;Tepung terigu;Karbohidrat dan tepung;8;kg;Anotasi sebelumnya
-IMG154;2;Margarin Palmia;Margarin/mentega;Bahan pelengkap;3;pack;Anotasi sebelumnya
-IMG154;3;Saus Tiram;Saus tiram;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG154;4;Kecap Asin;Kecap asin;Saus dan bumbu cair;1;botol;Anotasi sebelumnya
-IMG155;1;Bimoli;Minyak goreng;Bahan pelengkap;2;jerigen;Perlu cek
-IMG155;2;Kacang Tanah Kupas;Kacang tanah;Bumbu dan pelengkap;2.5;kg;Anotasi sebelumnya
-IMG155;3;Santan Instan;Santan;Bahan pelengkap;10;pcs;Anotasi sebelumnya
-IMG155;4;Bumbu Racik;Penyedap rasa;Bumbu dan pelengkap;3;renceng;Perlu cek
-IMG156;1;Gula Pasir Putih;Gula pasir;Bumbu dan rempah;4;kg;Anotasi sebelumnya
-IMG156;2;Tepung Tapioka;Tepung tapioka;Karbohidrat dan tepung;2;kg;Anotasi sebelumnya
-IMG156;3;Kerupuk Udang Mentah;Kerupuk;Bumbu dan pelengkap;3;kg;Anotasi sebelumnya
-IMG156;4;Minyak Goreng SunCo;Minyak goreng;Bahan pelengkap;3;pouch;Anotasi sebelumnya
-IMG157;1;Beras Putih;Beras;Karbohidrat dan tepung;25;kg;Anotasi sebelumnya
-IMG157;2;Minyak Goreng Sania;Minyak goreng;Bahan pelengkap;3;dus;Anotasi sebelumnya
-IMG157;3;Kecap Manis Bango;Kecap manis;Saus dan bumbu cair;4;botol;Anotasi sebelumnya
-IMG157;4;Saus Sambal McLewis;Saus sambal;Saus dan bumbu cair;2;jerigen;Anotasi sebelumnya
-IMG158;1;Susu UHT Full Cream Greenfields;Susu UHT full cream;Minuman;6;liter;Anotasi sebelumnya
-IMG158;2;Susu Kental Manis Indomilk;Susu kental manis;Minuman;8;kaleng;Anotasi sebelumnya
-IMG158;3;Krimer Nabati FiberCreme;Krimer;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG158;4;Sirup Vanilla Monin;Sirup vanilla;Minuman;2;botol;Anotasi sebelumnya
-IMG159;1;Susu Oat Oatside Barista Blend;Susu oat;Minuman;1;karton;Anotasi sebelumnya
-IMG159;2;Kopi Instan Nescafe Classic;Kopi instan;Minuman;2;pouch;Anotasi sebelumnya
-IMG159;3;Sirup Caramel Torani;Sirup caramel;Minuman;1;botol;Anotasi sebelumnya
-IMG159;4;Bubuk Cokelat Van Houten;Bubuk coklat;Minuman;1;kg;Anotasi sebelumnya
-IMG160;1;Keju Cheddar Kraft;Keju cheddar;Bahan pelengkap;5;dus;Anotasi sebelumnya
-IMG160;2;Keju Mozzarella Anchor;Keju mozzarella;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG160;3;Mentega Tawar Anchor;Margarin/mentega;Bahan pelengkap;3;pack;Anotasi sebelumnya
-IMG160;4;Susu Evaporasi Carnation;Susu evaporasi;Minuman;4;kaleng;Anotasi sebelumnya
-IMG161;1;Sirup Cocopandan Marjan;Sirup cocopandan;Minuman;4;botol;Anotasi sebelumnya
-IMG161;2;Jeli Bubuk Nutrijell;Jeli bubuk;Bahan pelengkap;12;sachet;Anotasi sebelumnya
-IMG161;3;Nata De Coco Inaco;Nata de coco;Bahan pelengkap;2;jerigen;Anotasi sebelumnya
-IMG161;4;Air Mineral Galon Aqua;Air mineral galon;Minuman;5;galon;Anotasi sebelumnya
-IMG162;1;Susu UHT Coklat Indomilk;Susu UHT coklat;Minuman;1;karton;Anotasi sebelumnya
-IMG162;2;Susu Kental Manis Frisian Flag;Susu kental manis;Minuman;6;kaleng;Anotasi sebelumnya
-IMG162;3;Whipping Cream Rich's;Whipping cream;Bahan pelengkap;2;pack;Anotasi sebelumnya
-IMG162;4;Bubuk Cokelat Delfi;Bubuk coklat;Minuman;1.5;kg;Anotasi sebelumnya
-IMG163;1;Cream Cheese Elle & Vire;Cream cheese;Bahan pelengkap;1;kg;Anotasi sebelumnya
-IMG163;2;Cokelat Compound Tulip;Coklat compound;Bahan pelengkap;3;kg;Anotasi sebelumnya
-IMG163;3;Margarin Palmvita;Margarin/mentega;Bahan pelengkap;2;kaleng;Anotasi sebelumnya
-IMG163;4;Keju Cheddar Prochiz;Keju cheddar;Bahan pelengkap;4;dus;Anotasi sebelumnya
-IMG164;1;Teh Celup Sosro;Teh celup;Minuman;8;pack;Anotasi sebelumnya
-IMG164;2;Teh Melati Tong Tji;Teh melati;Minuman;4;pack;Anotasi sebelumnya
-IMG164;3;Minuman Serbuk Chocolatos;Minuman serbuk;Minuman;3;pack;Anotasi sebelumnya
-IMG164;4;Susu Bubuk Milo;Milo;Minuman;2;kg;Anotasi sebelumnya
-IMG165;1;Air Mineral Galon Le Minerale;Air mineral galon;Minuman;4;galon;Anotasi sebelumnya
-IMG165;2;Air Kemasan Dus Cleo;Air mineral;Minuman;3;dus;Anotasi sebelumnya
-IMG165;3;Sirup Jeruk ABC Squash;Sirup jeruk;Minuman;3;botol;Anotasi sebelumnya
-IMG165;4;Es Batu Kristal;Es batu;Bahan pendukung operasional;3;ball;Anotasi sebelumnya
-IMG166;1;Susu UHT Full Cream;Susu UHT full cream;Minuman;8;ltr;Anotasi sebelumnya
-IMG166;2;Susu Kental Manis;Susu kental manis;Minuman;4;klg;Anotasi sebelumnya
-IMG166;3;Jeli Bubuk MyJelly;Jeli bubuk;Bahan pelengkap;6;sachet;Anotasi sebelumnya
-IMG166;4;Bubuk Coklat;Bubuk coklat;Minuman;500;gr;Anotasi sebelumnya
-IMG167;1;Kopi Bubuk;Kopi bubuk;Minuman;4;pack;Anotasi sebelumnya
-IMG167;2;Kopi Good Day;Cappuccino sachet;Minuman;3;renceng;Perlu cek
-IMG167;3;Krimer Bubuk;Krimer;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG167;4;Sirup Gula Cair;Sirup gula cair;Minuman;2;jerigen;Anotasi sebelumnya
-IMG168;1;Keju Slice;Keju slice;Bahan pelengkap;5;pack;Anotasi sebelumnya
-IMG168;2;Keju Mozzarella;Keju mozzarella;Bahan pelengkap;1.5;kg;Anotasi sebelumnya
-IMG168;3;Mentega;Margarin/mentega;Bahan pelengkap;3;kaleng;Anotasi sebelumnya
-IMG168;4;Susu Evaporasi;Susu evaporasi;Minuman;3;kaleng;Anotasi sebelumnya
-IMG169;1;Bubuk Cokelat Ovaltine;Bubuk coklat;Minuman;2;toples;Anotasi sebelumnya
-IMG169;2;Sirup Marjan;Sirup;Minuman;2;botol;Anotasi sebelumnya
-IMG169;3;Susu UHT;Susu UHT;Minuman;6;liter;Anotasi sebelumnya
-IMG169;4;BubuknKopi;Kopi bubuk;Minuman;2;pack;Perlu cek
-IMG170;1;Teh Hitam SariWangi;Teh celup;Minuman;6;pack;Anotasi sebelumnya
-IMG170;2;Biji Kopi House Blend;Biji kopi;Minuman;2;kg;Anotasi sebelumnya
-IMG170;3;Susu Kental Manis;Susu kental manis;Minuman;5;kaleng;Anotasi sebelumnya
-IMG170;4;Es Batu Kristal;Es batu;Bahan pendukung operasional;4;kantong;Anotasi sebelumnya
-IMG171;1;Teh Botol Sosro;Teh botol;Minuman;2;dus;Anotasi sebelumnya
-IMG171;2;Sirup Marjan;Sirup;Minuman;3;botol;Anotasi sebelumnya
-IMG171;3;Nata De Coco;Nata de coco;Bahan pelengkap;1;jerigen;Anotasi sebelumnya
-IMG171;4;Gula Pasir;Gula pasir;Bumbu dan rempah;3;kg;Anotasi sebelumnya
-IMG172;1;Mentega Tawar Anchor;Margarin/mentega;Bahan pelengkap;2;pack;Anotasi sebelumnya
-IMG172;2;Keju Cheddar Kraft;Keju cheddar;Bahan pelengkap;3;dus;Anotasi sebelumnya
-IMG172;3;Susu UHT Greenfields;Susu UHT;Minuman;4;liter;Anotasi sebelumnya
-IMG172;4;Tepung Terigu;Tepung terigu;Karbohidrat dan tepung;2;kg;Anotasi sebelumnya
-IMG173;1;Susu Oat Oatside;Susu oat;Minuman;6;liter;Anotasi sebelumnya
-IMG173;2;Sirup Caramel;Sirup caramel;Minuman;2;botol;Anotasi sebelumnya
-IMG173;3;Kopi Bubuk;Kopi bubuk;Minuman;1.5;kg;Anotasi sebelumnya
-IMG173;4;Krimer Nabati;Krimer;Bahan pelengkap;1;kg;Anotasi sebelumnya
-IMG174;1;Susu Kental Manis Indomilk;Susu kental manis;Minuman;4;kaleng;Anotasi sebelumnya
-IMG174;2;Teh Celup;Teh celup;Minuman;5;pack;Anotasi sebelumnya
-IMG174;3;Gula Pasir Gulaku;Gula pasir;Bumbu dan rempah;2;kg;Anotasi sebelumnya
-IMG174;4;Air Galon;Air mineral galon;Minuman;3;galon;Anotasi sebelumnya
-IMG175;1;Nugget Ayam Fiesta;Nugget ayam;Protein hewani;3;pack;Anotasi sebelumnya
-IMG175;2;Sosis Ayam Belfoods;Sosis ayam;Protein hewani;4;pack;Anotasi sebelumnya
-IMG175;3;Bakso Sapi Champ;Bakso;Protein hewani;2;pack;Anotasi sebelumnya
-IMG175;4;Sosis Sapi Bernardi;Sosis sapi;Protein hewani;2;pack;Anotasi sebelumnya
-IMG176;1;Nugget Ayam So Good;Nugget ayam;Protein hewani;4;pack;Anotasi sebelumnya
-IMG176;2;Sosis Sapi Kanzler;Sosis sapi;Protein hewani;3;pack;Anotasi sebelumnya
-IMG176;3;Minyak Goreng Sania;Minyak goreng;Bahan pelengkap;2;pouch;Anotasi sebelumnya
-IMG176;4;Saus Sambal ABC;Saus sambal ABC;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG177;1;Ayam Fillet Dada;Ayam fillet;Protein hewani;3;kg;Anotasi sebelumnya
-IMG177;2;Bawang Merah Kupas;Bawang merah;Bumbu dan rempah;1.5;kg;Anotasi sebelumnya
-IMG177;3;Cabai Rawit Merah;Cabai rawit;Bumbu dan rempah;500;gr;Anotasi sebelumnya
-IMG177;4;Daun Bawang;Daun bawang;Sayuran dan buah;3;ikat;Anotasi sebelumnya
-IMG178;1;Daging Sapi Giling;Daging sapi giling;Protein hewani;2;kg;Anotasi sebelumnya
-IMG178;2;Telur Ayam Negeri;Telur ayam;Protein hewani;2;piring;Anotasi sebelumnya
-IMG178;3;Bawang Putih Kating;Bawang putih;Bumbu dan rempah;1;kg;Anotasi sebelumnya
-IMG178;4;Jeruk Nipis;Jeruk nipis;Sayuran dan buah;500;gr;Anotasi sebelumnya
-IMG179;1;Pisang Sunpride;Pisang;Sayuran dan buah;4;sisir;Anotasi sebelumnya
-IMG179;2;Jeruk Sunkist;Jeruk;Sayuran dan buah;3;kg;Perlu cek
-IMG179;3;Alpukat Mentega;Alpukat;Sayuran dan buah;2.5;kg;Anotasi sebelumnya
-IMG179;4;Daun Pandan;Daun pandan;Bumbu dan rempah;2;ikat;Anotasi sebelumnya
-IMG180;1;Wortel Brastagi;Wortel;Sayuran dan buah;2;kg;Anotasi sebelumnya
-IMG180;2;Kentang Dieng;Kentang;Sayuran dan buah;3;kg;Anotasi sebelumnya
-IMG180;3;Tomat Merah;Tomat;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG180;4;Seledri;Seledri;Sayuran dan buah;2;ikat;Anotasi sebelumnya
-IMG181;1;Ayam Utuh Potong 8;Ayam utuh potong;Protein hewani;5;ekor;Anotasi sebelumnya
-IMG181;2;Ati Ampela Ayam;Ati ampela ayam;Protein hewani;10;pasang;Anotasi sebelumnya
-IMG181;3;Ceker Ayam;Ceker ayam;Protein hewani;2;kg;Anotasi sebelumnya
-IMG181;4;Tepung Bumbu Sasa;Tepung bumbu serbaguna;Karbohidrat dan tepung;3;pack;Anotasi sebelumnya
-IMG182;1;Minyak Goreng Bimoli;Minyak goreng;Bahan pelengkap;3;pouch;Anotasi sebelumnya
-IMG182;2;Nugget Ayam Fiesta;Nugget ayam;Protein hewani;2;pack;Anotasi sebelumnya
-IMG182;3;Bawang Merah;Bawang merah;Bumbu dan rempah;1;kg;Anotasi sebelumnya
-IMG182;4;Kecap Manis Bango;Kecap manis;Saus dan bumbu cair;2;pouch;Anotasi sebelumnya
-IMG183;1;Beras Topi Koki;Beras;Karbohidrat dan tepung;1;karung;Anotasi sebelumnya
-IMG183;2;Sosis Ayam Belfoods;Sosis ayam;Protein hewani;3;pack;Anotasi sebelumnya
-IMG183;3;Kol Putih;Kol;Sayuran dan buah;1.5;kg;Anotasi sebelumnya
-IMG183;4;Saus Tiram Saori;Saus tiram;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG184;1;Gula Pasir Gulaku;Gula pasir;Bumbu dan rempah;3;kg;Anotasi sebelumnya
-IMG184;2;Telur Ayam Negeri;Telur ayam;Protein hewani;1;piring;Anotasi sebelumnya
-IMG184;3;Cabai Merah Keriting;Cabai merah keriting;Bumbu dan rempah;1;kg;Anotasi sebelumnya
-IMG184;4;Minyak Goreng Filma;Minyak goreng;Bahan pelengkap;2;pouch;Anotasi sebelumnya
-IMG185;1;Keju Mozzarella Anchor;Keju mozzarella;Bahan pelengkap;2;kg;Anotasi sebelumnya
-IMG185;2;Ayam Fillet Dada;Ayam fillet;Protein hewani;4;kg;Anotasi sebelumnya
-IMG185;3;Mayonnaise Kewpie;Mayones;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG185;4;Tepung Terigu Segitiga Biru;Tepung terigu;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG186;1;Mentega Blue Band;Margarin/mentega;Bahan pelengkap;2;kaleng;Anotasi sebelumnya
-IMG186;2;Bakso Sapi Champ;Bakso;Protein hewani;2;pack;Anotasi sebelumnya
-IMG186;3;Bawang Putih;Bawang putih;Bumbu dan rempah;1;kg;Anotasi sebelumnya
-IMG186;4;Royco Kaldu Ayam;Kaldu ayam;Bumbu dan rempah;2;pack;Anotasi sebelumnya
-IMG187;1;Minyak Grg SunCo;Minyak goreng;Bahan pelengkap;2;jerigen;Anotasi sebelumnya
-IMG187;2;Pisang Sunpride;Pisang;Sayuran dan buah;3;sisir;Anotasi sebelumnya
-IMG187;3;Susu UHT Greenfields;Susu UHT;Minuman;4;lt;Anotasi sebelumnya
-IMG187;4;Gula Pasir;Gula pasir;Bumbu dan rempah;2;kg;Anotasi sebelumnya
-IMG188;1;Sosis Sapi Kanzler;Sosis sapi;Protein hewani;2;pack;Anotasi sebelumnya
-IMG188;2;Terigu Cakra Kembar;Tepung terigu;Karbohidrat dan tepung;3;kg;Anotasi sebelumnya
-IMG188;3;Kecap Manis Bango;Kecap manis;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG188;4;Garam Refina;Garam;Bumbu dan rempah;3;bungkus;Anotasi sebelumnya
-IMG189;1;Daging Sapi Giling;Daging sapi giling;Protein hewani;1.5;kg;Anotasi sebelumnya
-IMG189;2;Beras Pandan Wangi;Beras;Karbohidrat dan tepung;10;kg;Anotasi sebelumnya
-IMG189;3;Saus Sambal ABC;Saus sambal ABC;Saus dan bumbu cair;3;botol;Anotasi sebelumnya
-IMG189;4;Daun Bawang;Daun bawang;Sayuran dan buah;3;ikat;Anotasi sebelumnya
-IMG190;1;Susu Kental Manis;Susu kental manis;Minuman;5;kaleng;Anotasi sebelumnya
-IMG190;2;Nugget Ayam;Nugget ayam;Protein hewani;2;pack;Anotasi sebelumnya
-IMG190;3;Minyak Goreng Sania;Minyak goreng;Bahan pelengkap;3;pouch;Anotasi sebelumnya
-IMG190;4;Teh Celup Sosro;Teh celup;Minuman;4;pack;Anotasi sebelumnya
-IMG191;1;Tepung Tapioka Rose Brand;Tepung tapioka;Karbohidrat dan tepung;2;kg;Anotasi sebelumnya
-IMG191;2;Telur Ayam;Telur ayam;Protein hewani;2;piring;Anotasi sebelumnya
-IMG191;3;Margarin Royal Palmia;Margarin/mentega;Bahan pelengkap;2;pack;Anotasi sebelumnya
-IMG191;4;Saus Tomat Delmonte;Saus tomat;Saus dan bumbu cair;2;botol;Anotasi sebelumnya
-IMG192;1;Minyak Goreng Bimoli;Minyak goreng;Bahan pelengkap;4;pouch;Anotasi sebelumnya
-IMG192;2;Keju Cheddar Kraft;Keju cheddar;Bahan pelengkap;2;dus;Anotasi sebelumnya
-IMG192;3;Ayam Fillet Dada;Ayam fillet;Protein hewani;2.5;kg;Anotasi sebelumnya
-IMG192;4;Gula Pasir Gulaku;Gula pasir;Bumbu dan rempah;3;kg;Anotasi sebelumnya
+﻿image_id,baris,nama_di_nota,nama_standar,kategori,qty,satuan,status_label
+IMG001,1,Dada ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG001,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG001,3,Minyak goreng,Minyak goreng,Bahan pelengkap,4.0,liter,Anotasi sebelumnya
+IMG001,4,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG001,5,Cabe rawit,Cabai rawit,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG001,6,Telor ayam,Telur ayam,Protein hewani,2.0,tray,Anotasi sebelumnya
+IMG001,7,Soos sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3.0,botol,Anotasi sebelumnya
+IMG001,8,Mayonaise,Mayones,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG001,9,Kol,Kol,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG001,10,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG001,11,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG002,1,Filet ayam,Ayam fillet,Protein hewani,3.0,kg,Anotasi sebelumnya
+IMG002,2,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG002,3,Bawang putih,Bawang putih,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG002,4,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG002,5,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG002,6,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG002,7,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG003,1,Ayam fillet,Ayam fillet,Protein hewani,9.0,kg,Anotasi sebelumnya
+IMG003,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG003,3,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG003,4,Tepung bumbu serbaguna,Tepung bumbu serbaguna,Karbohidrat dan tepung,1.0,kg,Anotasi sebelumnya
+IMG003,5,Kol,Kol,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG003,6,Daun bawang,Daun bawang,Sayuran dan buah,8.0,ikat,Anotasi sebelumnya
+IMG003,7,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,500.0,gram,Anotasi sebelumnya
+IMG003,8,Es batu,Es batu,Minuman,1.0,kantong,Anotasi sebelumnya
+IMG004,1,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG004,2,Sawi hijau,Sawi hijau,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG004,3,Wortel,Wortel,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG004,4,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG004,5,Bawang putih,Bawang putih,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG004,6,Garam,Garam,Bumbu dan rempah,1.0,pak,Anotasi sebelumnya
+IMG004,7,Kaldu ayam bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG004,8,Sedotan,Sedotan,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG005,1,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG005,2,Minyak goreng,Minyak goreng,Bahan pelengkap,4.0,liter,Anotasi sebelumnya
+IMG005,3,Tepung roti,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG005,4,Ayam suwir,Ayam suwir,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG005,5,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG005,6,Cabe rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG005,7,Saus tiram,Saus tiram,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG005,8,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG008,1,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG008,2,Cabe merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG008,3,Bawang bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG008,4,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG008,5,Kecap manis,Kecap manis,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG008,6,Tepung maizena,Tepung maizena,Karbohidrat dan tepung,1.0,kg,Anotasi sebelumnya
+IMG008,7,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG010,1,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG010,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG010,3,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG010,4,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG010,5,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG010,6,Saus lada hitam,Saus lada hitam,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG010,7,Kecap asin,Kecap asin,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG010,8,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG011,1,Ikan teri,Ikan teri,Protein hewani,0.5,kg,Anotasi sebelumnya
+IMG011,2,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG011,3,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG011,4,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,250.0,gram,Anotasi sebelumnya
+IMG011,5,Terasi belacan,Terasi belacan,Bumbu dan rempah,1.0,bungkus,Anotasi sebelumnya
+IMG011,6,Gula,Gula pasir,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG011,7,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.0,kg,Anotasi sebelumnya
+IMG011,8,Emping,Emping,Bumbu dan pelengkap,1.0,kg,Anotasi sebelumnya
+IMG012,1,Ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG012,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG012,3,Kol,Kol,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG012,4,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG012,5,Selada,Selada,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG012,6,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG012,7,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3.0,botol,Anotasi sebelumnya
+IMG012,8,Es batu,Es batu,Minuman,5.0,kantong,Anotasi sebelumnya
+IMG013,1,Mi Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2.0,dus,Anotasi sebelumnya
+IMG013,2,Mi Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG013,3,Bakso,Bakso,Protein hewani,1.0,kg,Anotasi sebelumnya
+IMG013,4,Sosis ayam,Sosis ayam,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG013,5,Nugget ayam,Nugget ayam,Protein hewani,1.0,pak,Anotasi sebelumnya
+IMG013,6,Margarin,Margarin/mentega,Bahan pelengkap,2.0,pcs,Anotasi sebelumnya
+IMG013,7,Kopi bubuk,Kopi bubuk,Minuman,1.0,pak,Anotasi sebelumnya
+IMG013,8,Cappuccino sachet,Cappuccino sachet,Minuman,1.0,dus,Anotasi sebelumnya
+IMG014,1,Dada ayam fillet,Ayam fillet,Protein hewani,9.0,kg,Anotasi sebelumnya
+IMG014,2,Bawang putih,Bawang putih,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG014,3,Bawang bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG014,4,Tepung bumbu,Tepung bumbu serbaguna,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG014,5,Kaldu bubuk ayam,Kaldu ayam bubuk,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG014,6,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG014,7,Mayones,Mayones,Saus dan bumbu cair,1.0,pouch,Anotasi sebelumnya
+IMG014,8,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG015,1,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG015,2,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG015,3,Ayam suwir,Ayam suwir,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG015,4,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG015,5,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG015,6,Daun bawang,Daun bawang,Sayuran dan buah,5.0,ikat,Anotasi sebelumnya
+IMG015,7,Sawi hijau,Sawi hijau,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG015,8,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG016,1,Kulit ayam,Kulit ayam,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG016,2,Tepung maizena,Tepung maizena,Karbohidrat dan tepung,1.0,kg,Anotasi sebelumnya
+IMG016,3,Tepung roti,Tepung roti,Karbohidrat dan tepung,1.0,kg,Anotasi sebelumnya
+IMG016,4,Bawang putih,Bawang putih,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG016,5,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG016,6,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG016,7,Sedotan,Sedotan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG017,1,Ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG017,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG017,3,Wortel,Wortel,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG017,4,Kol,Kol,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG017,5,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG017,6,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG017,7,Garam,Garam,Bumbu dan rempah,1.0,pak,Anotasi sebelumnya
+IMG017,8,Kaldu ayam bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG018,1,Telur ayam,Telur ayam,Protein hewani,2.0,tray,Anotasi sebelumnya
+IMG018,2,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG018,3,Bawang putih,Bawang putih,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG018,4,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG018,5,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG018,6,Terasi belacan,Terasi belacan,Bumbu dan rempah,1.0,bungkus,Anotasi sebelumnya
+IMG018,7,Jeruk manis,Jeruk manis,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG018,8,Nutrisari,Nutrisari,Minuman,1.0,dus,Anotasi sebelumnya
+IMG019,1,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG019,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG019,3,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG019,4,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG019,5,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG019,6,Mayones,Mayones,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG019,7,Saus BBQ,Saus BBQ,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG019,8,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG020,1,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG020,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG020,3,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG020,4,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG020,5,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG020,6,Mayones,Mayones,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG020,7,Saus BBQ,Saus BBQ,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG020,8,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG021,1,Mi goreng Indomie,Mi instan Indomie goreng,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG021,2,Mi kuah Indomie,Mi instan Indomie kuah,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG021,3,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG021,4,Sawi hijau,Sawi hijau,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG021,5,Bakso,Bakso,Protein hewani,1.0,kg,Anotasi sebelumnya
+IMG021,6,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,250.0,gram,Anotasi sebelumnya
+IMG021,7,Aqua botol,Air mineral Aqua,Minuman,2.0,dus,Anotasi sebelumnya
+IMG021,8,Es batu,Es batu,Minuman,4.0,kantong,Anotasi sebelumnya
+IMG022,1,Ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG022,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG022,3,Minyak goreng,Minyak goreng,Bahan pelengkap,4.0,liter,Anotasi sebelumnya
+IMG022,4,Gula pasir,Gula pasir,Bumbu dan rempah,2.0,kg,Anotasi sebelumnya
+IMG022,5,Susu kental manis,Susu kental manis,Minuman,2.0,sachet,Anotasi sebelumnya
+IMG022,6,Bubuk coklat,Bubuk coklat,Minuman,1.0,pak,Anotasi sebelumnya
+IMG022,7,Milo,Milo,Minuman,1.0,pak,Anotasi sebelumnya
+IMG022,8,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG023,1,Ayam suwir,Ayam suwir,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG023,2,Petai,Petai,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG023,3,Ikan teri,Ikan teri,Protein hewani,0.5,kg,Anotasi sebelumnya
+IMG023,4,Bawang merah,Bawang merah,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG023,5,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG023,6,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG023,7,Kecap manis,Kecap manis,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG023,8,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG024,1,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG024,2,Kol,Kol,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG024,3,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG024,4,Selada,Selada,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG024,5,Wortel,Wortel,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG024,6,Daun bawang,Daun bawang,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG024,7,Saus lada hitam,Saus lada hitam,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG024,8,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG025,1,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG025,2,Tepung bumbu serbaguna,Tepung bumbu serbaguna,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG025,3,Tepung roti kasar,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG025,4,Minyak goreng,Minyak goreng,Bahan pelengkap,4.0,liter,Anotasi sebelumnya
+IMG025,5,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG025,6,Margarin,Margarin/mentega,Bahan pelengkap,2.0,pcs,Anotasi sebelumnya
+IMG025,7,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.0,kg,Anotasi sebelumnya
+IMG026,1,Ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG026,2,Bawang putih,Bawang putih,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG026,3,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG026,4,Merica/lada bubuk,Merica/lada bubuk,Bumbu dan rempah,1.0,pak,Anotasi sebelumnya
+IMG026,5,Penyedap rasa,Penyedap rasa,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG026,6,Saus tiram,Saus tiram,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG026,7,Mayones,Mayones,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG026,8,Sedotan,Sedotan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG027,1,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG027,2,Sosis ayam,Sosis ayam,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG027,3,Nugget ayam,Nugget ayam,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG027,4,Bakso,Bakso,Protein hewani,1.0,kg,Anotasi sebelumnya
+IMG027,5,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG027,6,Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG027,7,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG027,8,Aqua botol,Air mineral Aqua,Minuman,1.0,dus,Anotasi sebelumnya
+IMG028,1,Dada fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG028,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG028,3,Minyak goreng,Minyak goreng,Bahan pelengkap,2.0,liter,Anotasi sebelumnya
+IMG028,4,Cabe merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG028,5,Cabe rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG028,6,Bawang bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG028,7,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG028,8,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG029,1,Mi Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,1.0,dus,Anotasi sebelumnya
+IMG029,2,Gula pasir,Gula pasir,Bumbu dan rempah,2.0,kg,Anotasi sebelumnya
+IMG029,3,Kopi bubuk,Kopi bubuk,Minuman,1.0,pak,Anotasi sebelumnya
+IMG029,4,Cappuccino sachet,Cappuccino sachet,Minuman,1.0,dus,Anotasi sebelumnya
+IMG029,5,Nutrisari,Nutrisari,Minuman,1.0,dus,Anotasi sebelumnya
+IMG029,6,Jeruk manis,Jeruk manis,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG029,7,Es batu,Es batu,Minuman,5.0,kantong,Anotasi sebelumnya
+IMG029,8,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG030,1,Ayam fillet,Ayam fillet,Protein hewani,9.0,kg,Anotasi sebelumnya
+IMG030,2,Beras,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG030,3,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG030,4,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG030,5,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG030,6,Mayones,Mayones,Saus dan bumbu cair,1.0,pouch,Anotasi sebelumnya
+IMG030,7,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG030,8,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG031,1,Ayam fillet,Ayam fillet,Protein hewani,5.0,kg,Anotasi sebelumnya
+IMG031,2,Kulit ayam,Kulit ayam,Protein hewani,1.0,kg,Anotasi sebelumnya
+IMG031,3,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,250.0,gram,Anotasi sebelumnya
+IMG031,4,Kol,Kol,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG031,5,Timun,Timun,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG031,6,Sawi hijau,Sawi hijau,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG031,7,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG031,8,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG032,1,Cup plastik,Gelas plastik,Kemasan dan perlengkapan,100.0,pcs,Anotasi sebelumnya
+IMG032,2,Cabe keriting,Cabai merah keriting,Bumbu dan rempah,0.25,kg,Anotasi sebelumnya
+IMG032,3,Aqua,Air mineral Aqua,Minuman,1.0,dus,Anotasi sebelumnya
+IMG032,4,Sambal matah,Sambal matah,Sambal dan olahan,0.5,kg,Anotasi sebelumnya
+IMG032,5,Kopi cappuccino,Cappuccino sachet,Minuman,2.0,pak,Anotasi sebelumnya
+IMG032,6,Bawang putih,Bawang putih,Bumbu dan rempah,0.75,kg,Anotasi sebelumnya
+IMG032,7,Sambal mentah,Sambal mentah,Sambal dan olahan,0.5,kg,Anotasi sebelumnya
+IMG032,8,Tomat,Tomat,Sayuran dan buah,3.0,kg,Anotasi sebelumnya
+IMG032,9,T. Terigu,Tepung terigu,Karbohidrat dan tepung,2.5,kg,Anotasi sebelumnya
+IMG032,10,Suwir ayam,Ayam suwir,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG032,11,Keju,Keju,Bahan pelengkap,2.0,pack,Anotasi sebelumnya
+IMG033,1,Sambal mentah,Sambal mentah,Sambal dan olahan,1.0,kg,Anotasi sebelumnya
+IMG033,2,Petai,Petai,Sayuran dan buah,0.5,kg,Anotasi sebelumnya
+IMG033,3,Es batu,Es batu,Minuman,3.0,kantong,Anotasi sebelumnya
+IMG033,4,B. Merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG033,5,Saus BBQ,Saus BBQ,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG033,6,Cabe rawit,Cabai rawit,Bumbu dan rempah,0.75,kg,Anotasi sebelumnya
+IMG033,7,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG033,8,Timun,Timun,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG033,9,Kerupuk,Kerupuk,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG033,10,Sambal matah,Sambal matah,Sambal dan olahan,2.0,kg,Anotasi sebelumnya
+IMG034,1,Telur,Telur ayam,Protein hewani,2.0,piring,Anotasi sebelumnya
+IMG034,2,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG034,3,Kecap asin,Kecap asin,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG034,5,Sedotan,Sedotan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG034,6,Daun bawang,Daun bawang,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG034,7,Wortel,Wortel,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG034,8,Cabe keriting,Cabai merah keriting,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG034,9,Bakso,Bakso,Protein hewani,1.0,bungkus,Anotasi sebelumnya
+IMG035,1,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,3.0,pak,Anotasi sebelumnya
+IMG035,2,Telur,Telur ayam,Protein hewani,3.0,piring,Anotasi sebelumnya
+IMG035,3,Daun bawang,Daun bawang,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG035,4,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG035,5,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2.0,dus,Anotasi sebelumnya
+IMG035,6,Dada ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG035,7,Jeruk,Jeruk,Sayuran dan buah,2.5,kg,Perlu cek
+IMG036,1,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.25,kg,Anotasi sebelumnya
+IMG036,2,Emping,Emping,Bumbu dan pelengkap,1.25,kg,Anotasi sebelumnya
+IMG036,3,Box makan,Kotak makan,Kemasan dan perlengkapan,60.0,pcs,Anotasi sebelumnya
+IMG036,4,Nugget,Nugget ayam,Protein hewani,1.0,bks,Anotasi sebelumnya
+IMG036,5,Kecap,Kecap,Saus dan bumbu cair,3.0,btl,Perlu cek
+IMG036,6,Sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,btl,Anotasi sebelumnya
+IMG036,7,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.25,kg,Anotasi sebelumnya
+IMG036,8,Sawi,Sawi hijau,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG036,9,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,1.0,btl,Anotasi sebelumnya
+IMG036,10,Plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,2.0,bks,Anotasi sebelumnya
+IMG036,11,Telur asin,Telur asin,Protein hewani,10.0,,Perlu cek
+IMG037,1,Timun,Timun,Sayuran dan buah,2.5,kg,Anotasi sebelumnya
+IMG037,2,Telur,Telur ayam,Protein hewani,2.0,piring,Anotasi sebelumnya
+IMG037,3,Es batu,Es batu,Minuman,2.0,kantong,Anotasi sebelumnya
+IMG037,4,Sedotan,Sedotan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG037,5,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG037,6,Saus tiram,Saus tiram,Saus dan bumbu cair,2.0,btl,Anotasi sebelumnya
+IMG037,7,Daun bawang,Daun bawang,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG037,8,Minyak,Minyak goreng,Bahan pelengkap,3.0,jerigen,Anotasi sebelumnya
+IMG037,9,Emping,Emping,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG037,10,Cappuccino,Cappuccino sachet,Minuman,2.0,pack,Anotasi sebelumnya
+IMG037,11,B. Putih,Bawang putih,Bumbu dan rempah,1.75,kg,Anotasi sebelumnya
+IMG037,12,Petai,Petai,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG037,13,Jeruk nipis,Jeruk nipis,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG038,1,Saus tiram,Saus tiram,Saus dan bumbu cair,1.0,btl,Anotasi sebelumnya
+IMG038,2,Daun bawang,Daun bawang,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG038,3,Wortel,Wortel,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG038,4,Sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,btl,Anotasi sebelumnya
+IMG038,5,Jeruk,Jeruk,Sayuran dan buah,2.75,kg,Perlu cek
+IMG038,6,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.0,bks,Anotasi sebelumnya
+IMG038,7,Plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,pack,Anotasi sebelumnya
+IMG039,1,Kol,Kol,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG039,2,Bawang putih,Bawang putih,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG039,3,Coklat bubuk,Bubuk coklat,Minuman,0.75,kg,Anotasi sebelumnya
+IMG039,4,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.75,kg,Anotasi sebelumnya
+IMG039,5,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,75.0,pcs,Anotasi sebelumnya
+IMG039,6,Daun bawang,Daun bawang,Sayuran dan buah,1.2,kg,Anotasi sebelumnya
+IMG039,7,Es batu,Es batu,Minuman,3.0,kantong,Anotasi sebelumnya
+IMG039,8,Sedotan,Sedotan,Kemasan dan perlengkapan,100.0,pcs,Anotasi sebelumnya
+IMG039,9,Pete,Petai,Sayuran dan buah,0.5,kg,Anotasi sebelumnya
+IMG039,10,Sambal matah,Sambal matah,Sambal dan olahan,1.25,kg,Anotasi sebelumnya
+IMG040,1,Kubis,Kol,Sayuran dan buah,3.0,buah,Anotasi sebelumnya
+IMG040,2,Daun bawang,Daun bawang,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG040,3,Tepung roti,Tepung roti,Karbohidrat dan tepung,1.5,kg,Anotasi sebelumnya
+IMG040,4,Rawit,Cabai rawit,Bumbu dan rempah,0.75,kg,Anotasi sebelumnya
+IMG040,5,Kotak makan,Kotak makan,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG040,6,Cup plastik,Gelas plastik,Kemasan dan perlengkapan,50.0,pcs,Anotasi sebelumnya
+IMG040,7,Sambal matah siap pakai,Sambal matah,Sambal dan olahan,1.0,wadah,Anotasi sebelumnya
+IMG041,1,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG041,2,Kubis,Kol,Sayuran dan buah,1.0,buah,Anotasi sebelumnya
+IMG041,3,Saus cabe ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG041,4,Jeruk manis,Jeruk manis,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG041,5,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,3.0,pak,Anotasi sebelumnya
+IMG041,6,Kulit ayam,Kulit ayam,Protein hewani,3.0,kg,Anotasi sebelumnya
+IMG041,7,Tepung serbaguna,Tepung bumbu serbaguna,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG042,1,Mayo,Mayones,Saus dan bumbu cair,2.0,pouch,Anotasi sebelumnya
+IMG042,2,Jeruk manis,Jeruk manis,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG042,3,Kol,Kol,Sayuran dan buah,1.0,buah,Anotasi sebelumnya
+IMG042,4,Kantong plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,2.0,bungkus,Anotasi sebelumnya
+IMG042,5,Air mineral Aqua,Air mineral Aqua,Minuman,36.0,botol,Anotasi sebelumnya
+IMG042,6,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG042,7,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,3.0,pak,Anotasi sebelumnya
+IMG042,8,Penyedap rasa,Penyedap rasa,Bumbu dan pelengkap,1.0,bungkus,Anotasi sebelumnya
+IMG042,9,Beras,Beras,Karbohidrat dan tepung,2.0,karung,Anotasi sebelumnya
+IMG042,10,Kulit ayam potong,Kulit ayam,Protein hewani,1.5,kg,Anotasi sebelumnya
+IMG042,11,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,3.0,botol,Anotasi sebelumnya
+IMG042,12,Petai,Petai,Sayuran dan buah,0.25,kg,Anotasi sebelumnya
+IMG042,13,Sambal matah siap pakai,Sambal matah,Sambal dan olahan,1.25,kg,Anotasi sebelumnya
+IMG043,1,Bawang merah,Bawang merah,Bumbu dan rempah,1.25,kg,Anotasi sebelumnya
+IMG043,2,Emping melinjo,Emping,Bumbu dan pelengkap,1.5,kg,Anotasi sebelumnya
+IMG043,3,Sambal matah siap pakai,Sambal matah,Sambal dan olahan,1.0,kg,Anotasi sebelumnya
+IMG043,4,Gula pasir,Gula pasir,Bumbu dan rempah,2.0,kg,Anotasi sebelumnya
+IMG043,5,Ayam fillet,Ayam fillet,Protein hewani,4.0,kg,Anotasi sebelumnya
+IMG043,6,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.75,kg,Anotasi sebelumnya
+IMG043,7,Teh celup,Teh celup,Minuman,3.0,kotak,Anotasi sebelumnya
+IMG043,8,Bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG043,9,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,3.0,pak,Anotasi sebelumnya
+IMG044,1,Sambal matah siap saji,Sambal matah,Sambal dan olahan,1.0,wadah,Anotasi sebelumnya
+IMG044,2,Telur ayam,Telur ayam,Protein hewani,60.0,butir,Anotasi sebelumnya
+IMG044,3,Rawit,Cabai rawit,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG044,4,Aqua botol,Air mineral Aqua,Minuman,36.0,botol,Anotasi sebelumnya
+IMG044,5,Ayam fillet,Ayam fillet,Protein hewani,1.0,pak,Anotasi sebelumnya
+IMG044,6,Tomat,Tomat,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG044,7,Timun,Timun,Sayuran dan buah,2.75,kg,Anotasi sebelumnya
+IMG044,8,BBQ sauce,Saus BBQ,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG044,9,Daun selada,Selada,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG044,10,Sambal matah siap saji,Sambal matah,Sambal dan olahan,3.0,wadah,Anotasi sebelumnya
+IMG045,1,Sosis,Sosis ayam,Protein hewani,1.0,pak,Anotasi sebelumnya
+IMG045,2,Kerupuk,Kerupuk,Bumbu dan pelengkap,3.0,bungkus,Anotasi sebelumnya
+IMG045,3,Telur asin,Telur asin,Protein hewani,6.0,butir,Anotasi sebelumnya
+IMG045,4,Selada,Selada,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG045,5,Kaldu bubuk ayam,Kaldu ayam bubuk,Bumbu dan pelengkap,0.75,kg,Anotasi sebelumnya
+IMG045,6,Jeruk manis,Jeruk manis,Sayuran dan buah,2.25,kg,Anotasi sebelumnya
+IMG045,7,Nugget,Nugget ayam,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG045,8,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3.0,botol,Anotasi sebelumnya
+IMG045,9,Tepung,Tepung,Karbohidrat dan tepung,2.5,kg,Perlu cek
+IMG046,1,Sosis ayam,Sosis ayam,Protein hewani,20.0,pcs,Anotasi sebelumnya
+IMG046,2,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.5,kg,Anotasi sebelumnya
+IMG046,3,Mi Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,30.0,pcs,Anotasi sebelumnya
+IMG046,4,Kertas bungkus nasi,Kertas nasi,Kemasan dan perlengkapan,1.0,pak,Anotasi sebelumnya
+IMG046,5,Tomat,Tomat,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG046,6,Bawang merah,Bawang merah,Bumbu dan rempah,2.0,kg,Anotasi sebelumnya
+IMG046,7,Margarin,Margarin/mentega,Bahan pelengkap,1.0,pcs,Anotasi sebelumnya
+IMG046,8,Dada fillet,Ayam fillet,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG046,9,Kol,Kol,Sayuran dan buah,2.0,buah,Anotasi sebelumnya
+IMG046,10,Es batu,Es batu,Minuman,5.25,kg,Anotasi sebelumnya
+IMG047,1,BBQ sauce,Saus BBQ,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG047,2,Telur asin,Telur asin,Protein hewani,12.0,pcs,Anotasi sebelumnya
+IMG047,3,Fillet ayam,Ayam fillet,Protein hewani,3.75,kg,Anotasi sebelumnya
+IMG047,4,Petai,Petai,Sayuran dan buah,3.0,pak,Anotasi sebelumnya
+IMG047,5,Sambal matah,Sambal matah,Sambal dan olahan,1.25,kg,Anotasi sebelumnya
+IMG047,6,Bawang putih,Bawang putih,Bumbu dan rempah,0.75,kg,Anotasi sebelumnya
+IMG047,7,Wortel,Wortel,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG047,8,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3.0,pouch,Anotasi sebelumnya
+IMG048,1,Daun selada,Selada,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG048,2,Mentimun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG048,3,Jeruk,Jeruk,Sayuran dan buah,3.0,kg,Perlu cek
+IMG048,4,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,3.0,bungkus,Anotasi sebelumnya
+IMG048,5,Kertas bungkus nasi,Kertas nasi,Kemasan dan perlengkapan,150.0,lembar,Anotasi sebelumnya
+IMG048,6,Air mineral Aqua,Air mineral Aqua,Minuman,3.0,dus,Anotasi sebelumnya
+IMG048,7,Nutrisari,Nutrisari,Minuman,10.0,sachet,Anotasi sebelumnya
+IMG048,8,Ayam suwir,Ayam suwir,Protein hewani,1.0,kg,Anotasi sebelumnya
+IMG049,1,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG049,2,Kol,Kol,Sayuran dan buah,1.25,kg,Anotasi sebelumnya
+IMG049,3,Teriyaki sauce,Saus teriyaki,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG049,4,Aqua botol,Air mineral Aqua,Minuman,12.0,botol,Anotasi sebelumnya
+IMG049,5,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG049,6,Telur ayam,Telur ayam,Protein hewani,2.0,tray,Anotasi sebelumnya
+IMG049,7,Box makan,Kotak makan,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG049,8,Kaldu bubuk ayam,Kaldu ayam bubuk,Bumbu dan pelengkap,0.25,kg,Anotasi sebelumnya
+IMG049,9,Keju,Keju,Bahan pelengkap,0.5,kg,Anotasi sebelumnya
+IMG049,10,Kecap,Kecap,Saus dan bumbu cair,1.0,ml,Perlu cek
+IMG050,1,Susu kental,Susu kental manis,Minuman,1.0,kaleng,Anotasi sebelumnya
+IMG050,2,Telur ayam,Telur ayam,Protein hewani,1.0,tray,Anotasi sebelumnya
+IMG050,3,Batu es,Es batu,Minuman,2.0,kantong,Anotasi sebelumnya
+IMG050,4,Tepung serbaguna,Tepung bumbu serbaguna,Karbohidrat dan tepung,1.0,kg,Anotasi sebelumnya
+IMG050,5,Daun bawang,Daun bawang,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG050,6,Kulit ayam potong,Kulit ayam,Protein hewani,2.25,kg,Anotasi sebelumnya
+IMG050,7,Dada fillet,Ayam fillet,Protein hewani,1.0,pak,Anotasi sebelumnya
+IMG050,8,Bawang merah,Bawang merah,Bumbu dan rempah,2.0,kg,Anotasi sebelumnya
+IMG051,1,Telur negeri,Telur ayam,Protein hewani,60.0,butir,Anotasi sebelumnya
+IMG051,2,Ayam fillet,Ayam fillet,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG051,3,Kubis,Kol,Sayuran dan buah,3.0,buah,Anotasi sebelumnya
+IMG051,4,Cup plastik,Gelas plastik,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG051,5,Jeruk nipis,Jeruk nipis,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG051,6,Selada,Selada,Sayuran dan buah,0.5,kg,Anotasi sebelumnya
+IMG051,7,Kaldu bubuk ayam,Kaldu ayam bubuk,Bumbu dan pelengkap,0.25,kg,Anotasi sebelumnya
+IMG052,1,Kaldu bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,3.0,bks,Anotasi sebelumnya
+IMG052,2,Sendok plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1.0,pack,Anotasi sebelumnya
+IMG052,3,B. Merah,Bawang merah,Bumbu dan rempah,1.75,kg,Anotasi sebelumnya
+IMG052,4,Tomat,Tomat,Sayuran dan buah,2.5,kg,Anotasi sebelumnya
+IMG052,5,Mayones,Mayones,Saus dan bumbu cair,1.0,bks,Anotasi sebelumnya
+IMG052,6,Selada,Selada,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG052,7,Mi kuah Indomie,Mi instan Indomie kuah,Karbohidrat dan tepung,2.0,dus,Anotasi sebelumnya
+IMG053,1,Mi goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2.0,dus,Anotasi sebelumnya
+IMG053,2,Dada fillet,Ayam fillet,Protein hewani,2.0,kg,Anotasi sebelumnya
+IMG053,3,Keju,Keju,Bahan pelengkap,1.0,pack,Anotasi sebelumnya
+IMG053,4,Cabai keriting,Cabai merah keriting,Bumbu dan rempah,0.75,kg,Perlu cek
+IMG053,5,Daun bawang,Daun bawang,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG053,6,Garam,Garam,Bumbu dan rempah,3.0,bks,Anotasi sebelumnya
+IMG053,7,Es batu,Es batu,Minuman,2.0,kantong,Anotasi sebelumnya
+IMG054,1,Keju balok,Keju,Bahan pelengkap,2.0,pack,Anotasi sebelumnya
+IMG054,2,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,2.0,btl,Anotasi sebelumnya
+IMG054,3,Telur ayam,Telur ayam,Protein hewani,3.0,tray,Anotasi sebelumnya
+IMG054,4,Jeruk nipis,Jeruk nipis,Sayuran dan buah,0.5,kg,Anotasi sebelumnya
+IMG054,5,Ikan teri,Ikan teri,Protein hewani,0.5,kg,Anotasi sebelumnya
+IMG054,6,Timun,Timun,Sayuran dan buah,2.25,kg,Anotasi sebelumnya
+IMG054,7,Sambal matah,Sambal matah,Sambal dan olahan,1.25,kg,Anotasi sebelumnya
+IMG054,8,Sawi,Sawi hijau,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG055,1,Selada,Selada,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG055,2,Sedotan,Sedotan,Kemasan dan perlengkapan,3.0,pack,Anotasi sebelumnya
+IMG055,3,Telur,Telur ayam,Protein hewani,3.0,piring,Anotasi sebelumnya
+IMG055,4,Sendok,Sendok garpu plastik,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG055,5,Daun bawang,Daun bawang,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG055,6,Sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2.0,pack,Anotasi sebelumnya
+IMG055,7,Bombay,Bawang bombay,Bumbu dan rempah,1.25,kg,Anotasi sebelumnya
+IMG055,8,Susu kental manis,Susu kental manis,Minuman,2.0,kaleng,Anotasi sebelumnya
+IMG055,9,Tomat,Tomat,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG055,10,Minyak,Minyak goreng,Bahan pelengkap,3.0,liter,Anotasi sebelumnya
+IMG055,11,Es batu,Es batu,Minuman,4.0,kantong,Anotasi sebelumnya
+IMG056,1,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.75,kg,Anotasi sebelumnya
+IMG056,2,Bawang merah,Bawang merah,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG056,3,Es batu,Es batu,Minuman,4.75,kg,Anotasi sebelumnya
+IMG056,4,Bawang putih,Bawang putih,Bumbu dan rempah,1.75,kg,Anotasi sebelumnya
+IMG056,5,Kerupuk,Kerupuk,Bumbu dan pelengkap,1.0,bungkus,Anotasi sebelumnya
+IMG056,6,Fillet ayam,Ayam fillet,Protein hewani,3.0,pak,Anotasi sebelumnya
+IMG056,7,Sambal matah siap saji,Sambal matah,Sambal dan olahan,0.75,kg,Anotasi sebelumnya
+IMG056,8,Jeruk manis,Jeruk manis,Sayuran dan buah,1.75,kg,Anotasi sebelumnya
+IMG056,9,Daun bawang,Daun bawang,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG056,10,Bombay,Bawang bombay,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG057,1,Sambal matah,Sambal matah,Sambal dan olahan,1.25,kg,Anotasi sebelumnya
+IMG057,2,Kubis,Kol,Sayuran dan buah,2.75,kg,Anotasi sebelumnya
+IMG057,3,Daun selada,Selada,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG057,4,Dada ayam fillet,Ayam fillet,Protein hewani,2.0,pak,Anotasi sebelumnya
+IMG057,5,Minyak goreng,Minyak goreng,Bahan pelengkap,3.25,liter,Anotasi sebelumnya
+IMG057,6,Emping melinjo,Emping,Bumbu dan pelengkap,1.25,kg,Anotasi sebelumnya
+IMG057,7,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG057,8,Terigu,Tepung terigu,Karbohidrat dan tepung,3.0,kg,Anotasi sebelumnya
+IMG057,9,Kaldu bubuk ayam,Kaldu ayam bubuk,Bumbu dan pelengkap,0.5,kg,Anotasi sebelumnya
+IMG057,10,Gula pasir,Gula pasir,Bumbu dan rempah,3.0,kg,Anotasi sebelumnya
+IMG057,11,Bawang putih,Bawang putih,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG057,12,Wortel,Wortel,Sayuran dan buah,1.25,kg,Anotasi sebelumnya
+IMG057,13,Jeruk,Jeruk,Sayuran dan buah,1.25,kg,Perlu cek
+IMG057,14,Air mineral Aqua,Air mineral Aqua,Minuman,12.0,botol,Anotasi sebelumnya
+IMG057,15,Es batu,Es batu,Minuman,3.75,kg,Anotasi sebelumnya
+IMG058,1,Kantong plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG058,2,Kubis,Kol,Sayuran dan buah,2.0,buah,Anotasi sebelumnya
+IMG058,3,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,3.0,kg,Anotasi sebelumnya
+IMG058,4,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.0,pak,Anotasi sebelumnya
+IMG058,5,Mentimun,Timun,Sayuran dan buah,2.25,kg,Anotasi sebelumnya
+IMG058,6,Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,1.0,dus,Perlu cek
+IMG058,7,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,1.0,botol,Anotasi sebelumnya
+IMG058,8,Minyak goreng,Minyak goreng,Bahan pelengkap,4.75,liter,Anotasi sebelumnya
+IMG058,9,Dada ayam fillet,Ayam fillet,Protein hewani,4.5,kg,Anotasi sebelumnya
+IMG058,10,Jeruk manis,Jeruk manis,Sayuran dan buah,2.75,kg,Anotasi sebelumnya
+IMG059,1,Es batu,Es batu,Minuman,4.5,kg,Anotasi sebelumnya
+IMG059,2,Air mineral Aqua,Air mineral Aqua,Minuman,24.0,botol,Anotasi sebelumnya
+IMG059,3,Timun,Timun,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG059,4,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG059,5,Sawi,Sawi hijau,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG059,6,Wortel,Wortel,Sayuran dan buah,2.75,kg,Anotasi sebelumnya
+IMG059,7,Kotak makan,Kotak makan,Kemasan dan perlengkapan,3.0,pak,Anotasi sebelumnya
+IMG060,1,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3.0,pouch,Anotasi sebelumnya
+IMG060,2,Kotak makan,Kotak makan,Kemasan dan perlengkapan,2.0,pak,Anotasi sebelumnya
+IMG060,3,Nugget ayam,Nugget ayam,Protein hewani,1.0,pak,Anotasi sebelumnya
+IMG060,4,Daun bawang,Daun bawang,Sayuran dan buah,0.75,kg,Anotasi sebelumnya
+IMG060,5,Telur ayam,Telur ayam,Protein hewani,90.0,butir,Anotasi sebelumnya
+IMG060,6,Bakso,Bakso,Protein hewani,12.0,pcs,Anotasi sebelumnya
+IMG060,7,Mayo,Mayones,Saus dan bumbu cair,1.25,kg,Anotasi sebelumnya
+IMG060,8,Bawang merah,Bawang merah,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG060,9,Kubis,Kol,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG060,10,Petai,Petai,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG060,11,Dada fillet,Ayam fillet,Protein hewani,2.5,kg,Anotasi sebelumnya
+IMG061,1,Teh,Teh,Minuman,3.0,kotak,Anotasi sebelumnya
+IMG061,2,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.0,bungkus,Anotasi sebelumnya
+IMG061,3,Wortel,Wortel,Sayuran dan buah,1.75,kg,Anotasi sebelumnya
+IMG061,4,Batu es,Es batu,Minuman,3.0,kantong,Anotasi sebelumnya
+IMG061,5,Aqua botol,Air mineral Aqua,Minuman,12.0,botol,Anotasi sebelumnya
+IMG061,6,Jeruk manis,Jeruk manis,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG061,7,Margarin/mentega,Margarin/mentega,Bahan pelengkap,1.0,pcs,Anotasi sebelumnya
+IMG061,8,Tomat,Tomat,Sayuran dan buah,2.75,kg,Anotasi sebelumnya
+IMG061,9,Timun,Timun,Sayuran dan buah,1.0,kg,Anotasi sebelumnya
+IMG061,10,Tepung bumbu,Tepung bumbu serbaguna,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG062,1,Ayam suwir,Ayam suwir,Protein hewani,1.75,kg,Anotasi sebelumnya
+IMG062,2,Timun,Timun,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG062,3,Kol,Kol,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG062,4,Kertas bungkus nasi,Kertas nasi,Kemasan dan perlengkapan,100.0,lembar,Anotasi sebelumnya
+IMG062,5,Bawang putih,Bawang putih,Bumbu dan rempah,1.25,kg,Anotasi sebelumnya
+IMG062,6,Terigu,Tepung terigu,Karbohidrat dan tepung,2.25,kg,Anotasi sebelumnya
+IMG062,7,Daun bawang,Daun bawang,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG062,8,Tepung bumbu,Tepung bumbu serbaguna,Karbohidrat dan tepung,1.5,kg,Anotasi sebelumnya
+IMG062,9,Jeruk kecil,Jeruk kecil,Sayuran dan buah,1.5,kg,Perlu cek
+IMG062,10,Sambal matah siap pakai,Sambal matah,Sambal dan olahan,0.75,kg,Anotasi sebelumnya
+IMG063,1,Dada ayam fillet,Ayam fillet,Protein hewani,3.0,pak,Anotasi sebelumnya
+IMG063,2,Batu es,Es batu,Minuman,2.0,kantong,Anotasi sebelumnya
+IMG063,3,Telur negeri,Telur ayam,Protein hewani,30.0,butir,Anotasi sebelumnya
+IMG063,4,Beras putih,Beras,Karbohidrat dan tepung,1.0,karung,Anotasi sebelumnya
+IMG063,5,Terasi,Terasi belacan,Bumbu dan rempah,0.25,kg,Anotasi sebelumnya
+IMG063,6,Mentimun,Timun,Sayuran dan buah,3.0,kg,Anotasi sebelumnya
+IMG063,7,Penyedap rasa,Penyedap rasa,Bumbu dan pelengkap,3.0,bungkus,Anotasi sebelumnya
+IMG063,8,Cabe rawit,Cabai rawit,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG063,9,Selada,Selada,Sayuran dan buah,1.0,ikat,Anotasi sebelumnya
+IMG063,10,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,3.0,pouch,Anotasi sebelumnya
+IMG063,11,Minyak sayur,Minyak goreng,Bahan pelengkap,3.0,liter,Anotasi sebelumnya
+IMG064,1,Daun bawang,Daun bawang,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG064,2,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,1.75,kg,Anotasi sebelumnya
+IMG064,3,Susu kental,Susu kental manis,Minuman,5.0,ml,Anotasi sebelumnya
+IMG064,4,Nutrisari,Nutrisari,Minuman,25.0,sachet,Anotasi sebelumnya
+IMG064,5,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG064,6,Sedotan,Sedotan,Kemasan dan perlengkapan,100.0,pcs,Anotasi sebelumnya
+IMG064,7,Sawi hijau,Sawi hijau,Sayuran dan buah,1.25,kg,Anotasi sebelumnya
+IMG064,8,Daun selada,Selada,Sayuran dan buah,3.0,ikat,Anotasi sebelumnya
+IMG064,9,Pete,Petai,Sayuran dan buah,0.5,kg,Anotasi sebelumnya
+IMG064,10,Tomat,Tomat,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG065,1,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.5,kg,Anotasi sebelumnya
+IMG065,2,Kaldu ayam,Kaldu ayam,Bumbu dan rempah,3.0,tray,Perlu cek
+IMG065,3,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.0,kg,Anotasi sebelumnya
+IMG065,4,Sambal mentah,Sambal mentah,Sambal dan olahan,3.0,wadah,Anotasi sebelumnya
+IMG065,5,Rawit,Cabai rawit,Bumbu dan rempah,0.5,kg,Anotasi sebelumnya
+IMG065,6,Kerupuk,Kerupuk,Bumbu dan pelengkap,1.0,pak,Anotasi sebelumnya
+IMG065,7,Ayam fillet,Ayam fillet,Protein hewani,3.5,kg,Anotasi sebelumnya
+IMG065,8,Susu kental manis,Susu kental manis,Minuman,6.0,ml,Anotasi sebelumnya
+IMG065,9,Maizena,Tepung maizena,Karbohidrat dan tepung,1.5,kg,Anotasi sebelumnya
+IMG066,1,Sambal mentah siap saji,Sambal mentah,Sambal dan olahan,2.0,wadah,Anotasi sebelumnya
+IMG066,2,Kaldu ayam bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,0.75,kg,Anotasi sebelumnya
+IMG066,3,Wortel,Wortel,Sayuran dan buah,3.0,kg,Anotasi sebelumnya
+IMG066,4,Timun,Timun,Sayuran dan buah,1.75,kg,Anotasi sebelumnya
+IMG066,5,Ayam fillet,Ayam fillet,Protein hewani,2.25,kg,Anotasi sebelumnya
+IMG066,6,Kecap asin,Kecap asin,Saus dan bumbu cair,2.0,botol,Anotasi sebelumnya
+IMG066,7,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.25,kg,Anotasi sebelumnya
+IMG066,8,Bawang bombay,Bawang bombay,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG066,9,Batu es,Es batu,Minuman,3.0,kantong,Anotasi sebelumnya
+IMG066,10,Kubis,Kol,Sayuran dan buah,3.0,buah,Anotasi sebelumnya
+IMG067,1,Cabai rawit,Cabai rawit,Bumbu dan rempah,1.0,kg,Anotasi sebelumnya
+IMG067,2,Es batu,Es batu,Minuman,1.0,kantong,Anotasi sebelumnya
+IMG067,3,Kulit ayam potong,Kulit ayam,Protein hewani,1.5,kg,Anotasi sebelumnya
+IMG067,4,Sedotan,Sedotan,Kemasan dan perlengkapan,50.0,pcs,Anotasi sebelumnya
+IMG067,5,Sawi hijau,Sawi hijau,Sayuran dan buah,1.25,kg,Anotasi sebelumnya
+IMG067,6,Sambal matah siap pakai,Sambal matah,Sambal dan olahan,1.0,kg,Anotasi sebelumnya
+IMG067,7,Kol,Kol,Sayuran dan buah,2.0,buah,Anotasi sebelumnya
+IMG068,1,Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,15.0,pcs,Anotasi sebelumnya
+IMG068,2,Es batu,Es batu,Minuman,4.25,kg,Anotasi sebelumnya
+IMG068,3,Garam dapur,Garam,Bumbu dan rempah,1.75,kg,Anotasi sebelumnya
+IMG068,4,Bawang merah,Bawang merah,Bumbu dan rempah,1.75,kg,Anotasi sebelumnya
+IMG068,5,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1.0,bungkus,Anotasi sebelumnya
+IMG068,6,Sawi hijau,Sawi hijau,Sayuran dan buah,2.0,ikat,Anotasi sebelumnya
+IMG068,7,Nugget,Nugget ayam,Protein hewani,30.0,pcs,Anotasi sebelumnya
+IMG068,8,Kubis,Kol,Sayuran dan buah,1.0,buah,Anotasi sebelumnya
+IMG068,9,Telur ayam,Telur ayam,Protein hewani,90.0,butir,Anotasi sebelumnya
+IMG068,10,Timun,Timun,Sayuran dan buah,2.0,kg,Anotasi sebelumnya
+IMG006,1,Nugget ayam,Nugget ayam,Protein hewani,2,pak,Perlu cek ulang
+IMG006,2,Sosis ayam,Sosis ayam,Protein hewani,2,pak,Perlu cek ulang
+IMG006,3,Bakso,Bakso,Protein hewani,1,kg,Perlu cek ulang
+IMG006,4,Mie Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,1,dus,Perlu cek ulang
+IMG006,5,Gula pasir,Gula pasir,Bumbu dan rempah,2,kg,Perlu cek ulang
+IMG006,6,Milo,Milo,Minuman,1,pak,Perlu cek ulang
+IMG006,7,Susu kental manis,Susu kental manis,Minuman,2,botol,Perlu cek ulang
+IMG007,1,Dada fillet,Ayam fillet,Protein hewani,5,kg,Perlu cek ulang
+IMG007,2,Telor ayam,Telur ayam,Protein hewani,2,tray,Perlu cek ulang
+IMG007,3,Kol,Kol,Sayuran dan buah,2,kg,Perlu cek ulang
+IMG007,4,Tomat,Tomat,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG007,5,Cabe rawit,Cabai rawit,Bumbu dan rempah,1,kg,Perlu cek ulang
+IMG007,6,Mayones,Mayones,Saus dan bumbu cair,2,pouch,Perlu cek ulang
+IMG007,7,Saus BBQ,Saus BBQ,Saus dan bumbu cair,1,botol,Perlu cek ulang
+IMG007,8,Kantong plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,2,pak,Perlu cek ulang
+IMG009,1,Bawang putih,Bawang putih,Bumbu dan rempah,1,kg,Perlu cek ulang
+IMG009,2,Bawang merah,Bawang merah,Bumbu dan rempah,1,kg,Perlu cek ulang
+IMG009,3,Merica bubuk,Merica/lada bubuk,Bumbu dan rempah,1,pak,Perlu cek ulang
+IMG009,4,Penyedap rasa,Penyedap rasa,Bumbu dan pelengkap,1,pak,Perlu cek ulang
+IMG009,5,Terasi belacan,Terasi belacan,Bumbu dan rempah,2,bungkus,Perlu cek ulang
+IMG009,6,Petai,Petai,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG009,7,Tepung roti,Tepung roti,Karbohidrat dan tepung,0.5,kg,Perlu cek ulang
+IMG009,8,Plastik kemasan,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG069,1,Selada,Selada,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG069,2,Es batu,Es batu,Bahan pendukung operasional,1,kaleng,Perlu cek ulang
+IMG069,3,Keju,Keju,Bahan pelengkap,2,pack,Perlu cek ulang
+IMG069,4,Fillet ayam,Ayam fillet,Protein hewani,3.5,kg,Perlu cek ulang
+IMG069,5,B. Merah,Bawang merah,Bumbu dan rempah,1.25,kg,Perlu cek ulang
+IMG069,6,BBQ Sauce,Saus BBQ,Saus dan bumbu cair,2,btl,Perlu cek ulang
+IMG069,7,Kerupuk,Kerupuk,Bumbu dan pelengkap,2,bungkus,Perlu cek ulang
+IMG070,1,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2,dus,Perlu cek ulang
+IMG070,2,Seledri,Seledri,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG070,3,Sambal matah,Sambal matah,Sambal dan olahan,1,bks,Perlu cek ulang
+IMG070,4,Fillet ayam,Ayam fillet,Protein hewani,2,kg,Perlu cek ulang
+IMG070,5,Nutrisari,Nutrisari,Minuman,1,renteng,Perlu cek ulang
+IMG070,6,Batu es,Es batu,Bahan pendukung operasional,1,kantong,Perlu cek ulang
+IMG070,7,Timun,Timun,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG071,1,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,1,pack,Perlu cek ulang
+IMG071,2,Plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG071,3,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.25,kg,Perlu cek ulang
+IMG071,4,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1,pack,Perlu cek ulang
+IMG071,5,Kol,Kol,Sayuran dan buah,3,kg,Perlu cek ulang
+IMG071,6,Ayam fillet,Ayam fillet,Protein hewani,2.75,kg,Perlu cek ulang
+IMG071,7,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,1,dus,Perlu cek ulang
+IMG071,8,Aqua,Air mineral Aqua,Minuman,1,dus,Perlu cek ulang
+IMG071,9,Daun bawang,Daun bawang,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG072,1,Bawang merah,Bawang merah,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG072,2,Kulit ayam,Kulit ayam,Protein hewani,2.25,kg,Perlu cek ulang
+IMG072,3,Ayam suwir,Ayam suwir,Protein hewani,1,kg,Perlu cek ulang
+IMG072,4,Tomat,Tomat,Sayuran dan buah,1.5,kg,Perlu cek ulang
+IMG072,5,Daun bawang,Daun bawang,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG072,6,Mentimun,Timun,Sayuran dan buah,1.75,kg,Perlu cek ulang
+IMG072,7,Kantong plastik,Kantong plastik/plastik kemasan,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG072,8,Daun selada,Selada,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG072,9,Batu es,Es batu,Bahan pendukung operasional,2,kantong,Perlu cek ulang
+IMG072,10,Penyedap rasa,Penyedap rasa,Bumbu dan pelengkap,0.25,kg,Perlu cek ulang
+IMG072,11,Dada ayam fillet,Ayam fillet,Protein hewani,3.75,kg,Perlu cek ulang
+IMG072,12,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,1,pouch,Perlu cek ulang
+IMG072,13,Sawi,Sawi hijau,Sayuran dan buah,0.25,kg,Perlu cek ulang
+IMG072,14,Telur ayam,Telur ayam,Protein hewani,30,butir,Perlu cek ulang
+IMG072,15,Mie Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,15,pcs,Perlu cek ulang
+IMG073,1,Selada,Selada,Sayuran dan buah,1.5,kg,Perlu cek ulang
+IMG073,2,Timun,Timun,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG073,3,Nugget ayam,Nugget ayam,Protein hewani,15,pcs,Perlu cek ulang
+IMG073,4,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG073,5,Tepung panir,Tepung roti,Karbohidrat dan tepung,2,kg,Perlu cek ulang
+IMG073,6,Kulit ayam potong,Kulit ayam,Protein hewani,2.25,kg,Perlu cek ulang
+IMG073,7,Bakso,Bakso,Protein hewani,30,pcs,Perlu cek ulang
+IMG074,1,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG074,2,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,50,pcs,Perlu cek ulang
+IMG074,3,Kerupuk,Kerupuk,Bumbu dan pelengkap,1.75,kg,Perlu cek ulang
+IMG074,4,Mentimun,Timun,Sayuran dan buah,1.25,kg,Perlu cek ulang
+IMG074,5,Telur asin,Telur asin,Protein hewani,12,butir,Perlu cek ulang
+IMG074,6,Gelas plastik,Gelas plastik,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG074,7,Daun selada,Selada,Sayuran dan buah,1.5,kg,Perlu cek ulang
+IMG074,8,Bawang putih,Bawang putih,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG074,9,Kulit ayam,Kulit ayam,Protein hewani,3,kg,Perlu cek ulang
+IMG074,10,Telur negeri,Telur ayam,Protein hewani,30,butir,Perlu cek ulang
+IMG074,11,Merica lada bubuk,Merica/lada bubuk,Bumbu dan rempah,2,bungkus,Perlu cek ulang
+IMG074,12,Daun bawang,Daun bawang,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG075,1,Sawi,Sawi hijau,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG075,2,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,3,pak,Perlu cek ulang
+IMG075,3,Maizena,Tepung maizena,Karbohidrat dan tepung,1,kg,Perlu cek ulang
+IMG075,4,Tepung roti,Tepung roti,Karbohidrat dan tepung,2.25,kg,Perlu cek ulang
+IMG075,5,Bawang merah,Bawang merah,Bumbu dan rempah,1.5,kg,Perlu cek ulang
+IMG075,6,Bawang putih,Bawang putih,Bumbu dan rempah,1,kg,Perlu cek ulang
+IMG075,7,Cabai rawit,Cabai rawit,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG075,8,Es batu,Es batu,Bahan pendukung operasional,1,kantong,Perlu cek ulang
+IMG075,9,Cup plastik,Gelas plastik,Kemasan dan perlengkapan,50,pcs,Perlu cek ulang
+IMG075,10,Kotak makan,Kotak makan,Kemasan dan perlengkapan,3,pak,Perlu cek ulang
+IMG075,11,Kopi cappuccino,Cappuccino sachet,Minuman,2,pack,Perlu cek ulang
+IMG075,12,Daun selada,Selada,Sayuran dan buah,0.5,kg,Perlu cek ulang
+IMG075,13,Gula putih,Gula pasir,Bumbu dan rempah,2.25,kg,Perlu cek ulang
+IMG075,14,Kubis,Kol,Sayuran dan buah,3,kg,Perlu cek ulang
+IMG075,15,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.5,kg,Perlu cek ulang
+IMG076,1,Bawang putih,Bawang putih,Bumbu dan rempah,1.25,kg,Perlu cek ulang
+IMG076,2,Bawang merah,Bawang merah,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG076,3,BBQ Sauce,Saus BBQ,Saus dan bumbu cair,3,botol,Perlu cek ulang
+IMG076,4,Kertas bungkus nasi,Kertas nasi,Kemasan dan perlengkapan,150,lembar,Perlu cek ulang
+IMG076,5,Kol,Kol,Sayuran dan buah,2.75,kg,Perlu cek ulang
+IMG076,6,Telur ayam,Telur ayam,Protein hewani,2,tray,Perlu cek ulang
+IMG076,7,Kaldu ayam bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,3,bungkus,Perlu cek ulang
+IMG077,1,Cup plastik,Gelas plastik,Kemasan dan perlengkapan,60,pcs,Perlu cek ulang
+IMG077,2,Wortel,Wortel,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG077,3,Sambal mentah,Sambal mentah,Sambal dan olahan,1,kg,Perlu cek ulang
+IMG077,4,Petai,Petai,Sayuran dan buah,0.75,kg,Perlu cek ulang
+IMG077,5,Selada,Selada,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG077,6,Sambal matah,Sambal matah,Sambal dan olahan,0.5,kg,Perlu cek ulang
+IMG077,7,Daun bawang,Daun bawang,Sayuran dan buah,0.75,kg,Perlu cek ulang
+IMG077,8,Bakso kemasan,Bakso,Protein hewani,30,pcs,Perlu cek ulang
+IMG077,9,Bawang merah,Bawang merah,Bumbu dan rempah,2,kg,Perlu cek ulang
+IMG078,1,Kerupuk mentah,Kerupuk,Bumbu dan pelengkap,1.75,kg,Perlu cek ulang
+IMG078,2,Garam,Garam,Bumbu dan rempah,1.75,kg,Perlu cek ulang
+IMG078,3,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG078,4,Timun,Timun,Sayuran dan buah,2.75,kg,Perlu cek ulang
+IMG078,5,Batu es,Es batu,Bahan pendukung operasional,5,kantong,Perlu cek ulang
+IMG078,6,Bawang putih,Bawang putih,Bumbu dan rempah,1.5,kg,Perlu cek ulang
+IMG078,7,Sambal matah segar,Sambal matah,Sambal dan olahan,0.75,kg,Perlu cek ulang
+IMG078,8,Sawi,Sawi hijau,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG078,9,Nutrisari,Nutrisari,Minuman,3,pak,Perlu cek ulang
+IMG078,10,Petai,Petai,Sayuran dan buah,1.25,kg,Perlu cek ulang
+IMG078,11,Dada fillet,Ayam fillet,Protein hewani,2.5,kg,Perlu cek ulang
+IMG079,1,Beras,Beras,Karbohidrat dan tepung,3.5,kg,Perlu cek ulang
+IMG079,2,Kecap,Kecap,Saus dan bumbu cair,1,botol,Perlu cek ulang
+IMG079,3,Selada,Selada,Sayuran dan buah,1,pak,Perlu cek ulang
+IMG079,4,Saus ABC,Saus ABC,Saus dan bumbu cair,3,botol,Perlu cek ulang
+IMG079,5,Batu es,Es batu,Bahan pendukung operasional,2,kantong,Perlu cek ulang
+IMG079,6,Telur asin,Telur asin,Protein hewani,2,piring,Perlu cek ulang
+IMG079,7,Ayam suwir,Ayam suwir,Protein hewani,1,kg,Perlu cek ulang
+IMG079,8,Emping,Emping,Bumbu dan pelengkap,0.5,kg,Perlu cek ulang
+IMG079,9,Mentimun,Timun,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG080,1,Bawang merah,Bawang merah,Bumbu dan rempah,1,kg,Perlu cek ulang
+IMG080,2,Garam,Garam,Bumbu dan rempah,2,bungkus,Perlu cek ulang
+IMG080,3,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,2,botol,Perlu cek ulang
+IMG080,4,Bakso,Bakso,Protein hewani,3,bungkus,Perlu cek ulang
+IMG080,5,Saus tomat ABC,Saus tomat ABC,Saus dan bumbu cair,3,botol,Perlu cek ulang
+IMG080,6,Sawi,Sawi hijau,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG080,7,Telor,Telur ayam,Protein hewani,3,piring,Perlu cek ulang
+IMG080,8,Saus tiram,Saus tiram,Saus dan bumbu cair,2,botol,Perlu cek ulang
+IMG080,9,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,2.25,kg,Perlu cek ulang
+IMG080,10,Saus sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2,botol,Perlu cek ulang
+IMG080,11,Sendok,Sendok plastik,Kemasan dan perlengkapan,3,pak,Perlu cek ulang
+IMG080,12,Timun,Timun,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG080,13,Daun bawang,Daun bawang,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG080,14,Bombay,Bawang bombay,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG081,1,Kopi cappucino,Cappuccino sachet,Minuman,2,pak,Perlu cek ulang
+IMG081,2,Telor asin,Telur asin,Protein hewani,1,piring,Perlu cek ulang
+IMG081,3,Dada ayam,Ayam fillet,Protein hewani,3,kg,Perlu cek ulang
+IMG081,4,Sambal matah,Sambal matah,Sambal dan olahan,3,pak,Perlu cek ulang
+IMG081,5,Tepung panir,Tepung roti,Karbohidrat dan tepung,2.5,kg,Perlu cek ulang
+IMG081,6,Seledri,Seledri,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG081,7,Telor,Telur ayam,Protein hewani,3,piring,Perlu cek ulang
+IMG081,8,Kol,Kol,Sayuran dan buah,2,kg,Perlu cek ulang
+IMG081,9,Daun bawang,Daun bawang,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG082,1,Telur,Telur ayam,Protein hewani,3,piring,Perlu cek ulang
+IMG082,2,Wortel,Wortel,Sayuran dan buah,2.5,kg,Perlu cek ulang
+IMG082,3,Sambal matah,Sambal matah,Sambal dan olahan,1,kg,Perlu cek ulang
+IMG082,4,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,1,dus,Perlu cek ulang
+IMG082,5,Nugget,Nugget ayam,Protein hewani,2,pak,Perlu cek ulang
+IMG082,6,Kerupuk,Kerupuk,Bumbu dan pelengkap,3,bks,Perlu cek ulang
+IMG082,7,Suwir ayam,Ayam suwir,Protein hewani,1.75,kg,Perlu cek ulang
+IMG082,8,Terasi,Terasi belacan,Bumbu dan rempah,1,pak,Perlu cek ulang
+IMG082,9,Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,2,dus,Perlu cek ulang
+IMG083,1,Sawi,Sawi hijau,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG083,2,Tomat,Tomat,Sayuran dan buah,3.75,kg,Perlu cek ulang
+IMG083,3,Minyak,Minyak goreng,Bahan pelengkap,1,jerigen,Perlu cek ulang
+IMG083,4,Wortel,Wortel,Sayuran dan buah,1.75,kg,Perlu cek ulang
+IMG083,5,Ayam fillet,Ayam fillet,Protein hewani,3.5,kg,Perlu cek ulang
+IMG083,6,Es batu,Es batu,Bahan pendukung operasional,5,kantong,Perlu cek ulang
+IMG083,7,Beras,Beras,Karbohidrat dan tepung,1,karung,Perlu cek ulang
+IMG083,8,Bawang merah,Bawang merah,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG083,9,Bawang bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG083,10,Kol,Kol,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG083,11,Tepung panir,Tepung roti,Karbohidrat dan tepung,1.5,kg,Perlu cek ulang
+IMG083,12,Telur,Telur ayam,Protein hewani,2,piring,Perlu cek ulang
+IMG084,1,Royco,Kaldu ayam,Bumbu dan rempah,1,bks,Perlu cek ulang
+IMG084,2,Cup,Gelas plastik,Kemasan dan perlengkapan,5,pkt,Perlu cek ulang
+IMG084,3,Sambal matah,Sambal matah,Sambal dan olahan,2,wadah,Perlu cek ulang
+IMG084,4,Kulit ayam,Kulit ayam,Protein hewani,1.25,kg,Perlu cek ulang
+IMG084,5,Emping,Emping,Bumbu dan pelengkap,0.75,kg,Perlu cek ulang
+IMG084,6,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,1,pack,Perlu cek ulang
+IMG084,7,Es batu,Es batu,Bahan pendukung operasional,1,kantong,Perlu cek ulang
+IMG084,8,Seledri,Seledri,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG084,9,Ayam fillet,Ayam fillet,Protein hewani,3,kg,Perlu cek ulang
+IMG085,1,Sawi,Sawi hijau,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG085,2,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2,dus,Perlu cek ulang
+IMG085,3,Sambal mentah,Sambal mentah,Sambal dan olahan,1,kg,Perlu cek ulang
+IMG085,4,Ayam suwir,Ayam suwir,Protein hewani,2.75,kg,Perlu cek ulang
+IMG085,5,Daun bawang,Daun bawang,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG085,6,Batu es,Es batu,Bahan pendukung operasional,4,kantong,Perlu cek ulang
+IMG085,7,Kol,Kol,Sayuran dan buah,1.75,kg,Perlu cek ulang
+IMG085,8,Bawang bombay,Bawang bombay,Bumbu dan rempah,0.25,kg,Perlu cek ulang
+IMG086,1,Emping,Emping,Bumbu dan pelengkap,0.75,kg,Perlu cek ulang
+IMG086,2,Dada fillet,Ayam fillet,Protein hewani,2,kg,Perlu cek ulang
+IMG086,3,Telur,Telur ayam,Protein hewani,3,piring,Perlu cek ulang
+IMG086,4,Daun bawang,Daun bawang,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG086,5,Milo,Milo,Minuman,1,pak,Perlu cek ulang
+IMG086,6,Bombay,Bawang bombay,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG086,7,Es batu,Es batu,Bahan pendukung operasional,2,kantong,Perlu cek ulang
+IMG086,8,Bawang merah,Bawang merah,Bumbu dan rempah,1.25,kg,Perlu cek ulang
+IMG086,9,Cabai keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG087,1,Kerupuk,Kerupuk,Bumbu dan pelengkap,2,bks,Perlu cek ulang
+IMG087,2,Keju,Keju,Bahan pelengkap,3,balang,Perlu cek ulang
+IMG087,3,Cabai keriting,Cabai merah keriting,Bumbu dan rempah,0.75,kg,Perlu cek ulang
+IMG087,4,Wortel,Wortel,Sayuran dan buah,2,kg,Perlu cek ulang
+IMG087,5,Tepung bumbu serbaguna,Tepung bumbu serbaguna,Karbohidrat dan tepung,1,bungkus,Perlu cek ulang
+IMG087,6,Es batu,Es batu,Bahan pendukung operasional,2,kantong,Perlu cek ulang
+IMG087,7,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.25,kg,Perlu cek ulang
+IMG087,8,Cup,Gelas plastik,Kemasan dan perlengkapan,2,pak,Perlu cek ulang
+IMG087,9,Minyak,Minyak goreng,Bahan pelengkap,1,jerigen,Perlu cek ulang
+IMG087,10,Sawi,Sawi hijau,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG088,1,Telur,Telur ayam,Protein hewani,2,piring,Perlu cek ulang
+IMG088,2,Seledri,Seledri,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG088,3,Nutrisari,Nutrisari,Minuman,7,pak,Perlu cek ulang
+IMG088,4,Coklat,Coklat,Minuman,1,pak,Perlu cek ulang
+IMG088,5,Daun bawang,Daun bawang,Sayuran dan buah,2,ikat,Perlu cek ulang
+IMG088,6,Ayam fillet,Ayam fillet,Protein hewani,3.25,kg,Perlu cek ulang
+IMG088,7,Ayam suwir,Ayam suwir,Protein hewani,1.75,kg,Perlu cek ulang
+IMG088,8,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,3,pack,Perlu cek ulang
+IMG088,9,Kulit ayam,Kulit ayam,Protein hewani,2.5,kg,Perlu cek ulang
+IMG089,1,Beras,Beras,Karbohidrat dan tepung,1,karung,Perlu cek ulang
+IMG089,2,Indomie goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2,dus,Perlu cek ulang
+IMG089,3,Es batu,Es batu,Bahan pendukung operasional,3,kantong,Perlu cek ulang
+IMG089,4,Kertas nasi,Kertas nasi,Kemasan dan perlengkapan,2,pak,Perlu cek ulang
+IMG089,5,Petai,Petai,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG089,6,Indomie kuah,Mi instan Indomie kuah,Karbohidrat dan tepung,1,dus,Perlu cek ulang
+IMG089,7,Ayam fillet,Ayam fillet,Protein hewani,3.75,kg,Perlu cek ulang
+IMG089,8,Kol,Kol,Sayuran dan buah,2.75,kg,Perlu cek ulang
+IMG089,9,Sambal matah,Sambal matah,Sambal dan olahan,2,wadah,Perlu cek ulang
+IMG090,1,Jeruk kecil,Jeruk kecil,Sayuran dan buah,1.5,kg,Perlu cek ulang
+IMG090,2,Aqua botol,Air mineral Aqua,Minuman,1,dus,Perlu cek ulang
+IMG090,3,Kerupuk,Kerupuk,Bumbu dan pelengkap,2.75,kg,Perlu cek ulang
+IMG090,4,Saus tiram,Saus tiram,Saus dan bumbu cair,1,kaleng,Perlu cek ulang
+IMG090,5,Petai,Petai,Sayuran dan buah,1,kg,Perlu cek ulang
+IMG090,6,Kol,Kol,Sayuran dan buah,1,buah,Perlu cek ulang
+IMG090,7,Cappuccino sachet,Cappuccino sachet,Minuman,2,pak,Perlu cek ulang
+IMG090,8,Tepung,Tepung,Karbohidrat dan tepung,1.75,kg,Perlu cek ulang
+IMG091,1,Tomat,Tomat,Sayuran dan buah,1.75,kg,Perlu cek ulang
+IMG091,2,Es batu,Es batu,Bahan pendukung operasional,3.75,kg,Perlu cek ulang
+IMG091,3,Selada,Selada,Sayuran dan buah,1,ikat,Perlu cek ulang
+IMG091,4,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,3,botol,Perlu cek ulang
+IMG091,5,Sendok garpu plastik,Sendok garpu plastik,Kemasan dan perlengkapan,1,pak,Perlu cek ulang
+IMG091,6,Sambal matah,Sambal matah,Sambal dan olahan,0.75,kg,Perlu cek ulang
+IMG091,7,Telur asin,Telur asin,Protein hewani,10,butir,Perlu cek ulang
+IMG091,8,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.75,kg,Perlu cek ulang
+IMG091,9,Kopi bubuk,Kopi bubuk,Minuman,1.75,kg,Perlu cek ulang
+IMG091,10,Kol,Kol,Sayuran dan buah,1.5,buah,Perlu cek ulang
+IMG092,1,Saus teriyaki,Saus teriyaki,Saus dan bumbu cair,2,botol,Perlu cek ulang
+IMG092,2,Sambal matah,Sambal matah,Sambal dan olahan,0.75,kg,Perlu cek ulang
+IMG092,3,Kertas bungkus nasi,Kertas nasi,Kemasan dan perlengkapan,3,bungkus,Perlu cek ulang
+IMG092,4,Bawang goreng,Bawang goreng,Bumbu dan pelengkap,0.5,kg,Perlu cek ulang
+IMG092,5,Daun bawang,Daun bawang,Sayuran dan buah,3,ikat,Perlu cek ulang
+IMG092,6,Es batu,Es batu,Bahan pendukung operasional,3,kantong,Perlu cek ulang
+IMG092,7,Tepung terigu,Tepung terigu,Karbohidrat dan tepung,1.5,kg,Perlu cek ulang
+IMG092,8,Jeruk manis,Jeruk manis,Sayuran dan buah,1.25,kg,Perlu cek ulang
+IMG092,9,Cabai merah keriting,Cabai merah keriting,Bumbu dan rempah,0.5,kg,Perlu cek ulang
+IMG075,16,Sachet,,Belum terklasifikasi,,,Perlu cek ulang
+IMG093,1,Ayam Fillet Dada,Ayam fillet,Protein hewani,3.5,kg,Anotasi sebelumnya
+IMG093,2,Bawang Merah Kupas,Bawang merah,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG093,3,Bawang Putih Kating,Bawang putih,Bumbu dan rempah,1,kg,Anotasi sebelumnya
+IMG093,4,Cabai Rawit Merah,Cabai rawit,Bumbu dan rempah,500,gr,Anotasi sebelumnya
+IMG093,5,Daun Bawang,Daun bawang,Sayuran dan buah,3,ikat,Anotasi sebelumnya
+IMG094,1,Daging Sapi Giling,Daging sapi giling,Protein hewani,2,kg,Anotasi sebelumnya
+IMG094,2,Udang Kupas Ukuran Sedang,Udang,Protein hewani,1.5,kg,Anotasi sebelumnya
+IMG094,3,Telur Ayam Negeri,Telur ayam,Protein hewani,2,piring,Anotasi sebelumnya
+IMG094,4,Jeruk Nipis,Jeruk nipis,Sayuran dan buah,500,gr,Anotasi sebelumnya
+IMG095,1,Wortel Brastagi,Wortel,Sayuran dan buah,2,kg,Anotasi sebelumnya
+IMG095,2,Kol Putih,Kol,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG095,3,Kentang Dieng,Kentang,Sayuran dan buah,3,kg,Anotasi sebelumnya
+IMG095,4,Tomat Merah,Tomat,Sayuran dan buah,1,kg,Anotasi sebelumnya
+IMG095,5,Seledri,Seledri,Sayuran dan buah,2,ikat,Anotasi sebelumnya
+IMG096,1,Ayam Utuh Potong 8,Ayam utuh potong,Protein hewani,5,ekor,Anotasi sebelumnya
+IMG096,2,Ati Ampela Bersih,Ati ampela ayam,Protein hewani,10,pasang,Anotasi sebelumnya
+IMG096,3,Ceker Ayam,Ceker ayam,Protein hewani,2,kg,Anotasi sebelumnya
+IMG097,1,Alpukat Mentega,Alpukat,Sayuran dan buah,4,kg,Anotasi sebelumnya
+IMG097,2,Pisang Kepok Kuning,Pisang,Sayuran dan buah,3,sisir,Anotasi sebelumnya
+IMG097,3,Lemon Lokal,Lemon,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG097,4,Daun Pandan,Daun pandan,Bumbu dan rempah,2,ikat,Anotasi sebelumnya
+IMG098,1,Beras Pandan Wangi,Beras,Karbohidrat dan tepung,1,karung(25 kg),Anotasi sebelumnya
+IMG098,2,Minyak Goreng Sawit,Minyak goreng,Bahan pelengkap,2,jerigen(5 ltr),Anotasi sebelumnya
+IMG098,3,Gula Pasir Putih,Gula pasir,Bumbu dan rempah,5,kg,Anotasi sebelumnya
+IMG098,4,Tepung Terigu Segitiga,Tepung terigu,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG098,5,Garam Dapur Halus,Garam,Bumbu dan rempah,4,bungkus,Anotasi sebelumnya
+IMG099,1,Tepung Maizena,Tepung maizena,Karbohidrat dan tepung,2,kotak,Anotasi sebelumnya
+IMG099,2,Tepung Tapioka,Tepung tapioka,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG099,3,Mentega Tawar (Unsalted),Margarin/mentega,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG099,4,Keju Cheddar Blok,Keju cheddar,Bahan pelengkap,4,dus,Anotasi sebelumnya
+IMG099,5,Ragi Instan,Ragi instan,Bahan pelengkap,1,box,Anotasi sebelumnya
+IMG100,1,Mie Telur Kering,Mi telur,Karbohidrat dan tepung,10,bungkus,Anotasi sebelumnya
+IMG100,2,Bihun Jagung,Bihun,Karbohidrat dan tepung,5,pack,Anotasi sebelumnya
+IMG100,3,Kecap Manis Refill,Kecap manis,Saus dan bumbu cair,3,pouch(550 ml),Anotasi sebelumnya
+IMG100,4,Saus Sambal Botol,Saus sambal,Saus dan bumbu cair,4,botol,Anotasi sebelumnya
+IMG100,5,Saus Tiram,Saus tiram,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG101,1,Minyak Goreng Pouch,Minyak goreng,Bahan pelengkap,6,liter,Anotasi sebelumnya
+IMG101,2,Gula Aren Cetak,Gula aren,Bumbu dan rempah,2.5,kg,Anotasi sebelumnya
+IMG101,3,Santan Instan Cair,Santan,Bahan pelengkap,12,pcs,Anotasi sebelumnya
+IMG101,4,Kaldu Ayam Bubuk,Kaldu ayam bubuk,Bumbu dan pelengkap,2,pack,Anotasi sebelumnya
+IMG101,5,Lada Putih Bubuk,Merica/lada bubuk,Bumbu dan rempah,1,renceng,Anotasi sebelumnya
+IMG102,1,Kacang Tanah Kupas,Kacang tanah,Bumbu dan pelengkap,2,kg,Anotasi sebelumnya
+IMG102,2,Bawang Goreng Siap Pakai,Bawang goreng,Bumbu dan pelengkap,500,gr,Anotasi sebelumnya
+IMG102,3,Kerupuk Udang Mentah,Kerupuk,Bumbu dan pelengkap,3,kg,Anotasi sebelumnya
+IMG102,4,Bihun Beras,Bihun,Karbohidrat dan tepung,4,bungkus,Anotasi sebelumnya
+IMG103,1,Susu UHT Full Cream,Susu UHT full cream,Minuman,1,karton(12 ltr),Anotasi sebelumnya
+IMG103,2,Susu Kental Manis Putih,Susu kental manis,Minuman,6,kaleng,Anotasi sebelumnya
+IMG103,3,Krimer Nabati Bubuk,Krimer,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG103,4,Es Batu Kristal,Es batu,Bahan pendukung operasional,3,ball,Anotasi sebelumnya
+IMG104,1,Biji Kopi House Blend,Biji kopi,Minuman,2,kg,Anotasi sebelumnya
+IMG104,2,Teh Hitam Tubruk,Teh hitam,Minuman,4,pack,Anotasi sebelumnya
+IMG104,3,Bubuk Matcha Murni,Bubuk matcha,Minuman,500,gr,Anotasi sebelumnya
+IMG104,4,Sirup Gula Cair (Simple Syrup),Sirup gula cair,Minuman,2,jerigen,Anotasi sebelumnya
+IMG105,1,Sirup Vanilla,Sirup vanilla,Minuman,2,botol,Anotasi sebelumnya
+IMG105,2,Sirup Caramel,Sirup caramel,Minuman,1,botol,Anotasi sebelumnya
+IMG105,3,Bubuk Cokelat (Cocoa),Bubuk coklat,Minuman,1.5,kg,Anotasi sebelumnya
+IMG105,4,Tapioca Pearl (Boba),Tapioca pearl,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG106,1,Air Mineral Galon Isi Ulang,Air mineral galon,Minuman,5,galon,Anotasi sebelumnya
+IMG106,2,Es Batu Kristal,Es batu,Bahan pendukung operasional,4,kantong,Anotasi sebelumnya
+IMG106,3,Cup Plastik 16 oz + Tutup,Gelas plastik,Kemasan dan perlengkapan,2,slop,Anotasi sebelumnya
+IMG106,4,Sedotan Steril Hitam,Sedotan,Kemasan dan perlengkapan,1,pack,Anotasi sebelumnya
+IMG107,1,Susu Evaporasi,Susu evaporasi,Minuman,4,kaleng,Anotasi sebelumnya
+IMG107,2,Keju Mozzarella,Keju mozzarella,Bahan pelengkap,1,kg,Anotasi sebelumnya
+IMG107,3,Sosis Sapi,Sosis sapi,Protein hewani,2,pack,Anotasi sebelumnya
+IMG107,4,Roti Tawar Kupas,Roti tawar,Karbohidrat dan tepung,3,bungkus,Anotasi sebelumnya
+IMG107,5,Selai Cokelat,Selai coklat,Bahan pelengkap,1,toples,Anotasi sebelumnya
+IMG108,1,Sania,Minyak goreng,Bahan pelengkap,4,pouch(2 ltr),Anotasi sebelumnya
+IMG108,2,Rose Brand,Tepung tapioka,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG108,3,Segitiga Biru,Tepung terigu,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG108,4,Refina,Garam,Bumbu dan rempah,5,bungkus,Anotasi sebelumnya
+IMG109,1,Filma,Minyak goreng,Bahan pelengkap,2,jerigen(5 ltr),Anotasi sebelumnya
+IMG109,2,Gulaku Kuning,Gula pasir,Bumbu dan rempah,6,kg,Anotasi sebelumnya
+IMG109,3,Fortune,Minyak goreng,Bahan pelengkap,3,pouch,Anotasi sebelumnya
+IMG109,4,Kencana,Minyak goreng,Bahan pelengkap,2,dus,Anotasi sebelumnya
+IMG110,1,Frisian Flag Full Cream,Susu UHT full cream,Minuman,1,karton,Anotasi sebelumnya
+IMG110,2,Indomilk Kental Manis,Susu kental manis,Minuman,8,kaleng,Anotasi sebelumnya
+IMG110,3,Rich's Non-Dairy Creamer,Krimer,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG110,4,Diamond UHT,Susu UHT,Minuman,6,liter,Anotasi sebelumnya
+IMG111,1,Bango,Kecap manis,Saus dan bumbu cair,4,pouch,Anotasi sebelumnya
+IMG111,2,ABC Sambal,Saus sambal ABC,Saus dan bumbu cair,5,botol,Anotasi sebelumnya
+IMG111,3,Royco Ayam,Kaldu ayam,Bumbu dan rempah,3,pack,Anotasi sebelumnya
+IMG111,4,Masako Sapi,Penyedap rasa,Bumbu dan pelengkap,2,renceng,Anotasi sebelumnya
+IMG112,1,Cakra Kembar,Tepung terigu,Karbohidrat dan tepung,4,kg,Anotasi sebelumnya
+IMG112,2,Maizenaku,Tepung maizena,Karbohidrat dan tepung,3,kotak,Anotasi sebelumnya
+IMG112,3,Blue Band,Margarin/mentega,Bahan pelengkap,5,kaleng,Anotasi sebelumnya
+IMG112,4,Anchor Butter,Margarin/mentega,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG113,1,Torani Vanilla,Sirup vanilla,Minuman,2,botol,Anotasi sebelumnya
+IMG113,2,Marjan Cocopandan,Sirup cocopandan,Minuman,3,botol,Anotasi sebelumnya
+IMG113,3,Bensdorp,Bubuk coklat,Minuman,1,kg,Anotasi sebelumnya
+IMG113,4,SariWangi,Teh celup,Minuman,6,pack,Anotasi sebelumnya
+IMG114,1,Indomie Goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2,dus,Anotasi sebelumnya
+IMG114,2,Burung Dara,Mi telur,Karbohidrat dan tepung,10,bungkus,Anotasi sebelumnya
+IMG114,3,Menjangan,Mi telur,Karbohidrat dan tepung,4,pack,Anotasi sebelumnya
+IMG114,4,Delmonte Chili Sc,Saus sambal,Saus dan bumbu cair,2,jerigen,Anotasi sebelumnya
+IMG115,1,Kraft Cheddar,Keju cheddar,Bahan pelengkap,6,dus,Anotasi sebelumnya
+IMG115,2,Anchor Mozzarella,Keju mozzarella,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG115,3,So Good Chicken Nugget,Nugget ayam,Protein hewani,3,pack,Anotasi sebelumnya
+IMG115,4,Kanzler Beef Cocktail,Sosis sapi,Protein hewani,4,pack,Anotasi sebelumnya
+IMG116,1,Sunpride,Pisang,Sayuran dan buah,4,sisir,Anotasi sebelumnya
+IMG116,2,Sunkist,Jeruk,Sayuran dan buah,3,kg,Anotasi sebelumnya
+IMG116,3,Aqua Galon,Air mineral galon,Minuman,6,galon,Anotasi sebelumnya
+IMG116,4,Crystaline,Air mineral,Minuman,4,dus,Anotasi sebelumnya
+IMG117,1,Tropical,Minyak goreng,Bahan pelengkap,2,pouch,Anotasi sebelumnya
+IMG117,2,Kapal Api Special,Kopi bubuk,Minuman,5,pack,Anotasi sebelumnya
+IMG117,3,Nutrijell Coklat,Jeli bubuk,Bahan pelengkap,12,sachet,Anotasi sebelumnya
+IMG117,4,Saori Saus Tiram,Saus tiram,Saus dan bumbu cair,3,botol,Anotasi sebelumnya
+IMG118,1,Bimoli,Minyak goreng,Bahan pelengkap,3,pouch(2 liter),Anotasi sebelumnya
+IMG118,2,Bogasari Lencana Merah,Tepung terigu,Karbohidrat dan tepung,5,kg,Anotasi sebelumnya
+IMG118,3,Gulaku Hijau,Gula pasir,Bumbu dan rempah,4,kg,Anotasi sebelumnya
+IMG118,4,Refina,Garam,Bumbu dan rempah,6,bungkus,Anotasi sebelumnya
+IMG119,1,SunCo,Minyak goreng,Bahan pelengkap,2,jerigen(5 ltr),Anotasi sebelumnya
+IMG119,2,Tepung Sasa,Tepung bumbu serbaguna,Karbohidrat dan tepung,4,pack,Anotasi sebelumnya
+IMG119,3,Rose Brand Ketan,Tepung ketan,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG119,4,Kapal Api Silver,Kopi bubuk,Minuman,3,pack,Anotasi sebelumnya
+IMG120,1,Segitiga Biru,Tepung terigu,Karbohidrat dan tepung,6,kg,Anotasi sebelumnya
+IMG120,2,Fermipan,Ragi instan,Bahan pelengkap,2,box,Anotasi sebelumnya
+IMG120,3,Royal Palmia,Margarin/mentega,Bahan pelengkap,4,pack,Anotasi sebelumnya
+IMG120,4,Gula Halus Claris,Gula halus,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG121,1,Fortune,Minyak goreng,Bahan pelengkap,5,pouch,Anotasi sebelumnya
+IMG121,2,Cakra Kembar Emas,Tepung terigu,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG121,3,Indomie Soto,Mi instan Indomie soto,Karbohidrat dan tepung,1,dus,Anotasi sebelumnya
+IMG121,4,Ajinomoto,Penyedap rasa,Bumbu dan pelengkap,4,pack,Anotasi sebelumnya
+IMG122,1,Maizenaku,Tepung maizena,Karbohidrat dan tepung,5,kotak,Anotasi sebelumnya
+IMG122,2,Haan,Wippy cream,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG122,3,Sania Royale,Minyak goreng,Bahan pelengkap,4,kaleng,Anotasi sebelumnya
+IMG122,4,Koko Crunch,Bubuk coklat,Minuman,2,pack,Anotasi sebelumnya
+IMG123,1,Topi Koki,Beras,Karbohidrat dan tepung,1,karung(25 kg),Anotasi sebelumnya
+IMG123,2,Raja Platinum,Beras,Karbohidrat dan tepung,2,karung(10 kg),Anotasi sebelumnya
+IMG123,3,Kacang Hijau Rose Brand,Kacang hijau,Bumbu dan pelengkap,3,kg,Anotasi sebelumnya
+IMG123,4,Wijen Putih,Wijen,Bumbu dan rempah,500,gr,Anotasi sebelumnya
+IMG124,1,Filma Margarine,Margarin/mentega,Bahan pelengkap,3,dus,Anotasi sebelumnya
+IMG124,2,Sasa Santan Cair,Santan,Bahan pelengkap,10,pcs,Anotasi sebelumnya
+IMG124,3,Bango,Kecap manis,Saus dan bumbu cair,2,botol(600 ml),Anotasi sebelumnya
+IMG124,4,Masako Ayam,Penyedap rasa,Bumbu dan pelengkap,3,pack,Anotasi sebelumnya
+IMG125,1,Greenfields Fresh Milk,Susu segar,Minuman,6,l,Anotasi sebelumnya
+IMG125,2,Carnation Evaporated,Susu evaporasi,Minuman,5,kaleng,Anotasi sebelumnya
+IMG125,3,Anchor Butter,Margarin/mentega,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG125,4,Prochiz Gold,Keju cheddar,Bahan pelengkap,4,dus,Anotasi sebelumnya
+IMG126,1,Monin Hazelnut,Sirup hazelnut,Minuman,2,btl,Anotasi sebelumnya
+IMG126,2,Oatside Barista Blend,Susu oat,Minuman,1,karton,Anotasi sebelumnya
+IMG126,3,Nescafe Classic,Kopi instan,Minuman,2,pouch,Anotasi sebelumnya
+IMG126,4,FiberCreme,Krimer,Bahan pelengkap,3,kg,Anotasi sebelumnya
+IMG127,1,Marjan Melon,Sirup melon,Minuman,4,btl,Anotasi sebelumnya
+IMG127,2,ABC Squash Orange,Sirup jeruk,Minuman,3,btl,Anotasi sebelumnya
+IMG127,3,Nutrijell Lychee,Jeli bubuk,Bahan pelengkap,10,sachet,Anotasi sebelumnya
+IMG127,4,Teh Botol Sosro,Teh botol,Minuman,2,dus,Anotasi sebelumnya
+IMG128,1,Indomilk UHT Coklat,Susu UHT coklat,Minuman,1,karton,Anotasi sebelumnya
+IMG128,2,Frisian Flag Kental Manis,Susu kental manis,Minuman,6,kaleng,Anotasi sebelumnya
+IMG128,3,Rich's Whip Topping,Whipping cream,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG128,4,Milo Activ-Go,Milo,Minuman,1.5,kg,Anotasi sebelumnya
+IMG129,1,Kraft Singles,Keju slice,Bahan pelengkap,5,pack,Anotasi sebelumnya
+IMG129,2,Yummy Mozzarella,Keju mozzarella,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG129,3,Elle & Vire Cream Cheese,Cream cheese,Bahan pelengkap,1,kg,Anotasi sebelumnya
+IMG129,4,Meiji,Susu segar,Minuman,3,dus,Anotasi sebelumnya
+IMG130,1,Sosro Celup,Teh celup,Minuman,8,pack,Anotasi sebelumnya
+IMG130,2,Tong Tji Melati,Teh melati,Minuman,4,pack,Anotasi sebelumnya
+IMG130,3,Chocolatos Drink,Minuman serbuk,Minuman,3,pack,Anotasi sebelumnya
+IMG130,4,Pop Ice,Minuman serbuk,Minuman,2,renceng,Anotasi sebelumnya
+IMG131,1,Torani Caramel,Sirup caramel,Minuman,1,botol,Anotasi sebelumnya
+IMG131,2,Le Minerale Galon,Air mineral galon,Minuman,4,galon,Anotasi sebelumnya
+IMG131,3,Cleo,Air mineral,Minuman,3,dus(240 ml),Anotasi sebelumnya
+IMG131,4,Inaco Nata De Coco,Nata de coco,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG132,1,Good Day Cappuccino,Cappuccino sachet,Minuman,4,renceng,Anotasi sebelumnya
+IMG132,2,Van Houten Cocoa,Bubuk coklat,Minuman,1,kg,Anotasi sebelumnya
+IMG132,3,Delfi,Bubuk coklat,Minuman,2,kg,Anotasi sebelumnya
+IMG132,4,Ovaltine,Bubuk coklat,Minuman,3,toples,Anotasi sebelumnya
+IMG133,1,Diamond Full Cream,Susu UHT full cream,Minuman,8,liter,Anotasi sebelumnya
+IMG133,2,Sunpride,Pisang,Sayuran dan buah,3,sisir,Anotasi sebelumnya
+IMG133,3,MyJelly,Jeli bubuk,Bahan pelengkap,6,sachet,Anotasi sebelumnya
+IMG134,1,Indofood Sambal Extra Pedas,Saus sambal,Saus dan bumbu cair,4,botol,Anotasi sebelumnya
+IMG134,2,Kewpie,Mayones,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG134,3,Kikkoman Soy Sauce,Kecap asin,Saus dan bumbu cair,1,botol,Anotasi sebelumnya
+IMG134,4,Royco Sapi,Kaldu sapi bubuk,Bumbu dan pelengkap,3,pack,Anotasi sebelumnya
+IMG135,1,Fiesta Chicken Nugget,Nugget ayam,Protein hewani,3,pack,Anotasi sebelumnya
+IMG135,2,Belfoods Sosis Ayam,Sosis ayam,Protein hewani,4,pack,Anotasi sebelumnya
+IMG135,3,Champ Bakso Sapi,Bakso,Protein hewani,2,pack,Anotasi sebelumnya
+IMG135,4,Bernardi,Sosis sapi,Protein hewani,2,pack,Anotasi sebelumnya
+IMG136,1,Lee Kum Kee Oyster Sauce,Saus tiram,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG136,2,ABC Kecap Asin,Kecap asin,Saus dan bumbu cair,3,botol,Anotasi sebelumnya
+IMG136,3,Sasa Tepung Bumbu,Tepung bumbu serbaguna,Karbohidrat dan tepung,5,pack,Anotasi sebelumnya
+IMG136,4,Lada Cap Kapal,Merica/lada bubuk,Bumbu dan rempah,2,renceng,Anotasi sebelumnya
+IMG137,1,Bimoli,Minyak goreng,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG137,2,Sedaap Goreng,Mi instan Mie Sedaap goreng,Karbohidrat dan tepung,1,dus,Anotasi sebelumnya
+IMG137,3,Kecap Bango,Kecap manis,Saus dan bumbu cair,3,,Anotasi sebelumnya
+IMG137,4,Sajiku,Tepung bumbu serbaguna,Karbohidrat dan tepung,6,,Anotasi sebelumnya
+IMG138,1,Palmvita,Margarin/mentega,Bahan pelengkap,2,,Anotasi sebelumnya
+IMG138,2,Tulip Dark Compound,Coklat compound,Bahan pelengkap,3,kg,Anotasi sebelumnya
+IMG138,3,Haan,Wippy cream,Bahan pelengkap,2,,Anotasi sebelumnya
+IMG138,4,Anchor,Margarin/mentega,Bahan pelengkap,4,,Anotasi sebelumnya
+IMG139,1,Delmonte Tomato,Saus tomat,Saus dan bumbu cair,3,,Anotasi sebelumnya
+IMG139,2,McLewis,Saus sambal,Saus dan bumbu cair,2,,Anotasi sebelumnya
+IMG139,3,Mayonnaise,Mayones,Saus dan bumbu cair,2,,Anotasi sebelumnya
+IMG139,4,Saori Saus Tiram,Saus tiram,Saus dan bumbu cair,4,,Anotasi sebelumnya
+IMG140,1,Nugget,Nugget ayam,Protein hewani,3,,Anotasi sebelumnya
+IMG140,2,Rose Brand,Tepung tapioka,Karbohidrat dan tepung,5,kg,Anotasi sebelumnya
+IMG140,3,Filma,Minyak goreng,Bahan pelengkap,3,,Anotasi sebelumnya
+IMG140,4,Gula Pasir,Gula pasir,Bumbu dan rempah,3,kg,Anotasi sebelumnya
+IMG141,1,Tepung Kentucky,Tepung bumbu serbaguna,Karbohidrat dan tepung,4,,Anotasi sebelumnya
+IMG141,2,MamaSuka,Mayones,Saus dan bumbu cair,2,,Anotasi sebelumnya
+IMG141,3,Bango,Kecap manis,Saus dan bumbu cair,2,,Anotasi sebelumnya
+IMG141,4,Royco Ayam,Kaldu ayam,Bumbu dan rempah,2,,Anotasi sebelumnya
+IMG142,1,Tropical,Minyak goreng,Bahan pelengkap,4,,Anotasi sebelumnya
+IMG142,2,Segitiga Biru,Tepung terigu,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG142,3,Frisian Flag,Susu kental manis,Minuman,4,kaleng,Anotasi sebelumnya
+IMG142,4,Kraft Cheddar,Keju cheddar,Bahan pelengkap,3,,Anotasi sebelumnya
+IMG143,1,Minyak Goreng Bimoli,Minyak goreng,Bahan pelengkap,3,,Anotasi sebelumnya
+IMG143,2,Terigu Segitiga Biru,Tepung terigu,Karbohidrat dan tepung,5,kg,Anotasi sebelumnya
+IMG143,3,Gula Pasir,Gula pasir,Bumbu dan rempah,4,kg,Anotasi sebelumnya
+IMG143,4,Garam Halus,Garam,Bumbu dan rempah,5,,Anotasi sebelumnya
+IMG144,1,Beras,Beras,Karbohidrat dan tepung,1,karung,Anotasi sebelumnya
+IMG144,2,Minyak SunCo,Minyak goreng,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG144,3,Kecap Bango,Kecap manis,Saus dan bumbu cair,3,,Anotasi sebelumnya
+IMG144,4,Kaldu Ayam Royco,Kaldu ayam,Bumbu dan rempah,2,pack,Anotasi sebelumnya
+IMG145,1,Tepung Tapioka,Tepung tapioka,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG145,2,Tepung Maizena,Tepung maizena,Karbohidrat dan tepung,4,kotak,Anotasi sebelumnya
+IMG145,3,Saus Sambal,Saus sambal,Saus dan bumbu cair,5,botol,Anotasi sebelumnya
+IMG145,4,Masako Sapi,Penyedap rasa,Bumbu dan pelengkap,3,renceng,Anotasi sebelumnya
+IMG146,1,Minyak Goreng Sania,Minyak goreng,Bahan pelengkap,4,ltr,Anotasi sebelumnya
+IMG146,2,Tepung Terigu,Tepung terigu,Karbohidrat dan tepung,4,kg,Anotasi sebelumnya
+IMG146,3,Santan Cair,Santan,Bahan pelengkap,12,pcs,Anotasi sebelumnya
+IMG146,4,Saus Tiram,Saus tiram,Saus dan bumbu cair,3,botol,Anotasi sebelumnya
+IMG147,1,Beras,Beras,Karbohidrat dan tepung,2,karung,Anotasi sebelumnya
+IMG147,2,Gula Aren,Gula aren,Bumbu dan rempah,3,kg,Anotasi sebelumnya
+IMG147,3,Lada Putih Bubuk,Merica/lada bubuk,Bumbu dan rempah,2,renceng,Anotasi sebelumnya
+IMG148,1,Minyak Goreng,Minyak goreng,Bahan pelengkap,3,pouch,Anotasi sebelumnya
+IMG148,2,Gula Pasir,Gula pasir,Bumbu dan rempah,5,kg,Anotasi sebelumnya
+IMG148,3,Indomie Goreng,Mi instan Indomie goreng,Karbohidrat dan tepung,2,dus,Anotasi sebelumnya
+IMG148,4,Kecap Manis,Kecap manis,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG149,1,Blue Band,Margarin/mentega,Bahan pelengkap,4,kaleng,Anotasi sebelumnya
+IMG149,2,Terigu,Tepung terigu,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG149,3,Bawang Goreng,Bawang goreng,Bumbu dan pelengkap,500,gr,Anotasi sebelumnya
+IMG149,4,Saus Tomat,Saus tomat,Saus dan bumbu cair,3,botol,Anotasi sebelumnya
+IMG150,1,Minyak Goreng Filma,Minyak goreng,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG150,2,Bihun Jagung,Bihun,Karbohidrat dan tepung,6,pack,Anotasi sebelumnya
+IMG150,3,Mayonnaise Maestro,Mayones,Saus dan bumbu cair,2,pouch,Anotasi sebelumnya
+IMG150,4,Kaldu Jamur,Kaldu jamur,Bumbu dan pelengkap,2,pack,Anotasi sebelumnya
+IMG151,1,Beras Pandan Wangi,Beras,Karbohidrat dan tepung,1,karung,Anotasi sebelumnya
+IMG151,2,Gula Halus Claris,Gula halus,Bumbu dan rempah,2,kg,Anotasi sebelumnya
+IMG151,3,Tepung Ketan Rose Brand,Tepung ketan,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG151,4,Ragi Instan Fermipan,Ragi instan,Bahan pelengkap,2,box,Anotasi sebelumnya
+IMG152,1,Saus Sambal Indofood,Saus sambal,Saus dan bumbu cair,4,btl,Anotasi sebelumnya
+IMG152,2,Mayonnaise Kewpie,Mayones,Saus dan bumbu cair,2,btl,Anotasi sebelumnya
+IMG152,3,Kecap Manis Sedaap,Kecap manis,Saus dan bumbu cair,3,pouch,Anotasi sebelumnya
+IMG152,4,Tepung Bumbu Kobe,Tepung bumbu serbaguna,Karbohidrat dan tepung,5,pack,Anotasi sebelumnya
+IMG153,1,Minyak Goreng Tropical,Minyak goreng,Bahan pelengkap,5,pouch,Anotasi sebelumnya
+IMG153,2,Gula Pasir Gulaku Kuning,Gula pasir,Bumbu dan rempah,6,kg,Anotasi sebelumnya
+IMG153,3,Mie Telur Burung Dara,Mi telur,Karbohidrat dan tepung,8,bks,Anotasi sebelumnya
+IMG153,4,Garam Dapur,Garam,Bumbu dan rempah,4,bks,Anotasi sebelumnya
+IMG154,1,Tepung Terigu,Tepung terigu,Karbohidrat dan tepung,8,kg,Anotasi sebelumnya
+IMG154,2,Margarin Palmia,Margarin/mentega,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG154,3,Saus Tiram,Saus tiram,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG154,4,Kecap Asin,Kecap asin,Saus dan bumbu cair,1,botol,Anotasi sebelumnya
+IMG155,1,Bimoli,Minyak goreng,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG155,2,Kacang Tanah Kupas,Kacang tanah,Bumbu dan pelengkap,2.5,kg,Anotasi sebelumnya
+IMG155,3,Santan Instan,Santan,Bahan pelengkap,10,pcs,Anotasi sebelumnya
+IMG155,4,Bumbu Racik,Penyedap rasa,Bumbu dan pelengkap,3,renceng,Anotasi sebelumnya
+IMG156,1,Gula Pasir Putih,Gula pasir,Bumbu dan rempah,4,kg,Anotasi sebelumnya
+IMG156,2,Tepung Tapioka,Tepung tapioka,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG156,3,Kerupuk Udang Mentah,Kerupuk,Bumbu dan pelengkap,3,kg,Anotasi sebelumnya
+IMG156,4,Minyak Goreng SunCo,Minyak goreng,Bahan pelengkap,3,pouch,Anotasi sebelumnya
+IMG157,1,Beras Putih,Beras,Karbohidrat dan tepung,25,kg,Anotasi sebelumnya
+IMG157,2,Minyak Goreng Sania,Minyak goreng,Bahan pelengkap,3,dus,Anotasi sebelumnya
+IMG157,3,Kecap Manis Bango,Kecap manis,Saus dan bumbu cair,4,botol,Anotasi sebelumnya
+IMG157,4,Saus Sambal McLewis,Saus sambal,Saus dan bumbu cair,2,jerigen,Anotasi sebelumnya
+IMG158,1,Susu UHT Full Cream Greenfields,Susu UHT full cream,Minuman,6,liter,Anotasi sebelumnya
+IMG158,2,Susu Kental Manis Indomilk,Susu kental manis,Minuman,8,kaleng,Anotasi sebelumnya
+IMG158,3,Krimer Nabati FiberCreme,Krimer,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG158,4,Sirup Vanilla Monin,Sirup vanilla,Minuman,2,botol,Anotasi sebelumnya
+IMG159,1,Susu Oat Oatside Barista Blend,Susu oat,Minuman,1,karton,Anotasi sebelumnya
+IMG159,2,Kopi Instan Nescafe Classic,Kopi instan,Minuman,2,pouch,Anotasi sebelumnya
+IMG159,3,Sirup Caramel Torani,Sirup caramel,Minuman,1,botol,Anotasi sebelumnya
+IMG159,4,Bubuk Cokelat Van Houten,Bubuk coklat,Minuman,1,kg,Anotasi sebelumnya
+IMG160,1,Keju Cheddar Kraft,Keju cheddar,Bahan pelengkap,5,dus,Anotasi sebelumnya
+IMG160,2,Keju Mozzarella Anchor,Keju mozzarella,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG160,3,Mentega Tawar Anchor,Margarin/mentega,Bahan pelengkap,3,pack,Anotasi sebelumnya
+IMG160,4,Susu Evaporasi Carnation,Susu evaporasi,Minuman,4,kaleng,Anotasi sebelumnya
+IMG161,1,Sirup Cocopandan Marjan,Sirup cocopandan,Minuman,4,botol,Anotasi sebelumnya
+IMG161,2,Jeli Bubuk Nutrijell,Jeli bubuk,Bahan pelengkap,12,sachet,Anotasi sebelumnya
+IMG161,3,Nata De Coco Inaco,Nata de coco,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG161,4,Air Mineral Galon Aqua,Air mineral galon,Minuman,5,galon,Anotasi sebelumnya
+IMG162,1,Susu UHT Coklat Indomilk,Susu UHT coklat,Minuman,1,karton,Anotasi sebelumnya
+IMG162,2,Susu Kental Manis Frisian Flag,Susu kental manis,Minuman,6,kaleng,Anotasi sebelumnya
+IMG162,3,Whipping Cream Rich's,Whipping cream,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG162,4,Bubuk Cokelat Delfi,Bubuk coklat,Minuman,1.5,kg,Anotasi sebelumnya
+IMG163,1,Cream Cheese Elle & Vire,Cream cheese,Bahan pelengkap,1,kg,Anotasi sebelumnya
+IMG163,2,Cokelat Compound Tulip,Coklat compound,Bahan pelengkap,3,kg,Anotasi sebelumnya
+IMG163,3,Margarin Palmvita,Margarin/mentega,Bahan pelengkap,2,kaleng,Anotasi sebelumnya
+IMG163,4,Keju Cheddar Prochiz,Keju cheddar,Bahan pelengkap,4,dus,Anotasi sebelumnya
+IMG164,1,Teh Celup Sosro,Teh celup,Minuman,8,pack,Anotasi sebelumnya
+IMG164,2,Teh Melati Tong Tji,Teh melati,Minuman,4,pack,Anotasi sebelumnya
+IMG164,3,Minuman Serbuk Chocolatos,Minuman serbuk,Minuman,3,pack,Anotasi sebelumnya
+IMG164,4,Susu Bubuk Milo,Milo,Minuman,2,kg,Anotasi sebelumnya
+IMG165,1,Air Mineral Galon Le Minerale,Air mineral galon,Minuman,4,galon,Anotasi sebelumnya
+IMG165,2,Air Kemasan Dus Cleo,Air mineral,Minuman,3,dus,Anotasi sebelumnya
+IMG165,3,Sirup Jeruk ABC Squash,Sirup jeruk,Minuman,3,botol,Anotasi sebelumnya
+IMG165,4,Es Batu Kristal,Es batu,Bahan pendukung operasional,3,ball,Anotasi sebelumnya
+IMG166,1,Susu UHT Full Cream,Susu UHT full cream,Minuman,8,ltr,Anotasi sebelumnya
+IMG166,2,Susu Kental Manis,Susu kental manis,Minuman,4,klg,Anotasi sebelumnya
+IMG166,3,Jeli Bubuk MyJelly,Jeli bubuk,Bahan pelengkap,6,sachet,Anotasi sebelumnya
+IMG166,4,Bubuk Coklat,Bubuk coklat,Minuman,500,gr,Anotasi sebelumnya
+IMG167,1,Kopi Bubuk,Kopi bubuk,Minuman,4,pack,Anotasi sebelumnya
+IMG167,2,Kopi Good Day,Cappuccino sachet,Minuman,3,renceng,Anotasi sebelumnya
+IMG167,3,Krimer Bubuk,Krimer,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG167,4,Sirup Gula Cair,Sirup gula cair,Minuman,2,jerigen,Anotasi sebelumnya
+IMG168,1,Keju Slice,Keju slice,Bahan pelengkap,5,pack,Anotasi sebelumnya
+IMG168,2,Keju Mozzarella,Keju mozzarella,Bahan pelengkap,1.5,kg,Anotasi sebelumnya
+IMG168,3,Mentega,Margarin/mentega,Bahan pelengkap,3,kaleng,Anotasi sebelumnya
+IMG168,4,Susu Evaporasi,Susu evaporasi,Minuman,3,kaleng,Anotasi sebelumnya
+IMG169,1,Bubuk Cokelat Ovaltine,Bubuk coklat,Minuman,2,toples,Anotasi sebelumnya
+IMG169,2,Sirup Marjan,Sirup,Minuman,2,botol,Anotasi sebelumnya
+IMG169,3,Susu UHT,Susu UHT,Minuman,6,liter,Anotasi sebelumnya
+IMG169,4,Bubuk Kopi,Kopi bubuk,Minuman,2,pack,Anotasi sebelumnya
+IMG170,1,Teh Hitam SariWangi,Teh celup,Minuman,6,pack,Anotasi sebelumnya
+IMG170,2,Biji Kopi House Blend,Biji kopi,Minuman,2,kg,Anotasi sebelumnya
+IMG170,3,Susu Kental Manis,Susu kental manis,Minuman,5,kaleng,Anotasi sebelumnya
+IMG170,4,Es Batu Kristal,Es batu,Bahan pendukung operasional,4,kantong,Anotasi sebelumnya
+IMG171,1,Teh Botol Sosro,Teh botol,Minuman,2,dus,Anotasi sebelumnya
+IMG171,2,Sirup Marjan,Sirup,Minuman,3,botol,Anotasi sebelumnya
+IMG171,3,Nata De Coco,Nata de coco,Bahan pelengkap,1,jerigen,Anotasi sebelumnya
+IMG171,4,Gula Pasir,Gula pasir,Bumbu dan rempah,3,kg,Anotasi sebelumnya
+IMG172,1,Mentega Tawar Anchor,Margarin/mentega,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG172,2,Keju Cheddar Kraft,Keju cheddar,Bahan pelengkap,3,dus,Anotasi sebelumnya
+IMG172,3,Susu UHT Greenfields,Susu UHT,Minuman,4,liter,Anotasi sebelumnya
+IMG172,4,Tepung Terigu,Tepung terigu,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG173,1,Susu Oat Oatside,Susu oat,Minuman,6,liter,Anotasi sebelumnya
+IMG173,2,Sirup Caramel,Sirup caramel,Minuman,2,botol,Anotasi sebelumnya
+IMG173,3,Kopi Bubuk,Kopi bubuk,Minuman,1.5,kg,Anotasi sebelumnya
+IMG173,4,Krimer Nabati,Krimer,Bahan pelengkap,1,kg,Anotasi sebelumnya
+IMG174,1,Susu Kental Manis Indomilk,Susu kental manis,Minuman,4,kaleng,Anotasi sebelumnya
+IMG174,2,Teh Celup,Teh celup,Minuman,5,pack,Anotasi sebelumnya
+IMG174,3,Gula Pasir Gulaku,Gula pasir,Bumbu dan rempah,2,kg,Anotasi sebelumnya
+IMG174,4,Air Galon,Air mineral galon,Minuman,3,galon,Anotasi sebelumnya
+IMG175,1,Nugget Ayam Fiesta,Nugget ayam,Protein hewani,3,pack,Anotasi sebelumnya
+IMG175,2,Sosis Ayam Belfoods,Sosis ayam,Protein hewani,4,pack,Anotasi sebelumnya
+IMG175,3,Bakso Sapi Champ,Bakso,Protein hewani,2,pack,Anotasi sebelumnya
+IMG175,4,Sosis Sapi Bernardi,Sosis sapi,Protein hewani,2,pack,Anotasi sebelumnya
+IMG176,1,Nugget Ayam So Good,Nugget ayam,Protein hewani,4,pack,Anotasi sebelumnya
+IMG176,2,Sosis Sapi Kanzler,Sosis sapi,Protein hewani,3,pack,Anotasi sebelumnya
+IMG176,3,Minyak Goreng Sania,Minyak goreng,Bahan pelengkap,2,pouch,Anotasi sebelumnya
+IMG176,4,Saus Sambal ABC,Saus sambal ABC,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG177,1,Ayam Fillet Dada,Ayam fillet,Protein hewani,3,kg,Anotasi sebelumnya
+IMG177,2,Bawang Merah Kupas,Bawang merah,Bumbu dan rempah,1.5,kg,Anotasi sebelumnya
+IMG177,3,Cabai Rawit Merah,Cabai rawit,Bumbu dan rempah,500,gr,Anotasi sebelumnya
+IMG177,4,Daun Bawang,Daun bawang,Sayuran dan buah,3,ikat,Anotasi sebelumnya
+IMG178,1,Daging Sapi Giling,Daging sapi giling,Protein hewani,2,kg,Anotasi sebelumnya
+IMG178,2,Telur Ayam Negeri,Telur ayam,Protein hewani,2,piring,Anotasi sebelumnya
+IMG178,3,Bawang Putih Kating,Bawang putih,Bumbu dan rempah,1,kg,Anotasi sebelumnya
+IMG178,4,Jeruk Nipis,Jeruk nipis,Sayuran dan buah,500,gr,Anotasi sebelumnya
+IMG179,1,Pisang Sunpride,Pisang,Sayuran dan buah,4,sisir,Anotasi sebelumnya
+IMG179,2,Jeruk Sunkist,Jeruk,Sayuran dan buah,3,kg,Anotasi sebelumnya
+IMG179,3,Alpukat Mentega,Alpukat,Sayuran dan buah,2.5,kg,Anotasi sebelumnya
+IMG179,4,Daun Pandan,Daun pandan,Bumbu dan rempah,2,ikat,Anotasi sebelumnya
+IMG180,1,Wortel Brastagi,Wortel,Sayuran dan buah,2,kg,Anotasi sebelumnya
+IMG180,2,Kentang Dieng,Kentang,Sayuran dan buah,3,kg,Anotasi sebelumnya
+IMG180,3,Tomat Merah,Tomat,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG180,4,Seledri,Seledri,Sayuran dan buah,2,ikat,Anotasi sebelumnya
+IMG181,1,Ayam Utuh Potong 8,Ayam utuh potong,Protein hewani,5,ekor,Anotasi sebelumnya
+IMG181,2,Ati Ampela Ayam,Ati ampela ayam,Protein hewani,10,pasang,Anotasi sebelumnya
+IMG181,3,Ceker Ayam,Ceker ayam,Protein hewani,2,kg,Anotasi sebelumnya
+IMG181,4,Tepung Bumbu Sasa,Tepung bumbu serbaguna,Karbohidrat dan tepung,3,pack,Anotasi sebelumnya
+IMG182,1,Minyak Goreng Bimoli,Minyak goreng,Bahan pelengkap,3,pouch,Anotasi sebelumnya
+IMG182,2,Nugget Ayam Fiesta,Nugget ayam,Protein hewani,2,pack,Anotasi sebelumnya
+IMG182,3,Bawang Merah,Bawang merah,Bumbu dan rempah,1,kg,Anotasi sebelumnya
+IMG182,4,Kecap Manis Bango,Kecap manis,Saus dan bumbu cair,2,pouch,Anotasi sebelumnya
+IMG183,1,Beras Topi Koki,Beras,Karbohidrat dan tepung,1,karung,Anotasi sebelumnya
+IMG183,2,Sosis Ayam Belfoods,Sosis ayam,Protein hewani,3,pack,Anotasi sebelumnya
+IMG183,3,Kol Putih,Kol,Sayuran dan buah,1.5,kg,Anotasi sebelumnya
+IMG183,4,Saus Tiram Saori,Saus tiram,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG184,1,Gula Pasir Gulaku,Gula pasir,Bumbu dan rempah,3,kg,Anotasi sebelumnya
+IMG184,2,Telur Ayam Negeri,Telur ayam,Protein hewani,1,piring,Anotasi sebelumnya
+IMG184,3,Cabai Merah Keriting,Cabai merah keriting,Bumbu dan rempah,1,kg,Anotasi sebelumnya
+IMG184,4,Minyak Goreng Filma,Minyak goreng,Bahan pelengkap,2,pouch,Anotasi sebelumnya
+IMG185,1,Keju Mozzarella Anchor,Keju mozzarella,Bahan pelengkap,2,kg,Anotasi sebelumnya
+IMG185,2,Ayam Fillet Dada,Ayam fillet,Protein hewani,4,kg,Anotasi sebelumnya
+IMG185,3,Mayonnaise Kewpie,Mayones,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG185,4,Tepung Terigu Segitiga Biru,Tepung terigu,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG186,1,Mentega Blue Band,Margarin/mentega,Bahan pelengkap,2,kaleng,Anotasi sebelumnya
+IMG186,2,Bakso Sapi Champ,Bakso,Protein hewani,2,pack,Anotasi sebelumnya
+IMG186,3,Bawang Putih,Bawang putih,Bumbu dan rempah,1,kg,Anotasi sebelumnya
+IMG186,4,Royco Kaldu Ayam,Kaldu ayam,Bumbu dan rempah,2,pack,Anotasi sebelumnya
+IMG187,1,Minyak Grg SunCo,Minyak goreng,Bahan pelengkap,2,jerigen,Anotasi sebelumnya
+IMG187,2,Pisang Sunpride,Pisang,Sayuran dan buah,3,sisir,Anotasi sebelumnya
+IMG187,3,Susu UHT Greenfields,Susu UHT,Minuman,4,lt,Anotasi sebelumnya
+IMG187,4,Gula Pasir,Gula pasir,Bumbu dan rempah,2,kg,Anotasi sebelumnya
+IMG188,1,Sosis Sapi Kanzler,Sosis sapi,Protein hewani,2,pack,Anotasi sebelumnya
+IMG188,2,Terigu Cakra Kembar,Tepung terigu,Karbohidrat dan tepung,3,kg,Anotasi sebelumnya
+IMG188,3,Kecap Manis Bango,Kecap manis,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG188,4,Garam Refina,Garam,Bumbu dan rempah,3,bungkus,Anotasi sebelumnya
+IMG189,1,Daging Sapi Giling,Daging sapi giling,Protein hewani,1.5,kg,Anotasi sebelumnya
+IMG189,2,Beras Pandan Wangi,Beras,Karbohidrat dan tepung,10,kg,Anotasi sebelumnya
+IMG189,3,Saus Sambal ABC,Saus sambal ABC,Saus dan bumbu cair,3,botol,Anotasi sebelumnya
+IMG189,4,Daun Bawang,Daun bawang,Sayuran dan buah,3,ikat,Anotasi sebelumnya
+IMG190,1,Susu Kental Manis,Susu kental manis,Minuman,5,kaleng,Anotasi sebelumnya
+IMG190,2,Nugget Ayam,Nugget ayam,Protein hewani,2,pack,Anotasi sebelumnya
+IMG190,3,Minyak Goreng Sania,Minyak goreng,Bahan pelengkap,3,pouch,Anotasi sebelumnya
+IMG190,4,Teh Celup Sosro,Teh celup,Minuman,4,pack,Anotasi sebelumnya
+IMG191,1,Tepung Tapioka Rose Brand,Tepung tapioka,Karbohidrat dan tepung,2,kg,Anotasi sebelumnya
+IMG191,2,Telur Ayam,Telur ayam,Protein hewani,2,piring,Anotasi sebelumnya
+IMG191,3,Margarin Royal Palmia,Margarin/mentega,Bahan pelengkap,2,pack,Anotasi sebelumnya
+IMG191,4,Saus Tomat Delmonte,Saus tomat,Saus dan bumbu cair,2,botol,Anotasi sebelumnya
+IMG192,1,Minyak Goreng Bimoli,Minyak goreng,Bahan pelengkap,4,pouch,Anotasi sebelumnya
+IMG192,2,Keju Cheddar Kraft,Keju cheddar,Bahan pelengkap,2,dus,Anotasi sebelumnya
+IMG192,3,Ayam Fillet Dada,Ayam fillet,Protein hewani,2.5,kg,Anotasi sebelumnya
+IMG192,4,Gula Pasir Gulaku,Gula pasir,Bumbu dan rempah,3,kg,Anotasi sebelumnya

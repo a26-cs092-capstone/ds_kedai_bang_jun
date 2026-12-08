@@ -31,28 +31,28 @@ Repo ini berisi pekerjaan tim Data Science untuk aplikasi pencatatan stok bahan 
 | Transaksi stok | `Kedai_Bang_Jun_Data_Science/00_INPUT/transaksi_stok_kedai_bang_jun_90_hari_final.csv` | 4.800 transaksi keluar-masuk stok, 69 bahan, 90 hari                                        |
 | Master bahan   | `.../00_INPUT/master_bahan_baku_kedai_bang_jun_final.csv`                              | Nama, kategori, satuan, dan sumber informasi tiap bahan                                     |
 | Kamus asumsi   | `.../00_INPUT/kamus_assumption_id_kedai_bang_jun.csv`                                  | Arti setiap kode `assumption_id`                                                            |
-| Menu           | `.../00_INPUT/[folder menu]/`                                                          | `master_menu.csv` dan `resep_menu_sintetis.csv` (takaran perkiraan, bukan resep dari owner) |
-| Nota           | `.../00_INPUT/[folder nota]/`                                                          | 192 foto nota, 4 tabel anotasi, dan `petunjuk.txt`                                          |
+| Menu           | `.../00_INPUT/MENU/`                                                                   | `master_menu.csv` dan `resep_menu_sintetis.csv` (takaran perkiraan, bukan resep dari owner) |
+| Nota           | `.../00_INPUT/NOTA/`                                                                   | 192 foto nota, 4 tabel anotasi, dan `petunjuk.txt`                                          |
 
 ## Cara Menjalankan
 
 **Analisis stok (wrangling dan EDA)**
 
-1. Jalankan `data_wrangling/data_wrangling.ipynb` (Run All). Hasilnya tersimpan di `data_wrangling/hasil_wrangling/`.
-2. Jalankan `eda/eda.ipynb` (Run All). Hasilnya tersimpan di `eda/hasil_eda/`.
+1. Jalankan `02_data_wrangling/data_wrangling.ipynb` (Run All). Hasilnya tersimpan di `02_data_wrangling/hasil_wrangling/`.
+2. Jalankan `03_eda/eda.ipynb` (Run All). Hasilnya tersimpan di `03_eda/hasil_eda/`.
 
-**Dataset model dan pemodelan:** ikuti README di `Kedai_Bang_Jun_Data_Science/`.
+**Dataset model dan pemodelan:** ikuti README di `04_modeling_stok/`.
 
 Library: pandas, NumPy, matplotlib, openpyxl, scikit-learn, dan joblib.
 
 ## Untuk Full-stack (FS)
 
-| Kebutuhan                           | File                                                                                                                                |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Isi tabel transaksi di database uji | `transaksi_stok_kedai_bang_jun_90_hari_final.csv`                                                                                   |
-| Isi tabel bahan                     | `master_bahan_baku_kedai_bang_jun_final.csv`                                                                                        |
-| Fitur pengingat stok                | `eda/hasil_eda/hasil_eda.xlsx`, sheet `p2_jadwal_usulan` (titik beli ulang dan jumlah beli untuk 5 bahan utama)                     |
-| Dashboard                           | `data_wrangling/hasil_wrangling/` (`saldo_harian`, `pemakaian_harian`) dan `eda/hasil_eda/` (`p1_bahan_rusak`, `p3_pareto_90_hari`) |
+| Kebutuhan                           | File                                                                                                                                      |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Isi tabel transaksi di database uji | `transaksi_stok_kedai_bang_jun_90_hari_final.csv`                                                                                         |
+| Isi tabel bahan                     | `master_bahan_baku_kedai_bang_jun_final.csv`                                                                                              |
+| Fitur pengingat stok                | `03_eda/hasil_eda/hasil_eda.xlsx`, sheet `p2_jadwal_usulan` (titik beli ulang dan jumlah beli untuk 5 bahan utama)                        |
+| Dashboard                           | `02_data_wrangling/hasil_wrangling/` (`saldo_harian`, `pemakaian_harian`) dan `03_eda/hasil_eda/` (`p1_bahan_rusak`, `p3_pareto_90_hari`) |
 
 **Pilihan nilai kolom**
 
@@ -66,14 +66,14 @@ Aplikasi menghitung saldo sendiri dari transaksi, jadi tabel `saldo_harian` hany
 
 ### a. Prediksi status stok (klasifikasi)
 
-| Item                             | Keterangan                                                                                                               |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Data                             | `Kedai_Bang_Jun_Data_Science/02_OUTPUT/train.csv` (4.262 baris) dan `test.csv` (1.863 baris), dibagi berdasarkan tanggal |
-| Target                           | `target_stock_status_next_day`: `AMAN`, `MENIPIS`, `SEGERA_BELI` (status stok besok)                                     |
-| **Jangan dipakai sebagai fitur** | Semua kolom berawalan `target_`, termasuk `target_days_of_stock_next_day` dan `target_label_basis_next_day`              |
-| Model yang sudah ada             | `03_MODELING/model_status_stok_h1.joblib` (Random Forest)                                                                |
-| Hasil di data test               | Accuracy 0,826; Macro F1 0,694. Kelas `SEGERA_BELI`: precision 0,379, recall 0,674                                       |
-| Detail                           | `03_MODELING/Laporan_Pemodelan_ML.md`                                                                                    |
+| Item                             | Keterangan                                                                                                    |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Data                             | `04_modeling_stok/02_OUTPUT/train.csv` (4.262 baris) dan `test.csv` (1.863 baris), dibagi berdasarkan tanggal |
+| Target                           | `target_stock_status_next_day`: `AMAN`, `MENIPIS`, `SEGERA_BELI` (status stok besok)                          |
+| **Jangan dipakai sebagai fitur** | Semua kolom berawalan `target_`, termasuk `target_days_of_stock_next_day` dan `target_label_basis_next_day`   |
+| Model yang sudah ada             | `04_modeling_stok/03_MODELING/model_status_stok_h1.joblib` (Random Forest)                                    |
+| Hasil di data test               | Accuracy 0,826; Macro F1 0,694. Kelas `SEGERA_BELI`: precision 0,379, recall 0,674                            |
+| Detail                           | `04_modeling_stok/03_MODELING/Laporan_Pemodelan_ML.md`                                                        |
 
 Hal yang perlu diperhatikan:
 
@@ -98,13 +98,13 @@ Hal yang perlu diperhatikan:
 
 ## Hasil Utama
 
-Temuan dan rekomendasi untuk 3 pertanyaan bisnis ada di **[`eda/laporan_eda.md`](eda/laporan_eda.md)**:
+Temuan dan rekomendasi untuk 3 pertanyaan bisnis ada di **[`03_eda/laporan_eda.md`](eda/laporan_eda.md)**:
 
 1. Bahan yang paling sering rusak adalah sayuran, yaitu 85% dari 68 kejadian.
 2. Aturan "cek stok saat tutup, beli besok kalau sudah sedikit" menghilangkan hari stok di bawah batas aman (24 kali menjadi 0).
 3. Belanja bahan selain ayam cukup 4 kali seminggu, sehingga hari belanja berkurang 40%.
 
-Hasil model ada di `Kedai_Bang_Jun_Data_Science/03_MODELING/Laporan_Pemodelan_ML.md`.
+Hasil model ada di `04_modeling_stok/03_MODELING/Laporan_Pemodelan_ML.md`.
 
 ## Keterbatasan
 

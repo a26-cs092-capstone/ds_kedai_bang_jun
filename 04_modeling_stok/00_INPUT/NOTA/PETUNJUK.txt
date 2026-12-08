@@ -2,18 +2,18 @@ DATASET NOTA KEDAI BANG JUN
 
 ISI FOLDER
 - foto/                  : 192 foto nota, nama IMG001.jpg sampai IMG192.jpg.
-- tabel/indeks_foto.csv  : hubungan ID foto, nama file, dan tanggal nota (192 baris).
-- tabel/ground_truth.csv : isi tiap nota per baris barang (1.230 baris). isinya ama barang, nama standar, kategori, jumlah, dan satuan.
-- tabel/master_bahan.csv : daftar nama standar dan kategori (142 bahan).
-- tabel/variasi_nama.csv : variasi tulisan yang dipetakan ke nama standar (300 baris).
+- tabel/indeks_foto_revisi.csv  : hubungan ID foto, nama file, dan tanggal nota (192 baris).
+- tabel/ground_truth_revisi.csv : isi tiap nota per baris barang (1.230 baris). isinya ama barang, nama standar, kategori, jumlah, dan satuan.
+- tabel/master_bahan_revisi.csv : daftar nama standar dan kategori (143 bahan).
+- tabel/variasi_nama_revisi.csv : variasi tulisan yang dipetakan ke nama standar (313 baris).
 
 KOLOM PADA FILE
-indeks_foto.csv
+indeks_foto_revisi.csv
 - image_id     : ID foto (IMG001 dst.).
 - nama_file    : nama file foto di folder foto/.
 - tanggal_nota : tanggal pada nota, format YYYY-MM-DD. Kosong bila nota tidak mencantumkan tanggal.
  
-ground_truth.csv
+ground_truth_revisi.csv
 - image_id      : menghubungkan baris dengan foto (lihat indeks_foto.csv).
 - baris         : urutan barang pada satu nota (mulai dari 1).
 - nama_di_nota  : tulisan barang persis seperti pada nota, termasuk singkatan dan typo.
@@ -23,9 +23,16 @@ ground_truth.csv
 - satuan        : satuan sesuai tulisan pada nota. Kosong bila nota tidak menuliskan satuan.
 - status_label  : tingkat kepastian baris (lihat bagian STATUS LABEL).
  
-master_bahan.csv   : nama_standar, kategori.
+master_bahan_revisi.csv   : nama_standar, kategori.
 
-variasi_nama.csv   : variasi_nama (tulisan di nota) -> nama_standar.
+variasi_nama_revisi.csv   : variasi_nama (tulisan di nota) -> nama_standar.
+
+STATUS LABEL (kolom status_label di ground_truth)
+- Anotasi sebelumnya : sudah dicek sesuai foto nota.
+- Perlu cek          : masih ambigu. Penyebab: satuan tidak tertulis, nama hanya merek, atau typo pada nota.
+                       Jangan dipakai sebagai label evaluasi sebelum dikonfirmasi.
+- Perlu cek ulang    : sisa batch lama, belum dicek ulang.
+Jumlah saat ini: Anotasi sebelumnya 961, Perlu cek 12, Perlu cek ulang 257.
 
 Cara membaca:
 - image_id menghubungkan baris Ground Truth dengan foto.
@@ -35,6 +42,5 @@ Cara membaca:
 - Nilai kosong berarti tidak terbaca atau belum bisa dipastikan; jangan ditebak.
 
 Catatan:
-- "Rumput" sudah dihapus.
 - "Royco" dipetakan ke "Kaldu ayam".
 - Foto dan anotasi perlu pemeriksaan akhir sebelum dipakai sebagai label evaluasi.
