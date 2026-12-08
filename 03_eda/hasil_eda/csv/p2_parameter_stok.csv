@@ -1,0 +1,6 @@
+﻿bahan,satuan,kali_beli,jarak_belanja_hari,jumlah_sekali_beli_median,pemakaian_harian,pemakaian_harian_maks,stok_pengaman_hari,batas_minimum,titik_beli_ulang,jumlah_beli_usulan
+Ayam fillet,kg,90,1.0,2.2575,2.222,2.464,1,2.22,4.69,2.22
+Beras,kg,12,7.0,25.0,3.484,4.241,1,3.48,7.72,24.39
+Telur ayam,butir,7,11.0,120.0,10.511,13.0,1,10.51,23.51,115.62
+Minyak goreng,liter,8,11.0,8.0,0.698,0.853,1,0.7,1.55,7.67
+Kotak makan,pcs,12,7.0,50.0,7.189,11.0,1,7.19,18.19,50.32

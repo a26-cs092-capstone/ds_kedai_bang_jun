@@ -1,0 +1,40 @@
+DATASET NOTA KEDAI BANG JUN
+
+ISI FOLDER
+- foto/                  : 192 foto nota, nama IMG001.jpg sampai IMG192.jpg.
+- tabel/indeks_foto.csv  : hubungan ID foto, nama file, dan tanggal nota (192 baris).
+- tabel/ground_truth.csv : isi tiap nota per baris barang (1.230 baris). isinya ama barang, nama standar, kategori, jumlah, dan satuan.
+- tabel/master_bahan.csv : daftar nama standar dan kategori (142 bahan).
+- tabel/variasi_nama.csv : variasi tulisan yang dipetakan ke nama standar (300 baris).
+
+KOLOM PADA FILE
+indeks_foto.csv
+- image_id     : ID foto (IMG001 dst.).
+- nama_file    : nama file foto di folder foto/.
+- tanggal_nota : tanggal pada nota, format YYYY-MM-DD. Kosong bila nota tidak mencantumkan tanggal.
+ 
+ground_truth.csv
+- image_id      : menghubungkan baris dengan foto (lihat indeks_foto.csv).
+- baris         : urutan barang pada satu nota (mulai dari 1).
+- nama_di_nota  : tulisan barang persis seperti pada nota, termasuk singkatan dan typo.
+- nama_standar  : nama baku sesuai master_bahan.csv. Kosong bila belum bisa dipastikan.
+- kategori      : kategori dari master_bahan.csv. Bernilai "Belum terklasifikasi" bila nama_standar kosong.
+- qty           : jumlah sesuai tulisan pada nota.
+- satuan        : satuan sesuai tulisan pada nota. Kosong bila nota tidak menuliskan satuan.
+- status_label  : tingkat kepastian baris (lihat bagian STATUS LABEL).
+ 
+master_bahan.csv   : nama_standar, kategori.
+
+variasi_nama.csv   : variasi_nama (tulisan di nota) -> nama_standar.
+
+Cara membaca:
+- image_id menghubungkan baris Ground Truth dengan foto.
+- nama_di_nota adalah tulisan yang terlihat pada nota.
+- nama_standar adalah nama yang dipakai di master.
+- qty dan satuan mengikuti tulisan pada nota.
+- Nilai kosong berarti tidak terbaca atau belum bisa dipastikan; jangan ditebak.
+
+Catatan:
+- "Rumput" sudah dihapus.
+- "Royco" dipetakan ke "Kaldu ayam".
+- Foto dan anotasi perlu pemeriksaan akhir sebelum dipakai sebagai label evaluasi.

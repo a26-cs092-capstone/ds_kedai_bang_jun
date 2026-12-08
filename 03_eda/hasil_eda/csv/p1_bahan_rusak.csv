@@ -1,0 +1,17 @@
+﻿ingredient_id,ingredient_name,category,unit,kejadian,jumlah_rusak,assumption_id,jumlah_terpakai,pct_rusak,pangsa_kejadian_pct,kumulatif_pct
+B018,Daun bawang,Bumbu dan rempah,kg,7,0.046,SIM-WASTE-VEG-01,2.552,1.77,10.3,10.3
+B024,Tomat,Sayuran dan buah,kg,7,0.187,SIM-WASTE-VEG-01,10.584,1.74,10.3,20.6
+B019,Kol,Sayuran dan buah,kg,7,0.247,SIM-WASTE-VEG-01,15.817,1.54,10.3,30.9
+B023,Selada,Sayuran dan buah,kg,7,0.081,SIM-WASTE-VEG-01,5.806,1.38,10.3,41.2
+B016,Petai,Sayuran dan buah,kg,6,0.119,SIM-WASTE-VEG-01,4.304,2.69,8.8,50.0
+B020,Sawi hijau,Sayuran dan buah,kg,6,0.157,SIM-WASTE-VEG-01,8.188,1.88,8.8,58.8
+B022,Timun,Sayuran dan buah,kg,6,0.129,SIM-WASTE-VEG-01,7.2540000000000004,1.75,8.8,67.6
+B021,Wortel,Sayuran dan buah,kg,5,0.08,SIM-WASTE-VEG-01,4.946,1.59,7.4,75.0
+B068,Kotak makan,Kemasan,pcs,5,8.0,SIM-WASTE-PACK-01,639.0,1.24,7.4,82.4
+B065,Sambal matah,Saus dan kondimen,kg,2,0.042,SIM-WASTE-01,4.253,0.98,2.9,85.3
+B066,Sambal mentah (siap saji),Saus dan kondimen,kg,2,0.06,SIM-WASTE-01,6.4719999999999995,0.92,2.9,88.2
+B031,Cabai merah keriting,Bumbu dan rempah,kg,2,0.017,SIM-WASTE-VEG-01,2.166,0.78,2.9,91.1
+B054,Jeruk manis,Sayuran dan buah,kg,2,0.084,SIM-WASTE-VEG-01,10.741,0.78,2.9,94.0
+B030,Cabai rawit,Bumbu dan rempah,kg,2,0.013000000000000001,SIM-WASTE-VEG-01,1.998,0.65,2.9,96.9
+B055,Jeruk nipis,Sayuran dan buah,kg,1,0.005,SIM-WASTE-VEG-01,1.1239999999999999,0.44,1.5,98.4
+B060,Gelas plastik,Kemasan,pcs,1,1.0,SIM-WASTE-PACK-01,737.0,0.14,1.5,99.9

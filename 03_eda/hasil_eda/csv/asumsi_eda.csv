@@ -1,0 +1,10 @@
+﻿bagian,asumsi
+Semua,"Data 100% sintetis; hasil menggambarkan simulasi, bukan kondisi kedai"
+P1,"Pola rusak berasal dari SIM-WASTE-VEG-01, SIM-WASTE-PACK-01, SIM-WASTE-01"
+P1,Target = maks 34 kejadian per 90 hari (baseline 68)
+P2,"5 bahan utama: Ayam fillet, Beras, Telur ayam, Minyak goreng, Kotak makan"
+P2,"Stok pengaman 1 hari (asumsi analis); batas minimum dihitung, bukan dari owner"
+P2,Titik beli ulang = pemakaian harian tertinggi + batas minimum; jumlah beli = pemakaian rata-rata x jarak belanja
+P2,Uji jadwal dijalankan pada pemakaian yang sama di data (in-sample)
+P3,80% pembelian diukur dengan jumlah transaksi karena tidak ada harga
+P3,Hari belanja dihitung tanpa bahan harian (Ayam fillet)

@@ -1,0 +1,8 @@
+﻿tahap,masalah,cara_ditemukan,tindakan,baris_terdampak,status
+Cleaning,Spasi berlebih dan tanggal bertipe teks,Assessing no. 1 dan 6 (tipe kolom),Kolom tanggal diubah ke tipe tanggal; spasi dibuang (0 sel),4800,DIPERBAIKI
+Cleaning,Kategori bahan sejenis tidak konsisten (jeruk),Assessing no. 12,Jeruk nipis dipindah ke 'Sayuran dan buah'; kategori asli disimpan di category_asli,51,DIPERBAIKI
+Cleaning,Perlu kolom turunan untuk analisis,Kebutuhan EDA,"Ditambah jumlah_bersih (masuk +, keluar -), minggu_ke, hari, bulan",4800,DITAMBAH
+Assessing,Ada bahan yang tidak pernah dibeli dalam periode data,Assessing no. 13,"Tidak diubah. Perlu konfirmasi: B044 Saus BBQ, B046 Saus teriyaki",0,DICATAT SAJA
+Assessing,Kejadian bahan rusak sedikit dan kecil,Assessing no. 14,"Tidak diubah. Keterbatasan untuk analisis bahan rusak (68 kejadian, 16 bahan; Persentase rusak tertinggi terhadap pemakaian: 2.76%)",68,DICATAT SAJA
+Assessing,Jumlah ekstrem (> 10x median),Assessing no. 16,Tidak dihapus; ditinjau manual,0,TIDAK PERLU
+Assessing,Sebagian besar bahan berstatus asumsi (bukan dari wawancara),Kolom source_status di master,Tidak diubah. 56 dari 69 bahan adalah asumsi; 13 bersumber wawancara (termasuk pemetaan),0,DICATAT SAJA

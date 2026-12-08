@@ -1,0 +1,12 @@
+﻿category,transaksi,bahan,pangsa_pct,kumulatif_pct,masuk_80pct
+Protein,135,6,23.3,23.3,True
+Sayuran dan buah,130,9,22.4,45.7,True
+Minuman,80,9,13.8,59.5,True
+Bumbu dan rempah,56,13,9.7,69.1,True
+Kemasan,44,6,7.6,76.7,True
+Saus dan kondimen,41,9,7.1,83.8,True
+Tepung dan pelapis,26,4,4.5,88.3,False
+Bahan pokok,25,3,4.3,92.6,False
+Protein olahan,22,3,3.8,96.4,False
+Minyak dan lemak,11,2,1.9,98.3,False
+Pelengkap,10,3,1.7,100.0,False

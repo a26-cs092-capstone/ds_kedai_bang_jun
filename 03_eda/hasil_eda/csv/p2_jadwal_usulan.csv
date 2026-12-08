@@ -1,0 +1,6 @@
+﻿bahan,satuan,jarak_belanja_hari,pemakaian_harian,batas_minimum,titik_beli_ulang,jumlah_beli_usulan,jumlah_sekali_beli_median,aturan
+Ayam fillet,kg,1.0,2.222,2.22,4.69,2.22,2.2575,"Cek stok tiap tutup kedai. Kalau ≤ 4.69 kg, beli besok pagi sekitar 2.22 kg (kelipatan 2.2575; cukup ±1 hari)"
+Beras,kg,7.0,3.484,3.48,7.72,24.39,25.0,"Cek stok tiap tutup kedai. Kalau ≤ 7.72 kg, beli besok pagi sekitar 24.39 kg (kelipatan 25; cukup ±7 hari)"
+Telur ayam,butir,11.0,10.511,10.51,23.51,115.62,120.0,"Cek stok tiap tutup kedai. Kalau ≤ 23.51 butir, beli besok pagi sekitar 115.62 butir (kelipatan 120; cukup ±11 hari)"
+Minyak goreng,liter,11.0,0.698,0.7,1.55,7.67,8.0,"Cek stok tiap tutup kedai. Kalau ≤ 1.55 liter, beli besok pagi sekitar 7.67 liter (kelipatan 8; cukup ±11 hari)"
+Kotak makan,pcs,7.0,7.189,7.19,18.19,50.32,50.0,"Cek stok tiap tutup kedai. Kalau ≤ 18.19 pcs, beli besok pagi sekitar 50.32 pcs (kelipatan 50; cukup ±7 hari)"

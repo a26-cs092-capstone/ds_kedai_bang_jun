@@ -1,0 +1,20 @@
+﻿no,pemeriksaan,hasil,status,keterangan
+1,Kolom wajib ada,0 kolom hilang,LULUS,-
+2,Nilai kosong di kolom wajib,0,LULUS,-
+3,Duplikat (ID transaksi / isi sama),0 / 0,LULUS,-
+4,Jumlah (quantity) harus > 0,0,LULUS,-
+5,Alasan cocok dengan jenis (masuk/keluar),0,LULUS,"Alasan yang dikenali: STOK_AWAL, PEMBELIAN, TERPAKAI, RUSAK, KOREKSI"
+6,Tanggal valid dan tidak ada hari kosong,gagal baca 0; hari ada 90 dari 90,LULUS,Rentang 2026-09-07 s/d 2026-12-05
+7,Satu satuan untuk tiap bahan,0 bahan lebih dari satu satuan,LULUS,-
+8,Satuan sama dengan master bahan,0 bahan berbeda,LULUS,-
+9,Bahan di transaksi = bahan di master,hanya di transaksi 0; hanya di master 0,LULUS,69 bahan di master
+10,Saldo stok tidak pernah negatif,0 bahan-hari negatif,LULUS,-
+11,Tiap bahan punya tepat satu STOK_AWAL,0 bahan tidak sesuai,LULUS,-
+12,Kategori konsisten untuk bahan sejenis,0 kelompok nama janggal,LULUS,-
+13,Bahan yang tidak pernah dibeli,2,PERIKSA,"B044 Saus BBQ, B046 Saus teriyaki"
+14,Kejadian bahan rusak/terbuang,"68 kejadian, 16 bahan",PERIKSA,Persentase rusak tertinggi terhadap pemakaian: 2.76%
+15,Kolom is_synthetic tersedia,ada,LULUS,-
+16,Jumlah ekstrem (> 10x median bahan),0,LULUS,Tidak dihapus; dicek manual
+17,Saldo akhir tabel saldo = total masuk - total keluar,selisih maks 0.000000,LULUS,-
+18,Tiap bahan punya jumlah hari yang sama di tabel saldo,1 variasi jumlah hari,LULUS,-
+19,Saldo akhir tidak negatif di tabel saldo,0,LULUS,-

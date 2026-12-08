@@ -1,0 +1,25 @@
+﻿sheet,kolom,arti
+transaksi_bersih,transaction_id,ID transaksi
+transaksi_bersih,transaction_date,Tanggal transaksi (YYYY-MM-DD)
+transaksi_bersih,ingredient_id,ID bahan (kunci ke master_bahan_bersih)
+transaksi_bersih,transaction_type,MASUK atau KELUAR
+transaksi_bersih,quantity,Jumlah dalam satuan stok bahan (selalu positif)
+transaksi_bersih,unit,Satuan stok bahan
+transaksi_bersih,reason,"Alasan: STOK_AWAL, PEMBELIAN, TERPAKAI, RUSAK (KOREKSI jika ada)"
+transaksi_bersih,data_source,Penanda sumber data simulasi
+transaksi_bersih,ingredient_name,Nama bahan (dari master)
+transaksi_bersih,category,Kategori bahan setelah diseragamkan
+transaksi_bersih,sumber_bahan,"Status sumber bahan: WAWANCARA, PEMETAAN_WAWANCARA, atau asumsi"
+transaksi_bersih,is_synthetic,True jika data hasil simulasi
+transaksi_bersih,assumption_id,Kode asumsi pembentuk transaksi (lihat sheet kamus_assumption_id)
+transaksi_bersih,jumlah_bersih,"quantity bertanda: masuk positif, keluar negatif"
+transaksi_bersih,minggu_ke,Minggu ke-berapa sejak hari pertama data
+transaksi_bersih,hari,Nama hari
+transaksi_bersih,bulan,Bulan (YYYY-MM)
+saldo_harian,saldo_awal / saldo_akhir,Stok bahan di awal dan akhir hari
+saldo_harian,"masuk_stok_awal, masuk_pembelian",Stok masuk hari itu menurut alasan
+saldo_harian,"keluar_terpakai, keluar_rusak",Stok keluar hari itu menurut alasan
+saldo_harian,koreksi_bersih,Penyesuaian stok bertanda (0 jika tidak ada)
+pemakaian_harian,jumlah_terpakai,Jumlah bahan terpakai per hari (0 jika tidak ada)
+pembelian,-,Subset transaksi_bersih dengan reason PEMBELIAN
+rusak,-,Subset transaksi_bersih dengan reason RUSAK
