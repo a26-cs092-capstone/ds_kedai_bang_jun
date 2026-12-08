@@ -3,7 +3,7 @@ DATASET NOTA KEDAI BANG JUN
 ISI FOLDER
 - foto/                  : 192 foto nota, nama IMG001.jpg sampai IMG192.jpg.
 - tabel/indeks_foto_revisi.csv  : hubungan ID foto, nama file, dan tanggal nota (192 baris).
-- tabel/ground_truth_revisi.csv : isi tiap nota per baris barang (1.230 baris). isinya ama barang, nama standar, kategori, jumlah, dan satuan.
+- tabel/ground_truth_revisi.csv : isi tiap nota per baris barang (1.230 baris). isinya nama barang, nama standar, kategori, jumlah, dan satuan.
 - tabel/master_bahan_revisi.csv : daftar nama standar dan kategori (143 bahan).
 - tabel/variasi_nama_revisi.csv : variasi tulisan yang dipetakan ke nama standar (313 baris).
 
@@ -14,7 +14,7 @@ indeks_foto_revisi.csv
 - tanggal_nota : tanggal pada nota, format YYYY-MM-DD. Kosong bila nota tidak mencantumkan tanggal.
  
 ground_truth_revisi.csv
-- image_id      : menghubungkan baris dengan foto (lihat indeks_foto.csv).
+- image_id      : menghubungkan baris dengan foto (lihat indeks_foto_revisi.csv).
 - baris         : urutan barang pada satu nota (mulai dari 1).
 - nama_di_nota  : tulisan barang persis seperti pada nota, termasuk singkatan dan typo.
 - nama_standar  : nama baku sesuai master_bahan.csv. Kosong bila belum bisa dipastikan.

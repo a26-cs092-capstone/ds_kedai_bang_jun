@@ -26,13 +26,13 @@ Repo ini berisi pekerjaan tim Data Science untuk aplikasi pencatatan stok bahan 
 
 ## Data yang Tersedia
 
-| Data           | Lokasi                                                                                 | Isi                                                                                         |
-| -------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Transaksi stok | `Kedai_Bang_Jun_Data_Science/00_INPUT/transaksi_stok_kedai_bang_jun_90_hari_final.csv` | 4.800 transaksi keluar-masuk stok, 69 bahan, 90 hari                                        |
-| Master bahan   | `.../00_INPUT/master_bahan_baku_kedai_bang_jun_final.csv`                              | Nama, kategori, satuan, dan sumber informasi tiap bahan                                     |
-| Kamus asumsi   | `.../00_INPUT/kamus_assumption_id_kedai_bang_jun.csv`                                  | Arti setiap kode `assumption_id`                                                            |
-| Menu           | `.../00_INPUT/MENU/`                                                                   | `master_menu.csv` dan `resep_menu_sintetis.csv` (takaran perkiraan, bukan resep dari owner) |
-| Nota           | `.../00_INPUT/NOTA/`                                                                   | 192 foto nota, 4 tabel anotasi, dan `petunjuk.txt`                                          |
+| Data           | Lokasi                                                                      | Isi                                                                                         |
+| -------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Transaksi stok | `04_modeling_stok/00_INPUT/transaksi_stok_kedai_bang_jun_90_hari_final.csv` | 4.800 transaksi keluar-masuk stok, 69 bahan, 90 hari                                        |
+| Master bahan   | `.../00_INPUT/master_bahan_baku_kedai_bang_jun_final.csv`                   | Nama, kategori, satuan, dan sumber informasi tiap bahan                                     |
+| Kamus asumsi   | `.../00_INPUT/kamus_assumption_id_kedai_bang_jun.csv`                       | Arti setiap kode `assumption_id`                                                            |
+| Menu           | `.../00_INPUT/MENU/`                                                        | `master_menu.csv` dan `resep_menu_sintetis.csv` (takaran perkiraan, bukan resep dari owner) |
+| Nota           | `.../00_INPUT/NOTA/`                                                        | 192 foto nota, 4 tabel anotasi, dan `PETUNJUK.txt`                                          |
 
 ## Cara Menjalankan
 
@@ -87,18 +87,18 @@ Hal yang perlu diperhatikan:
 | Foto                      | 192 foto nota (`IMG001.jpg` – `IMG192.jpg`)                                                           |
 | `ground_truth_revisi.csv` | 1.230 baris. Isi tiap barang di nota: nama sesuai tulisan, nama standar, kategori, jumlah, dan satuan |
 | `indeks_foto_revisi.csv`  | Menghubungkan ID foto, nama file, dan tanggal nota                                                    |
-| `master_bahan_revisi.csv` | 142 nama standar beserta kategorinya                                                                  |
-| `variasi_nama_revisi.csv` | 300 variasi tulisan yang dipetakan ke nama standar                                                    |
+| `master_bahan_revisi.csv` | 143 nama standar beserta kategorinya                                                                  |
+| `variasi_nama_revisi.csv` | 313 variasi tulisan yang dipetakan ke nama standar                                                    |
 
 Hal yang perlu diperhatikan:
 
 - Pakai hanya baris dengan `status_label` = **"Anotasi sebelumnya"** (sudah dicek sesuai foto) untuk evaluasi. Baris "Perlu cek" masih ambigu.
 - Nama dan satuan ditulis persis seperti di nota, termasuk typo dan singkatan (`ltr`, `btl`, `bks`).
-- Penjelasan lengkap ada di `petunjuk.txt` di folder nota.
+- Penjelasan lengkap ada di `PETUNJUK.txt` di folder nota.
 
 ## Hasil Utama
 
-Temuan dan rekomendasi untuk 3 pertanyaan bisnis ada di **[`03_eda/laporan_eda.md`](eda/laporan_eda.md)**:
+Temuan dan rekomendasi untuk 3 pertanyaan bisnis ada di **[`03_eda/laporan_eda.md`](03_eda/laporan_eda.md)**:
 
 1. Bahan yang paling sering rusak adalah sayuran, yaitu 85% dari 68 kejadian.
 2. Aturan "cek stok saat tutup, beli besok kalau sudah sedikit" menghilangkan hari stok di bawah batas aman (24 kali menjadi 0).
