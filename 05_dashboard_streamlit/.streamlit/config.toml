@@ -1,0 +1,22 @@
+
+[theme]
+base = "light"
+primaryColor = "#B85C3D"
+backgroundColor = "#F5F4EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#33332F"
+font = "sans serif"
+borderColor = "#E6E3D9"
+blueColor = "#A0713F"
+greenColor = "#6A8D6D"
+orangeColor = "#D9A441"
+yellowColor = "#D9A441"
+redColor = "#B85C3D"
+baseRadius = "0.6rem"
+ 
+[client]
+toolbarMode = "minimal"
+ 
+[browser]
+gatherUsageStats = false
+ 
